@@ -978,6 +978,8 @@ pub struct FileRunRecorder {
     next_segment_index: BTreeMap<ReferenceChannel, u64>,
     channel_stats: BTreeMap<ReferenceChannel, ChannelRecorderStats>,
     evidence_receipt: Option<EvidenceReceipt>,
+    #[cfg(test)]
+    fail_finalization_after_channel_close: bool,
 }
 
 /// Live emission adapter for the staged file recorder. It prepares the
@@ -990,6 +992,8 @@ pub struct FileEmissionSink {
     limits: RecorderLimits,
     recorder: Option<FileRunRecorder>,
     failure: Option<SinkError>,
+    #[cfg(test)]
+    fail_finalization_after_channel_close: bool,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -1038,6 +1042,8 @@ pub struct FileRunResult {
 pub struct FileRecorderRequest {
     pub published_path: PathBuf,
     pub limits: RecorderLimits,
+    #[cfg(test)]
+    fail_finalization_after_channel_close: bool,
 }
 
 struct FileEmissionFinish {
@@ -1227,6 +1233,8 @@ impl FileRunSession {
             Some(FileRecorderRequest {
                 published_path: published_path.as_ref().to_path_buf(),
                 limits,
+                #[cfg(test)]
+                fail_finalization_after_channel_close: false,
             }),
             machine_version,
             Vec::new(),
@@ -1246,11 +1254,19 @@ impl FileRunSession {
     ) -> Result<FileRunResult, SinkError> {
         let observation = &request.observation;
         let file = recorder.map(|recorder| {
-            FileEmissionSink::new(
+            let file = FileEmissionSink::new(
                 recorder.published_path,
                 machine_version.clone(),
                 recorder.limits,
-            )
+            );
+            #[cfg(test)]
+            let file = {
+                let mut file = file;
+                file.fail_finalization_after_channel_close =
+                    recorder.fail_finalization_after_channel_close;
+                file
+            };
+            file
         });
         let inner = RunEmissionSink {
             file,
@@ -1359,6 +1375,8 @@ impl FileEmissionSink {
             limits,
             recorder: None,
             failure: None,
+            #[cfg(test)]
+            fail_finalization_after_channel_close: false,
         }
     }
 
@@ -1446,10 +1464,16 @@ impl FileEmissionSink {
             requested_channels,
             limits: self.limits.clone(),
         };
-        self.recorder = Some(
-            FileRunRecorder::create(&self.published_path, manifest)
-                .map_err(|error| SinkError::new(error.to_string()))?,
-        );
+        let recorder = FileRunRecorder::create(&self.published_path, manifest)
+            .map_err(|error| SinkError::new(error.to_string()))?;
+        #[cfg(test)]
+        let recorder = {
+            let mut recorder = recorder;
+            recorder.fail_finalization_after_channel_close =
+                self.fail_finalization_after_channel_close;
+            recorder
+        };
+        self.recorder = Some(recorder);
         Ok(())
     }
 
@@ -1540,6 +1564,8 @@ impl FileRunRecorder {
             next_segment_index: BTreeMap::new(),
             channel_stats: BTreeMap::new(),
             evidence_receipt: None,
+            #[cfg(test)]
+            fail_finalization_after_channel_close: false,
         })
     }
 
@@ -1594,6 +1620,12 @@ impl FileRunRecorder {
         let channels: Vec<_> = self.active.keys().cloned().collect();
         for channel in channels {
             self.close_channel(&channel)?;
+        }
+        #[cfg(test)]
+        if self.fail_finalization_after_channel_close {
+            return Err(RecorderError::new(
+                "injected recorder finalization failure after channel closure",
+            ));
         }
         let channels: Vec<_> = self
             .channel_stats
@@ -1908,11 +1940,11 @@ mod tests {
 
     use super::*;
     use glassvm_core::{
-        BudgetReceipt, Emission, EmissionBudgets, EmulatorSession, EventContext, EventKind,
-        EventSelection, EvidenceGuarantee, ExecutionControls, ExecutionEvent, ExecutionRequest,
-        InputCoordinate, InputId, InputSchedule, InputSource, MachineArtifactSpec,
-        MachineConfigSchema, MachineConfiguration, MachineIdentity, ObservationRequest,
-        PreparedRun, RunResult, StructuredValue, TypedInputPayload,
+        BudgetReceipt, ChannelStatus, Emission, EmissionBudgets, EmissionChannel, EmulatorSession,
+        EventContext, EventKind, EventSelection, EvidenceGuarantee, ExecutionControls,
+        ExecutionEvent, ExecutionRequest, InputCoordinate, InputId, InputSchedule, InputSource,
+        MachineArtifactSpec, MachineConfigSchema, MachineConfiguration, MachineIdentity,
+        ObservationRequest, PreparedRun, RunResult, StructuredValue, TypedInputPayload,
     };
 
     fn manifest(limits: RecorderLimits, channels: &[ReferenceChannel]) -> ReferenceRunManifest {
@@ -2220,6 +2252,68 @@ mod tests {
         request: ExecutionRequest,
     }
 
+    struct TwoEventSession {
+        request: ExecutionRequest,
+    }
+
+    impl EmulatorSession for TwoEventSession {
+        fn request(&self) -> &ExecutionRequest {
+            &self.request
+        }
+
+        fn execute(&mut self, sink: &mut dyn EmissionSink) -> Result<RunResult, String> {
+            sink.emit(Emission::RunStarted(&self.request))
+                .map_err(|error| error.to_string())?;
+            for sequence in 0..2 {
+                let event = ExecutionEvent::from_context(
+                    &EventContext {
+                        arch: self.request.machine_id.clone(),
+                        machine_version: VersionStamp::from("test-v1"),
+                        run_id: self.request.run_id.clone(),
+                        sequence,
+                        step: sequence,
+                        cycle_or_tick: Some(sequence),
+                        frame: None,
+                        pc: None,
+                        instruction: None,
+                    },
+                    EventKind::StepStarted,
+                );
+                sink.emit(Emission::Event(&event))
+                    .map_err(|error| error.to_string())?;
+            }
+            let result = RunResult {
+                fault: None,
+                common: glassvm_core::CommonMetrics {
+                    cycles: 2,
+                    frames: 0,
+                    termination: "test_complete".into(),
+                    boot_success: true,
+                },
+                capabilities: Vec::new(),
+            };
+            sink.emit(Emission::RunFinished(&result))
+                .map_err(|error| error.to_string())?;
+            Ok(result)
+        }
+
+        fn step_frame(&mut self) -> Result<(), String> {
+            unreachable!("test session is not stepped")
+        }
+
+        fn reset(&mut self) -> Result<(), String> {
+            unreachable!("test session is not reset")
+        }
+
+        fn snapshot(&self) -> Result<Vec<u8>, String> {
+            unreachable!("test session does not snapshot")
+        }
+
+        fn restore_snapshot(&mut self, _bytes: &[u8]) -> Result<(), String> {
+            unreachable!("test session does not restore")
+        }
+    }
+
     impl EmulatorSession for SuccessfulSession {
         fn request(&self) -> &ExecutionRequest {
             &self.request
@@ -2245,6 +2339,7 @@ mod tests {
             sink.emit(Emission::Event(&event))
                 .map_err(|error| error.to_string())?;
             let result = RunResult {
+                fault: None,
                 common: glassvm_core::CommonMetrics {
                     cycles: 1,
                     frames: 0,
@@ -2436,6 +2531,7 @@ mod tests {
                 }
             }
             let result = RunResult {
+                fault: None,
                 common: glassvm_core::CommonMetrics {
                     cycles: 1,
                     frames: 0,
@@ -2517,6 +2613,7 @@ mod tests {
             .map(|published_path| FileRecorderRequest {
                 published_path: published_path.clone(),
                 limits: limits(),
+                fail_finalization_after_channel_close: false,
             });
         let result = FileRunSession::run_with_sinks(
             &mut session,
@@ -2549,6 +2646,7 @@ mod tests {
             Some(FileRecorderRequest {
                 published_path: published_path.clone(),
                 limits: limits(),
+                fail_finalization_after_channel_close: false,
             }),
             VersionStamp::from("test-v1"),
             vec![(Some("collision-trigger".into()), Box::new(consumer))],
@@ -2598,6 +2696,7 @@ mod tests {
             Some(FileRecorderRequest {
                 published_path,
                 limits: limits(),
+                fail_finalization_after_channel_close: false,
             }),
             VersionStamp::from("test-v1"),
             vec![(
@@ -2664,6 +2763,7 @@ mod tests {
             Some(FileRecorderRequest {
                 published_path,
                 limits: tiny_limits,
+                fail_finalization_after_channel_close: false,
             }),
             VersionStamp::from("test-v1"),
             vec![(
@@ -2708,6 +2808,335 @@ mod tests {
                 .iter()
                 .any(|emission| matches!(emission, OwnedEmission::RunFinished(_)))
         );
+
+        std::fs::remove_dir_all(parent).unwrap();
+    }
+
+    #[test]
+    fn recorder_finalization_failure_keeps_execution_evidence_and_partial_staging_distinct() {
+        let parent = temporary_run_root("recorder-finalize-failure");
+        std::fs::create_dir_all(&parent).unwrap();
+        let published_path = parent.join("published-run");
+        let request = successful_request("recorder-finalize-failure");
+        let mut session = SuccessfulSession {
+            request: request.clone(),
+        };
+        let captured = Arc::new(std::sync::Mutex::new(Vec::new()));
+
+        let result = FileRunSession::run_with_sinks(
+            &mut session,
+            &request,
+            Some(FileRecorderRequest {
+                published_path,
+                limits: limits(),
+                fail_finalization_after_channel_close: true,
+            }),
+            VersionStamp::from("test-v1"),
+            vec![(
+                Some("capture".into()),
+                Box::new(CapturePythonConsumer(Arc::clone(&captured))),
+            )],
+            PythonBatchPolicy::default(),
+        )
+        .expect("recorder finalization failure is a structured outcome");
+
+        assert!(matches!(
+            result.machine_execution,
+            MachineExecutionOutcome::Completed(_)
+        ));
+        assert_eq!(result.evidence_fulfillment.status, EvidenceStatus::Complete);
+        assert_eq!(
+            result.python_sink_delivery.status,
+            PythonSinkDeliveryStatus::Complete
+        );
+        assert!(matches!(
+            result.recorder_finalization,
+            RecorderFinalizationOutcome::Failed { ref message }
+                if message.contains("injected recorder finalization failure")
+        ));
+        assert!(matches!(
+            result.publication,
+            PublicationOutcome::NotAttempted { .. }
+        ));
+        assert!(result.published.is_none());
+        let captured = captured.lock().unwrap();
+        assert!(
+            captured
+                .iter()
+                .any(|emission| matches!(emission, OwnedEmission::EvidenceReceipt(_)))
+        );
+        assert!(
+            captured
+                .iter()
+                .any(|emission| matches!(emission, OwnedEmission::RunFinished(_)))
+        );
+
+        assert_inspectable_staging(&parent);
+        let staging_run = std::fs::read_dir(parent.join(".staging"))
+            .unwrap()
+            .next()
+            .unwrap()
+            .unwrap()
+            .path();
+        assert!(staging_run.join("evidence-receipt.json").is_file());
+        assert!(!staging_run.join("recorder-receipt.json").exists());
+
+        std::fs::remove_dir_all(parent).unwrap();
+    }
+
+    #[test]
+    fn evidence_budget_fail_and_allow_incomplete_have_distinct_file_run_outcomes() {
+        let make_request = |run_id: &str, overflow| {
+            let mut request = successful_request(run_id);
+            request.observation.budgets.max_normalized_events = Some(1);
+            request.observation.overflow = overflow;
+            request
+        };
+
+        let fail_parent = temporary_run_root("budget-fail-run");
+        std::fs::create_dir_all(&fail_parent).unwrap();
+        let fail_path = fail_parent.join("published-run");
+        let fail_request = make_request("budget-fail-run", glassvm_core::OverflowPolicy::Fail);
+        let mut fail_session = TwoEventSession {
+            request: fail_request.clone(),
+        };
+        let fail_result = FileRunSession::run_with_sinks(
+            &mut fail_session,
+            &fail_request,
+            Some(FileRecorderRequest {
+                published_path: fail_path,
+                limits: limits(),
+                fail_finalization_after_channel_close: false,
+            }),
+            VersionStamp::from("test-v1"),
+            Vec::new(),
+            PythonBatchPolicy::default(),
+        )
+        .unwrap();
+        assert!(matches!(
+            fail_result.machine_execution,
+            MachineExecutionOutcome::InterruptedByEvidenceFailure { .. }
+        ));
+        assert_eq!(
+            fail_result.evidence_fulfillment.status,
+            EvidenceStatus::Failed
+        );
+        assert_eq!(
+            fail_result.evidence_fulfillment.budgets.exceeded,
+            Some(glassvm_core::BudgetKind::NormalizedEvents)
+        );
+        assert!(matches!(
+            fail_result.recorder_finalization,
+            RecorderFinalizationOutcome::NotFinalized { .. }
+        ));
+        assert!(matches!(
+            fail_result.publication,
+            PublicationOutcome::NotAttempted { .. }
+        ));
+        assert!(fail_result.published.is_none());
+        std::fs::remove_dir_all(fail_parent).unwrap();
+
+        let incomplete_parent = temporary_run_root("budget-incomplete-run");
+        std::fs::create_dir_all(&incomplete_parent).unwrap();
+        let incomplete_path = incomplete_parent.join("published-run");
+        let incomplete_request = make_request(
+            "budget-incomplete-run",
+            glassvm_core::OverflowPolicy::AllowIncomplete,
+        );
+        let mut incomplete_session = TwoEventSession {
+            request: incomplete_request.clone(),
+        };
+        let incomplete_result = FileRunSession::run_with_sinks(
+            &mut incomplete_session,
+            &incomplete_request,
+            Some(FileRecorderRequest {
+                published_path: incomplete_path,
+                limits: limits(),
+                fail_finalization_after_channel_close: false,
+            }),
+            VersionStamp::from("test-v1"),
+            Vec::new(),
+            PythonBatchPolicy::default(),
+        )
+        .unwrap();
+        assert!(matches!(
+            incomplete_result.machine_execution,
+            MachineExecutionOutcome::Completed(_)
+        ));
+        assert_eq!(
+            incomplete_result.evidence_fulfillment.status,
+            EvidenceStatus::Incomplete
+        );
+        let event_channel = incomplete_result
+            .evidence_fulfillment
+            .channels
+            .iter()
+            .find(|channel| channel.channel == EmissionChannel::NormalizedEvents)
+            .unwrap();
+        assert_eq!(event_channel.status, ChannelStatus::Truncated);
+        assert_eq!(event_channel.item_count, 1);
+        let RecorderFinalizationOutcome::Finalized(recorder_receipt) =
+            incomplete_result.recorder_finalization
+        else {
+            panic!("incomplete evidence may still be physically finalized");
+        };
+        assert_eq!(recorder_receipt.status, RecorderStatus::Complete);
+        assert_eq!(recorder_receipt.evidence_status, EvidenceStatus::Incomplete);
+        assert!(matches!(
+            incomplete_result.publication,
+            PublicationOutcome::Published
+        ));
+        assert!(incomplete_result.published.is_some());
+        std::fs::remove_dir_all(incomplete_parent).unwrap();
+    }
+
+    #[test]
+    fn requested_frame_channel_with_zero_artifacts_is_complete_without_claiming_occurrence() {
+        let parent = temporary_run_root("zero-frame-channel");
+        std::fs::create_dir_all(&parent).unwrap();
+        let published_path = parent.join("published-run");
+        let mut request = successful_request("zero-frame-channel");
+        request.observation.frames.capture = FrameCapture::Hashes;
+        let mut session = SuccessfulSession {
+            request: request.clone(),
+        };
+
+        let result = FileRunSession::run(
+            &mut session,
+            &request,
+            &published_path,
+            VersionStamp::from("test-v1"),
+            limits(),
+        )
+        .unwrap();
+
+        assert!(matches!(
+            result.machine_execution,
+            MachineExecutionOutcome::Completed(_)
+        ));
+        let frames = result
+            .evidence_fulfillment
+            .channels
+            .iter()
+            .find(|channel| channel.channel == EmissionChannel::Frames)
+            .expect("requested frame channel is accounted");
+        assert_eq!(frames.status, ChannelStatus::Complete);
+        assert_eq!(frames.item_count, 0);
+        assert!(matches!(result.publication, PublicationOutcome::Published));
+        let published = result.published.as_ref().unwrap();
+        assert_eq!(
+            published.evidence_receipt().status,
+            EvidenceStatus::Complete
+        );
+
+        std::fs::remove_dir_all(parent).unwrap();
+    }
+
+    #[cfg(feature = "python")]
+    #[test]
+    fn external_process_kill_before_receipt_leaves_unpublished_staging_only() {
+        use std::process::{Command, Stdio};
+        use std::time::{Duration, Instant};
+
+        const CHILD_FLAG: &str = "GLASSVM_F5_EXTERNAL_KILL_CHILD";
+        const MARKER_ENV: &str = "GLASSVM_F5_EXTERNAL_KILL_MARKER";
+        const PUBLISHED_ENV: &str = "GLASSVM_F5_EXTERNAL_KILL_PUBLISHED";
+
+        if std::env::var_os(CHILD_FLAG).is_some() {
+            use pyo3::prelude::*;
+            use pyo3::types::PyModule;
+
+            Python::initialize();
+            let marker = std::env::var(MARKER_ENV).expect("parent provides ready marker");
+            let code = format!(
+                "import pathlib, time\nclass Consumer:\n    def emit_batch(self, batch):\n        if any(item.get('kind') == 'run_finished' for item in batch):\n            pathlib.Path({marker:?}).write_text('at RunFinished', encoding='utf-8')\n            while True: time.sleep(30)\n    def record_capability_outputs(self, outputs): pass\n    def record_capability_receipts(self, receipts): pass\n"
+            );
+            let code = std::ffi::CString::new(code).unwrap();
+            let consumer = Python::attach(|py| {
+                PyModule::from_code(py, code.as_c_str(), c"f5_child.py", c"f5_child")
+                    .unwrap()
+                    .getattr("Consumer")
+                    .unwrap()
+                    .call0()
+                    .unwrap()
+                    .unbind()
+            });
+            let consumer =
+                PythonCallbackConsumer::new(vec![(Some("external-kill-child".into()), consumer)]);
+            let published_path = PathBuf::from(
+                std::env::var(PUBLISHED_ENV).expect("parent provides published path"),
+            );
+            let request = successful_request("external-kill-child");
+            let mut session = SuccessfulSession {
+                request: request.clone(),
+            };
+            let _ = FileRunSession::run_with_sinks(
+                &mut session,
+                &request,
+                Some(FileRecorderRequest {
+                    published_path,
+                    limits: limits(),
+                    fail_finalization_after_channel_close: false,
+                }),
+                VersionStamp::from("test-v1"),
+                vec![(Some("external-kill-child".into()), Box::new(consumer))],
+                PythonBatchPolicy::default(),
+            );
+            panic!("child should be terminated while its consumer blocks at RunFinished");
+        }
+
+        let parent = temporary_run_root("external-kill-parent");
+        std::fs::create_dir_all(&parent).unwrap();
+        let marker = parent.join("consumer-ready");
+        let published_path = parent.join("published-run");
+        let executable = std::env::current_exe().unwrap();
+        let mut child = Command::new(executable)
+            .args([
+                "--exact",
+                "tests::external_process_kill_before_receipt_leaves_unpublished_staging_only",
+                "--nocapture",
+            ])
+            .env(CHILD_FLAG, "1")
+            .env(MARKER_ENV, &marker)
+            .env(PUBLISHED_ENV, &published_path)
+            .stdout(Stdio::null())
+            .stderr(Stdio::inherit())
+            .spawn()
+            .unwrap();
+
+        let timeout = Instant::now() + Duration::from_secs(20);
+        while !marker.exists() {
+            if let Some(status) = child.try_wait().unwrap() {
+                std::fs::remove_dir_all(&parent).unwrap();
+                panic!("child exited before the consumer barrier: {status}");
+            }
+            if Instant::now() >= timeout {
+                let _ = child.kill();
+                let _ = child.wait();
+                std::fs::remove_dir_all(&parent).unwrap();
+                panic!("timed out waiting for the RunFinished consumer barrier");
+            }
+            std::thread::sleep(Duration::from_millis(10));
+        }
+
+        child.kill().unwrap();
+        let status = child.wait().unwrap();
+        assert!(
+            !status.success(),
+            "externally killed child cannot return success"
+        );
+        assert!(!published_path.exists());
+        assert_inspectable_staging(&parent);
+        let staging_run = std::fs::read_dir(parent.join(".staging"))
+            .unwrap()
+            .next()
+            .unwrap()
+            .unwrap()
+            .path();
+        assert!(staging_run.join("manifest.json").is_file());
+        assert!(staging_run.join("normalized").is_dir());
+        assert!(!staging_run.join("evidence-receipt.json").exists());
+        assert!(!staging_run.join("recorder-receipt.json").exists());
 
         std::fs::remove_dir_all(parent).unwrap();
     }
@@ -2768,6 +3197,7 @@ mod tests {
             .map(|published_path| FileRecorderRequest {
                 published_path: published_path.clone(),
                 limits: limits(),
+                fail_finalization_after_channel_close: false,
             });
         let result = FileRunSession::run_with_sinks(
             &mut session,
@@ -3033,6 +3463,7 @@ mod tests {
             Some(FileRecorderRequest {
                 published_path,
                 limits: limits(),
+                fail_finalization_after_channel_close: false,
             }),
             VersionStamp::from("test-v1"),
             vec![(Some("external-consumer".into()), Box::new(consumer))],
@@ -3121,6 +3552,7 @@ mod tests {
             Some(FileRecorderRequest {
                 published_path,
                 limits: limits(),
+                fail_finalization_after_channel_close: false,
             }),
             VersionStamp::from("test-v1"),
             vec![(Some("failing-consumer".into()), Box::new(consumer))],
