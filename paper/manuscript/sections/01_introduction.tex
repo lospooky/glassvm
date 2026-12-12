@@ -1,0 +1,84 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Experiments on executable programs ask what a program does, how its behavior
+changes under different conditions, and how it compares with other
+programs. Evolutionary program search evaluates populations of candidate
+programs~\cite{koza1992}, fuzzing explores behavior under generated
+inputs~\cite{manes2021}, and comparative behavioral studies measure differences
+among programs~\cite{galvan2020}. These activities motivate campaigns whose
+observations feed further computation.
+Here, executable behavior is the object of study, and the machine's semantics, configuration, and inputs define the
+conditions under which it is observed.
+Supporting such campaigns across machines calls for three capabilities:
+selective evidence production and retention, accounting for observation
+fulfillment, and a reusable interface across different machine semantics.
+
+Observations can include execution events, input responses, and changes in
+machine state or visual output. Producing and retaining all of this
+evidence across many runs can overwhelm processing and storage budgets. For
+instance, as our evaluation will show in Section~\ref{sec:observation-cost}, full frames can produce nearly three orders of
+magnitude more evidence than frame fingerprints on one machine.
+To make such campaigns practical, an experimental platform must give callers
+control over which evidence is produced, reduced, and
+retained~\cite{dtrace2004,hindsight2023}.
+
+That selection creates another need: accounting for what was observed and what was not.
+Consider an experiment that asks how often an input was applied but finds no
+corresponding records. The behavior may not have occurred; its observation
+may not have been requested, may have been unavailable, or may have gone
+unfulfilled. Without accounting for the observation, an absence can look like
+a fact. Automated analyses need the observation's scope and fulfillment
+alongside its records to interpret that absence.
+Related work on runtime verification and provenance distinguishes conclusions
+from partial executions and records their context~\cite{bauer2011rv,noworkflow2015}.
+
+Experiments across machines need a reusable observation interface that respects
+differences between their execution models. Studies of computational life
+illustrate related behavioral questions across programming languages and
+instruction sets~\cite{arcas2024}. A CHIP-8 instruction, a fantasy-console
+callback, and a video frame represent different units of execution, and machines
+differ in their inputs and observable state. Shared
+questions need a contract for what each machine can supply and what each
+execution provides, without treating those units as interchangeable.
+
+To address these needs, we introduce GlassVM as a framework for studying executable behavior across
+heterogeneous machines through selective observation and fulfillment accounting.
+It consists of a machine-independent core, pluggable machine bundles,
+and caller-owned consumers. A bundle supplies an emulator implementation and
+its execution and evidence semantics; the shared contracts connect it to the
+experimental caller. Before execution, the caller's evidence request is
+negotiated against the bundle's declarations. Afterward, a receipt accounts
+for fulfillment. Execution, evidence fulfillment, delivery, recording, and publication report separate outcomes.
+Consumers can reduce selected evidence incrementally or
+retain it for inspection. This prospective negotiation and retrospective
+accounting make observation an explicit part of the experiment.
+
+GlassVM does not standardize the machines; it standardizes how experiments
+ask questions of them.
+
+We evaluate GlassVM using independently implemented CHIP-8, PICO-8, and TIC-80
+runtimes. Across 90 programs, selected events and frame fingerprints produced
+0.221~GiB of logical evidence, compared with 27.57~GiB for all normalized
+events and full frames. As run length increased from 600 to 600,000 frames,
+the online reducer remained near 5--6~MiB peak process memory; retaining
+emissions reached the 1~GiB memory ceiling on all three machines. Fault and
+conformance checks exercised the reporting of unavailable and incomplete
+evidence, machine faults, delivery failures, and persistence failures. Python
+and Rust consumers agreed on the compared evidence in 90 shared-execution
+trials. We also built two small downstream consumers: Glass
+Garden summarizes selected evidence, while Glass Relay applies a shared
+input-response protocol across the three machines.
+
+% Review contributions after all other sections are finalized
+The paper makes three contributions:
+\begin{itemize}[leftmargin=*]
+	\item A negotiated evidence contract that records availability before
+	      execution and accounts for fulfillment afterward, with separate outcome
+	      domains and bundle-owned execution and evidence semantics.
+	\item A modular implementation across three machines, with measurements of
+	      evidence volume, memory, recording, and Rust/Python delivery costs.
+	\item Two demonstrative consumers that use the same evidence interface across machines:
+	      one summarizes execution, and the other tests a shared input-response
+	      protocol.
+\end{itemize}

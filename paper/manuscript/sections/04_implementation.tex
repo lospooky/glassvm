@@ -1,0 +1,121 @@
+\section{Implementation}
+
+\paragraph{Runtime assembly.}
+GlassVM's execution machinery and shared contracts are implemented in
+Rust. The generic Python facade discovers installed providers through entry points,
+resolves the requested machine ID, and delegates preparation to that provider.
+Its binding constructs the bundle's Rust session, which executes through the
+shared contracts; the facade contains no hard-coded machine implementations.
+Figure~\ref{fig:implementation} shows the physical components and language
+boundary. The PyO3~\cite{pyo3guide} bridge lives in the recorder crate, but sends emissions
+directly to Python consumers; file recording is optional.
+
+\begin{figure}[!htbp]
+	\centering
+	\input{figures/implementation.tex}
+	\caption{Physical implementation across the Python/Rust boundary. The
+		installed provider binds the facade to a machine bundle. The recorder crate
+		contains a direct Python bridge and an independently optional file recorder;
+		the bridge does not read recorded files. Dashed blue arrows show crate
+		dependencies; solid arrows show runtime relationships.}
+	\label{fig:implementation}
+\end{figure}
+
+Listing~\ref{lst:experiment} discovers a CHIP-8 provider, prepares a program
+requesting frame-completion events and frame hashes, and runs it with the
+reference recorder as an evidence consumer. It then inspects execution and
+evidence-fulfillment status, publication status, and the published-run reference.
+The remaining request fields specify contract metadata and settings.
+
+\begin{lstlisting}[style=glassvmpython, float=!t,
+  caption={A minimal CHIP-8 experiment with negotiated observation and durable evidence.},
+  label={lst:experiment}]
+import glassvm
+
+observation = dict(
+    schema_version=dict(major=2, minor=1, patch=0), guarantee="summary",
+    normalized_events=dict(events={"kinds": ["frame_completed"]},
+                           access_detail="none", state_diffs=False),
+    frames={"capture": "hashes"}, capabilities=[],
+    native_evidence=dict(enabled=False, all=False, kinds=[]),
+    snapshots={"capture": "none"}, input_value_evidence={"enabled": False},
+    budgets={}, overflow="fail",
+)
+runtime = glassvm.Runtime.discover()
+prepared = runtime.prepare(
+    "chip8", bytes.fromhex("600170011202"),  # Set V0; increment; loop.
+    observation=observation,
+    execution_controls={"frame_limit": 60, "step_limit": None,
+                        "bundle_limits": []},
+)
+result = prepared.execute(
+    file_recorder=glassvm.FileRecorder("example-run")
+)
+print(result["machine_execution"]["status"])
+print(result["evidence_fulfillment"]["status"])
+print(result["publication"]["status"])
+print(result["published_run"])
+\end{lstlisting}
+\paragraph{Machine bundles.}
+We chose to implement CHIP-8, PICO-8, and TIC-80 because they combine
+contrasting machine semantics with a practical scope for independent
+implementation. CHIP-8~\cite{rca1978chip8} provides a compact, instruction-driven baseline with
+configurable behavior and explicit key input. PICO-8~\cite{pico8manual} and TIC-80~\cite{tic80documentation} instead execute
+cartridges through callback-based frames; their independently implemented Lua 5.4~\cite{luareference}
+runtimes have distinct artifact and input conventions. Our bundles implement
+documented compatibility subsets of these fantasy consoles rather than complete
+replicas. Bundle conformance and
+machine tests cover artifact admission and execution.
+Each machine also has publicly available programs and community
+resources~\cite{chip8archive,pico8bbs,tic80community}. Together,
+these characteristics make the three machines useful experimental testbeds:
+their existing program ecosystems offer potential subjects of study,
+while their distinct execution, input, artifact, and observation semantics
+exercise the shared contract without requiring machine-specific behavior in the core.
+Table~\ref{tab:machines} summarizes their interfaces and fidelity boundaries.
+
+\begin{table}[H]
+	\centering
+	\small
+	\input{generated/heterogeneity_table.tex}
+	\caption{Machine interfaces and fidelity boundaries at the evaluated source
+		revision. Frame and step coordinates retain bundle-specific meanings.}
+	\label{tab:machines}
+\end{table}
+
+\paragraph{Identities.}
+Each preparation yields two identities, one for what will run and one for
+what will be observed. The execution identity is computed from a canonical
+CBOR~\cite{rfc8949} encoding of the machine, artifact, configuration, resolved inputs,
+live-input interface, and controls; the artifact itself is identified by
+its SHA-256 digest. The observation identity is a domain-separated SHA-256
+fingerprint of the negotiated observation, encoded as JSON using GlassVM's canonical representation.
+
+\paragraph{Evidence delivery and persistence.}
+Evidence reaches consumers synchronously as it is produced. Rust sinks
+borrow each emission; for Python consumers, a PyO3 bridge converts
+emissions to owned values and delivers them in bounded batches, by default
+32 items or 256~KiB of logical data, with any larger record delivered on its
+own. Python delivery reports its own outcome, independent of recording.
+
+The optional reference recorder makes selected evidence durable. It writes
+channel records incrementally as CBOR-encoded segments with bounded
+buffering, stages metadata and receipts in a temporary directory, finalizes
+its receipt, and publishes the run with an atomic directory rename. A run
+reader then exposes the recorded channels and receipts.
+
+The Rust \texttt{glassvm\_query} crate operates on finite projections supplied
+by the caller. Its event query engine holds an in-memory vector of normalized
+events and supports filtering and control-flow and state-access projections.
+The caller may select and decode recorded events through the run reader or
+supply events from another source; the query crate does not open recorder files.
+A separate capability view accepts outputs and an evidence receipt.
+
+% Connect to evaluation table with bytes
+\paragraph{Evidence volume.}
+GlassVM distinguishes emission-side logical evidence volume, recorder-side logical volume, and encoded block-payload volume.
+Before recording, logical evidence bytes count the canonical JSON size of each emitted payload,
+except snapshots, which are counted by their raw byte length. The recorder
+also reports a logical count that includes its record wrappers. Its encoded-byte
+count measures the stored block payloads, excluding segment framing and metadata;
+it is therefore smaller in scope than the total published directory size.

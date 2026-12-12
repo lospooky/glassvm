@@ -1,0 +1,20 @@
+\section{Limitations}
+
+The evaluated machines cover a limited range of execution models. PICO-8 and
+TIC-80 implement subsets of their upstream platforms. The 90-program corpus is
+limited to workloads that run without interactive input; the run-length and
+timing measurements use one program per machine.
+
+The observation comparisons cover only the requested evidence and reported
+execution outcomes. Receipt fulfillment does not establish program correctness
+or validate a downstream interpretation.
+
+Memory and timing measurements reflect the tested programs, configurations,
+and host. Bounded delivery and reduction do not bound a consumer's retained
+memory or cumulative storage. Instrumentation can affect execution behavior
+and resource use~\cite{transparent2012}; the comparisons do not establish
+observer non-interference.
+
+Prepared identities identify execution material and observation contracts.
+They do not capture the complete software environment or provide replay by
+themselves.

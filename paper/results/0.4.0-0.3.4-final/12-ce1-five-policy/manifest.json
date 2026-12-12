@@ -1,0 +1,2640 @@
+{
+  "campaign": {
+    "campaign_id": "CE1-final-0.4.0-0.3.4-20261116",
+    "frame_limit": 600,
+    "glassvm_distribution": "glassvm==0.4.0",
+    "glassvm_source_revision": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+    "input_schedule": "empty",
+    "machine_distribution_version": "0.3.4",
+    "machine_ids": [
+      "chip8",
+      "pico8",
+      "tic80"
+    ],
+    "machines_source_revision": "c10b5359a28fc9966e1c24469b27570da06c77fe",
+    "policy": [
+      {
+        "frames": "none",
+        "id": "disabled",
+        "normalized_events": "none"
+      },
+      {
+        "frames": "hashes",
+        "id": "selected_events_hashes",
+        "normalized_events": "selected"
+      },
+      {
+        "frames": "full",
+        "id": "selected_events_full_frames",
+        "normalized_events": "selected"
+      },
+      {
+        "frames": "hashes",
+        "id": "all_events_hashes",
+        "normalized_events": "all"
+      },
+      {
+        "frames": "full",
+        "id": "all_events_full_frames",
+        "normalized_events": "all"
+      }
+    ],
+    "purpose": "Compare five evidence-selection policies over three pinned zero-input workloads per machine.",
+    "python_version": "3.12",
+    "recorder_policy": "Finalize a reference recording per trial, measure its receipts and bytes, then discard its directory.",
+    "repetitions": 3,
+    "run_order_seed": 20261109,
+    "schema_version": 1
+  },
+  "host": {
+    "architecture": "x86_64",
+    "logical_cpu_count": 24,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "python_implementation": "CPython",
+    "release": "6.18.58.1-microsoft-standard-WSL2",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "system": "Linux",
+    "uv": "uv 0.12.1 (x86_64-unknown-linux-gnu)",
+    "virtualization": "WSL2"
+  },
+  "source": {
+    "installed_package_sources": {
+      "glassvm": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+      "glassvm-machines": "c10b5359a28fc9966e1c24469b27570da06c77fe"
+    },
+    "machine_checkout": {
+      "dirty": false,
+      "revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413"
+    }
+  },
+  "trial_count": 135,
+  "trials": [
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 119,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:59:38.857842+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 9,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:32.918431+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 7,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:55:29.359420+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 99,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:39.286956+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 51,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:22.092057+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 121,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:42.239862+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__disabled__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 60,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:26.962714+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__disabled__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 36,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:56:41.166030+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__disabled__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 92,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:30.617745+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 23,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:56.289219+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 86,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:13.485771+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 98,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:37.866868+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 78,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:53.407702+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 70,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:39.896051+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__horse-world-online__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 116,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:25.759802+00:00",
+        "workload_title": "Horse World Online"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 134,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T21:00:26.036800+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 37,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:56:41.309184+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 30,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:23.221171+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 20,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:54.662187+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 80,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:55.019399+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 100,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:40.293840+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__disabled__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 59,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:26.819545+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__disabled__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 127,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T21:00:18.801399+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__disabled__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 56,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:25.758210+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 61,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:27.108817+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 79,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:53.630502+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 50,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:20.694709+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 65,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:35.701310+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 54,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:24.408267+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__ibm-logo-test__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 29,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:23.020748+00:00",
+        "workload_title": "IBM Logo Test"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 81,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:56.155299+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 3,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:06.620920+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 46,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:05.861292+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 16,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:51.261118+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 115,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:59:24.481028+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 31,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:25.522939+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__disabled__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 77,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:53.256609+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__disabled__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 73,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:41.852434+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__disabled__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 96,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:37.191998+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 33,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:56:27.020222+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 25,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:58.026748+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 112,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:20.851041+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 13,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:39.971058+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 24,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:57.703065+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/chip8__octojam-2-title__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "chip8",
+        "order_index": 131,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T21:00:20.228904+00:00",
+        "workload_title": "Octojam 2 Title"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 94,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:32.256436+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 63,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:29.008108+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 132,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T21:00:20.554833+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 43,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:01.068892+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 83,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:08.746379+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 39,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:46.592711+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__disabled__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 17,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:52.559868+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__disabled__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 87,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:14.909100+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__disabled__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 66,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:35.901874+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 28,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:56:20.679861+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 64,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:33.329897+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 34,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:28.522985+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 120,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:59:41.009260+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 52,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:23.097257+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__flame__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 69,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:38.735895+00:00",
+        "workload_title": "Flame"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 68,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:37.277824+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 93,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:30.761939+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 125,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T21:00:07.091501+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 108,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:59.697927+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 57,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:25.894489+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 1,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:55:06.112335+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__disabled__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 89,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:17.415743+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__disabled__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 128,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T21:00:18.939774+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__disabled__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 135,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T21:00:28.400248+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 107,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:58.272377+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 47,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:08.328112+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 103,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:43.328207+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 2,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:06.387989+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 75,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:52.812433+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__hilbert-space-filling-curve__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 67,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:37.046230+00:00",
+        "workload_title": "Hilbert Space Filling Curve"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 11,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:35.573559+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 8,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:31.490962+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 102,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:41.898687+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 14,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:40.305378+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 22,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:56.047411+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 21,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:55:55.810734+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__disabled__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 53,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:24.279170+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__disabled__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 42,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:00.937171+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__disabled__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 6,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:55:29.225985+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 88,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:16.000472+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 71,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:40.113149+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 114,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:23.054948+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 76,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:53.048040+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 104,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:44.739340+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/pico8__pico-8-screensaver__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "pico8",
+        "order_index": 32,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:26.811381+00:00",
+        "workload_title": "PICO-8 Screensaver"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 111,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:59:10.915279+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 27,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:56:10.593540+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 4,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:55:09.081953+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 101,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:41.381859+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 62,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:57:28.484784+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 97,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:37.338914+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__disabled__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 72,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:41.522138+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__disabled__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 84,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:11.809285+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__disabled__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 44,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:04.178584+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 5,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:19.174235+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 40,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:56:49.663293+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 82,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:58.689910+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 19,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:54.168983+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 18,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:53.681686+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__boing-ball-demo__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 129,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T21:00:19.098660+00:00",
+        "workload_title": "Boing Ball Demo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 109,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:59.970125+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 106,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:47.994892+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 49,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:10.218917+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 90,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:17.571612+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 110,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:59:10.232037+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 113,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:22.366642+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__disabled__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 48,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:09.757150+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__disabled__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 10,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:35.094116+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__disabled__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 117,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:25.980541+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 126,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T21:00:08.582910+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 124,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:59:56.874292+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 35,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:56:30.828631+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 130,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T21:00:19.596962+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 95,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:36.564725+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__guckidemo__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 58,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:26.170115+00:00",
+        "workload_title": "Guckidemo"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__all_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 91,
+        "policy_id": "all_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:58:18.245497+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__all_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 123,
+        "policy_id": "all_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:59:44.380494+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__all_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 118,
+        "policy_id": "all_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:59:26.446517+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__all_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 38,
+        "policy_id": "all_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:56:43.635064+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__all_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 12,
+        "policy_id": "all_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:36.974709+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__all_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 105,
+        "policy_id": "all_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:58:44.946985+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__disabled__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 122,
+        "policy_id": "disabled",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:59:43.235678+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__disabled__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 41,
+        "policy_id": "disabled",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:56:59.782200+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__disabled__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 55,
+        "policy_id": "disabled",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:24.606087+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__selected_events_full_frames__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 26,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:55:59.529569+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__selected_events_full_frames__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 15,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:55:40.539529+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__selected_events_full_frames__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 74,
+        "policy_id": "selected_events_full_frames",
+        "repetition": 3,
+        "started_utc": "2026-11-17T20:57:42.003138+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__selected_events_hashes__r01.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 45,
+        "policy_id": "selected_events_hashes",
+        "repetition": 1,
+        "started_utc": "2026-11-17T20:57:04.521615+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__selected_events_hashes__r02.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 85,
+        "policy_id": "selected_events_hashes",
+        "repetition": 2,
+        "started_utc": "2026-11-17T20:58:12.150089+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    },
+    {
+      "failure": null,
+      "outcomes": {
+        "evidence_fulfillment": "complete",
+        "machine_execution": "completed",
+        "publication": "published",
+        "python_sink_delivery": "not_requested",
+        "recorder_finalization": "finalized"
+      },
+      "path": "raw/tic80__milky-way-in-tic-80__selected_events_hashes__r03.json",
+      "trial": {
+        "machine_id": "tic80",
+        "order_index": 133,
+        "policy_id": "selected_events_hashes",
+        "repetition": 3,
+        "started_utc": "2026-11-17T21:00:24.719195+00:00",
+        "workload_title": "Milky Way in TIC-80"
+      }
+    }
+  ]
+}

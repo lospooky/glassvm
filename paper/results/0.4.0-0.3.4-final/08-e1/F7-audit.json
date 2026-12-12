@@ -1,0 +1,142 @@
+{
+  "case": "F7",
+  "count": 9,
+  "rows": [
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "chip8",
+      "repetition": 1,
+      "source": "chip8-allow_incomplete-r1.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "chip8",
+      "repetition": 2,
+      "source": "chip8-allow_incomplete-r2.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "chip8",
+      "repetition": 3,
+      "source": "chip8-allow_incomplete-r3.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "pico8",
+      "repetition": 1,
+      "source": "pico8-allow_incomplete-r1.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "pico8",
+      "repetition": 2,
+      "source": "pico8-allow_incomplete-r2.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "pico8",
+      "repetition": 3,
+      "source": "pico8-allow_incomplete-r3.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "tic80",
+      "repetition": 1,
+      "source": "tic80-allow_incomplete-r1.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "tic80",
+      "repetition": 2,
+      "source": "tic80-allow_incomplete-r2.json"
+    },
+    {
+      "checks": {
+        "evidence_incomplete": true,
+        "evidence_receipt_published": true,
+        "machine_completed": true,
+        "overflow_channel_truncated_after_one_event": true,
+        "published": true,
+        "receipt_files_present": true,
+        "recorder_reports_incomplete_evidence": true,
+        "recording_complete": true
+      },
+      "machine": "tic80",
+      "repetition": 3,
+      "source": "tic80-allow_incomplete-r3.json"
+    }
+  ],
+  "source": "F6 allow-incomplete trials; no additional executions"
+}

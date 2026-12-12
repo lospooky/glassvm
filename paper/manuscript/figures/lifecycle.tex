@@ -1,0 +1,32 @@
+\resizebox{0.72\linewidth}{!}{%
+	\begin{tikzpicture}[
+			>=Stealth,
+			box/.style={draw=black!22, rounded corners=4pt, fill=blue!5, align=left,
+					text width=4cm, minimum height=0.8cm, inner sep=8pt, font=\sffamily\small},
+			flow/.style={->, line width=0.75pt, draw=black!65}
+		]
+		\node[box, text width=8.4cm] (request) at (0,0)
+		{\textbf{Request}\\[3pt]{\scriptsize Machine, artifact, configuration\\Inputs, controls, observation}};
+		\node[box, text width=8.4cm] (prep) at (0,-2.05)
+		{\textbf{Preparation}\\[3pt]{\scriptsize Validate execution; negotiate evidence and prerequisites}};
+		\node[box, fill=blue!11, draw=blue!45!black] (run) at (-2.5,-4.1) {\textbf{PreparedRun}\\[3pt]{\scriptsize Execution context}};
+		\node[box] (obs) at (2.5,-4.1)
+		{\textbf{PreparedObservation}\\[3pt]{\scriptsize Evidence and availability}};
+		\node[box, text width=8.4cm] (session) at (0,-6.15)
+		{\textbf{Bundle session}\\[3pt]{\scriptsize Execution and incremental normalization}};
+		\node[box, fill=teal!7, text width=8.4cm] (delivery) at (0,-8.2)
+		{\textbf{Deliver selected evidence}\\[3pt]{\scriptsize Synchronous emissions}};
+		\node[box, fill=teal!11, draw=teal!45!black, text width=8.4cm] (outcomes) at (0,-10.45)
+		{\textbf{Retrospective outcomes}\\[3pt]{\scriptsize Machine execution \quad Consumer delivery\\Evidence fulfillment (EvidenceReceipt)\\Recording (RecorderReceipt) and publication, if requested}};
+		\draw[flow] (request) -- (prep);
+		\draw[flow] (prep) -- (run);
+		\draw[flow] (prep) -- (obs);
+		\draw[flow] (run) -- (session);
+		\draw[flow] (obs) -- (session);
+		\draw[flow] (session) -- (delivery);
+		\draw[->, dashed, line width=0.75pt, draw=black!65] (session.west) -- ++(-1.2,0)
+		-- node[midway, left, align=right, font=\sffamily\scriptsize] {execution\\outcome}
+		++(0,-4.3) -- (outcomes.west);
+		\draw[flow] (delivery) -- (outcomes);
+	\end{tikzpicture}%
+}

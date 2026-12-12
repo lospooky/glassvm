@@ -1,0 +1,835 @@
+{
+  "approved_scope": "54-trial CE1 P3/P4 matrix",
+  "cases": [
+    {
+      "machine_id": "chip8",
+      "order_index": 1,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "chip8_00072a250d2f",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 2,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "chip8_00072a250d2f",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 3,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "chip8_00072a250d2f",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 4,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "chip8_00072a250d2f",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 5,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "chip8_00072a250d2f",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 6,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "chip8_00072a250d2f",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 7,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "chip8_dede54142a61",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 8,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "chip8_dede54142a61",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 9,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "chip8_dede54142a61",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 10,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "chip8_dede54142a61",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 11,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "chip8_dede54142a61",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 12,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "chip8_dede54142a61",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 13,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "chip8_010f9ab220f5",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 14,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "chip8_010f9ab220f5",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 15,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "chip8_010f9ab220f5",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 16,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "chip8_010f9ab220f5",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 17,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "chip8_010f9ab220f5",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 18,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "chip8_010f9ab220f5",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 19,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "hilbert-space-filling-curve",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 20,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "hilbert-space-filling-curve",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 21,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "hilbert-space-filling-curve",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 22,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "hilbert-space-filling-curve",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 23,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "hilbert-space-filling-curve",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 24,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "hilbert-space-filling-curve",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 25,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "flame",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 26,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "flame",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 27,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "flame",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 28,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "flame",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 29,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "flame",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 30,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "flame",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 31,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "pico-8-screensaver",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 32,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "pico-8-screensaver",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 33,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "pico-8-screensaver",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 34,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "pico-8-screensaver",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 35,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "pico-8-screensaver",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 36,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "pico-8-screensaver",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 37,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "boing-ball-demo",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 38,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "boing-ball-demo",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 39,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "boing-ball-demo",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 40,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "boing-ball-demo",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 41,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "boing-ball-demo",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 42,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "boing-ball-demo",
+      "workload_index": 0
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 43,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "guckidemo",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 44,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "guckidemo",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 45,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "guckidemo",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 46,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "guckidemo",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 47,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "guckidemo",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 48,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "guckidemo",
+      "workload_index": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 49,
+      "policy": "P3",
+      "repetition": 1,
+      "workload_id": "milky-way-in-tic-80",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 50,
+      "policy": "P4",
+      "repetition": 1,
+      "workload_id": "milky-way-in-tic-80",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 51,
+      "policy": "P3",
+      "repetition": 2,
+      "workload_id": "milky-way-in-tic-80",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 52,
+      "policy": "P4",
+      "repetition": 2,
+      "workload_id": "milky-way-in-tic-80",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 53,
+      "policy": "P4",
+      "repetition": 3,
+      "workload_id": "milky-way-in-tic-80",
+      "workload_index": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 54,
+      "policy": "P3",
+      "repetition": 3,
+      "workload_id": "milky-way-in-tic-80",
+      "workload_index": 2
+    }
+  ],
+  "completed_cases": [
+    "chip8__chip8_00072a250d2f__p3__r01",
+    "chip8__chip8_00072a250d2f__p4__r01",
+    "chip8__chip8_00072a250d2f__p3__r02",
+    "chip8__chip8_00072a250d2f__p4__r02",
+    "chip8__chip8_00072a250d2f__p4__r03",
+    "chip8__chip8_00072a250d2f__p3__r03",
+    "chip8__chip8_dede54142a61__p3__r01",
+    "chip8__chip8_dede54142a61__p4__r01",
+    "chip8__chip8_dede54142a61__p3__r02",
+    "chip8__chip8_dede54142a61__p4__r02",
+    "chip8__chip8_dede54142a61__p4__r03",
+    "chip8__chip8_dede54142a61__p3__r03",
+    "chip8__chip8_010f9ab220f5__p3__r01",
+    "chip8__chip8_010f9ab220f5__p4__r01",
+    "chip8__chip8_010f9ab220f5__p4__r02",
+    "chip8__chip8_010f9ab220f5__p3__r02",
+    "chip8__chip8_010f9ab220f5__p3__r03",
+    "chip8__chip8_010f9ab220f5__p4__r03",
+    "pico8__hilbert-space-filling-curve__p4__r01",
+    "pico8__hilbert-space-filling-curve__p3__r01",
+    "pico8__hilbert-space-filling-curve__p4__r02",
+    "pico8__hilbert-space-filling-curve__p3__r02",
+    "pico8__hilbert-space-filling-curve__p3__r03",
+    "pico8__hilbert-space-filling-curve__p4__r03",
+    "pico8__flame__p3__r01",
+    "pico8__flame__p4__r01",
+    "pico8__flame__p3__r02",
+    "pico8__flame__p4__r02",
+    "pico8__flame__p3__r03",
+    "pico8__flame__p4__r03",
+    "pico8__pico-8-screensaver__p4__r01",
+    "pico8__pico-8-screensaver__p3__r01",
+    "pico8__pico-8-screensaver__p3__r02",
+    "pico8__pico-8-screensaver__p4__r02",
+    "pico8__pico-8-screensaver__p3__r03",
+    "pico8__pico-8-screensaver__p4__r03",
+    "tic80__boing-ball-demo__p3__r01",
+    "tic80__boing-ball-demo__p4__r01",
+    "tic80__boing-ball-demo__p4__r02",
+    "tic80__boing-ball-demo__p3__r02",
+    "tic80__boing-ball-demo__p3__r03",
+    "tic80__boing-ball-demo__p4__r03",
+    "tic80__guckidemo__p3__r01",
+    "tic80__guckidemo__p4__r01",
+    "tic80__guckidemo__p4__r02",
+    "tic80__guckidemo__p3__r02",
+    "tic80__guckidemo__p3__r03",
+    "tic80__guckidemo__p4__r03",
+    "tic80__milky-way-in-tic-80__p3__r01",
+    "tic80__milky-way-in-tic-80__p4__r01",
+    "tic80__milky-way-in-tic-80__p3__r02",
+    "tic80__milky-way-in-tic-80__p4__r02",
+    "tic80__milky-way-in-tic-80__p4__r03",
+    "tic80__milky-way-in-tic-80__p3__r03"
+  ],
+  "host": {
+    "architecture": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "system": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "uv": "uv 0.12.1 (x86_64-unknown-linux-gnu)"
+  },
+  "order_seed": 20261108,
+  "pair_checks": [
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 1,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 2,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 3,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 1,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 2,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 3,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 1,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 2,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 3,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 1,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 2,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 3,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 1,
+      "workload_id": "flame"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 2,
+      "workload_id": "flame"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 3,
+      "workload_id": "flame"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 1,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 2,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 3,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 1,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 2,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 3,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 1,
+      "workload_id": "guckidemo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 2,
+      "workload_id": "guckidemo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 3,
+      "workload_id": "guckidemo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 1,
+      "workload_id": "milky-way-in-tic-80"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 2,
+      "workload_id": "milky-way-in-tic-80"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 3,
+      "workload_id": "milky-way-in-tic-80"
+    }
+  ],
+  "repetitions_per_policy_workload": 3,
+  "resource_limits": {
+    "concurrent_workers": 1,
+    "rss_monitor": "parent samples /proc/<pid>/status:VmHWM every 100 ms and terminates the worker above the limit",
+    "worker_peak_rss_bytes": 268435456,
+    "worker_process_wall_seconds": 600
+  },
+  "schema": "glassvm.paper.ce1_p3_p4_matrix",
+  "schema_version": "1.0.0",
+  "source": {
+    "glassvm_revision": "2c16482732a243c81c8c5f2f684a4beb8a023b85",
+    "machines_revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413",
+    "package_build_source_revisions": {
+      "glassvm": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+      "glassvm-machines": "c10b5359a28fc9966e1c24469b27570da06c77fe"
+    },
+    "published_pypi_wheels": {
+      "glassvm": {
+        "filename": "glassvm-0.4.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "24edfa265a3bca9fdc74050bf229dbce7d262dce7d316c8739957438bb83926f"
+      },
+      "glassvm-chip8": {
+        "filename": "glassvm_chip8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "fb31341ffc46e743de700beb85b20a2fbe120a715999ec43216c851db1ab108a"
+      },
+      "glassvm-pico8": {
+        "filename": "glassvm_pico8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "17ce397d5ae41838a70401852998e1af58ce9978813c23c8437b68ae219534d0"
+      },
+      "glassvm-tic80": {
+        "filename": "glassvm_tic80-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "df88467848fb892b5c47f460c30b2d63eeef6088f788f11eaadb62b60b8c9a81"
+      }
+    }
+  },
+  "status": "complete"
+}

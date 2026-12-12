@@ -1,0 +1,52 @@
+\resizebox{0.96\linewidth}{!}{%
+	\begin{tikzpicture}[
+			>=Stealth,
+			box/.style={draw=black!22, rounded corners=4pt, fill=blue!5, align=left,
+					text width=4.1cm, minimum height=1.05cm, inner sep=9pt, font=\sffamily\small},
+			support/.style={draw=black!22, rounded corners=4pt, fill=black!3, align=left,
+					text width=4.1cm, minimum height=0.75cm, inner sep=8pt, font=\sffamily\small},
+			arrow/.style={->, line width=0.75pt, draw=black!65},
+			label/.style={font=\sffamily\scriptsize, text=black!70, fill=white, inner sep=2pt}
+		]
+		\node[box] (facade) at (-5.8,0)
+		{\textbf{Python facade}\\[3pt]{\scriptsize \texttt{glassvm} runtime}};
+		\node[box] (provider) at (0,0)
+		{\textbf{Bundle provider}\\[3pt]{\scriptsize Installed Python wheel}};
+		\node[box, fill=teal!7] (consumer) at (5.8,0)
+		{\textbf{Python consumer}\\[3pt]{\scriptsize Caller-owned}};
+
+		\draw[dashed, draw=black!60] (-8.2,-1.45) -- (8.2,-1.45);
+		\node[label, anchor=south west] at (-8.2,-1.40) {Python};
+		\node[label, anchor=north west] at (-8.2,-1.50) {Rust};
+
+		\node[box, fill=blue!11, draw=blue!45!black] (core) at (-5.8,-3.2)
+		{\textbf{\texttt{glassvm\_core}}\\[3pt]{\scriptsize Execution contracts\\Evidence contracts}};
+		\node[box] (bundle) at (0,-3.2)
+		{\textbf{Machine bundle}\\[3pt]{\scriptsize Backend and session\\Normalizers}};
+		\node[box, fill=teal!7] (recorder) at (5.8,-3.2)
+		{\textbf{\texttt{glassvm\_recorder}}\\[3pt]{\scriptsize Python bridge (direct)\\Optional file recorder}};
+
+		\draw[arrow] (facade) -- (provider);
+		\node[label] at (-2.9,0.95) {discovers};
+		\draw[arrow] (provider) -- node[label,right] {binding} (bundle);
+		\draw[<->, line width=0.75pt, draw=black!65] (core) -- (bundle);
+		\node[label] at (-2.9,-2.05) {contracts};
+		\draw[arrow] (bundle) -- (recorder);
+		\node[label] at (2.9,-2.05) {emissions};
+		\draw[arrow] (recorder) -- node[label,right] {owned batches} (consumer);
+
+		\node[support] (normalizer) at (-5.8,-7.2)
+			{\texttt{glassvm\_normalizer\_}\\\texttt{contract}\\[3pt]{\scriptsize Capability definitions}};
+		\node[support] (registry) at (0,-7.2)
+			{\texttt{glassvm\_registry}\\[3pt]{\scriptsize Registers and looks up bundles}};
+		\node[support] (query) at (5.8,-7.2)
+			{\texttt{glassvm\_query}\\[3pt]{\scriptsize Queries selected evidence}};
+		\draw[->, dashed, draw=blue!45!black, line width=0.65pt]
+			([xshift=-0.9cm]core.south) -- node[label, left] {depends on} ([xshift=-0.9cm]normalizer.north);
+		\draw[->, dashed, draw=blue!45!black, line width=0.65pt]
+			(registry.north) -- (0,-5.45) -| ([xshift=0.9cm]core.south);
+		\draw[dashed, draw=blue!45!black, line width=0.65pt]
+			(query.north) -- (5.8,-5.45) -- (0,-5.45);
+		\node[label] at (2.9,-5.20) {depend on core types};
+	\end{tikzpicture}%
+}

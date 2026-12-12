@@ -1,0 +1,49 @@
+\section{Downstream Consumers}
+\label{sec:downstream}
+\label{sec:glass-garden}
+
+An experimental evidence interface is useful when callers can build their own
+analyses on top of it. To illustrate this, we built two small example Python consumers that
+operate across all three machines: Glass Garden summarizes an execution, and
+Glass Relay applies a shared behavioral protocol. Both consume emissions
+incrementally, without reading recorder files or retaining a whole-run trace.
+
+Glass Garden requests frame fingerprints and normalized events from the
+Cohort A programs and produces a postcard for each
+machine. It groups observations into 20 timeline buckets and maintains bounded
+event counters and the previous frame fingerprint. A firefly in each bucket
+shows how often consecutive fingerprints changed; the postcard also reports
+the evidence receipt.
+
+For each 600-frame program, the receipt was complete and all 599 adjacent
+fingerprint pairs changed. The postcards describe the selected evidence; the
+fireflies are not a motion, complexity, or quality score.
+
+Glass Relay illustrates how one downstream procedure can ask the same
+behavioral question across machines: does a program visibly respond when an
+input is pressed and restore its display when it is released? One generic
+comparator uses machine-provided input bindings, schedules input state at frame
+start, and observes input application and frame fingerprints over 120 frames.
+
+For each run, the comparator takes the initial frame fingerprint as the
+baseline. It checks that the display is at that baseline before each press,
+then looks for a different fingerprint while the input is held and a return to
+the baseline after release. It measures response and restoration delays from
+the accepted input coordinates, and checks that the display stays stable
+during the hold and after restoration. Each program is compared with its own
+baseline using the same rules.
+
+We wrote three \hyperref[app:controlled-programs]{program variants} for each
+machine. \emph{Reference} displays a marker while the input is held and clears it on
+release. \emph{Delayed} waits three frames before responding to a press; \emph{Stuck} displays
+the marker but does not clear it on release.
+
+The protocol presses at frames 12, 44, and 80, then releases at frames 20, 57,
+and 100. Both response and restoration have a one-frame deadline. We ran each
+variant twice per machine to check whether the comparator accepts the reference
+behavior and detects the two deliberately incorrect behaviors.
+
+On CHIP-8, PICO-8, and TIC-80, both runs of the reference program passed;
+both runs of each delayed and stuck control failed, as intended. Repetitions
+agreed on trial results and prepared identities. These results validate the
+protocol and its controls for the tested configurations.

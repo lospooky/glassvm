@@ -1,0 +1,375 @@
+{
+  "schema": "glassvm.paper_memory_experiment",
+  "schema_version": "1.1.0",
+  "started_utc": "2026-11-17T21:01:40.811060+00:00",
+  "machines": [
+    "chip8",
+    "pico8",
+    "tic80"
+  ],
+  "modes": [
+    "disabled",
+    "normalizer_null",
+    "recorder"
+  ],
+  "frame_limits": [
+    60000
+  ],
+  "repetitions": {
+    "disabled": {
+      "60000": 3
+    },
+    "normalizer_null": {
+      "60000": 3
+    },
+    "recorder": {
+      "60000": 3
+    }
+  },
+  "planned_trials": 27,
+  "randomized_job_order_seed": 20261108,
+  "realized_job_order": [
+    {
+      "order_index": 1,
+      "machine_id": "tic80",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 2,
+      "machine_id": "pico8",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 3,
+      "machine_id": "chip8",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 4,
+      "machine_id": "tic80",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 5,
+      "machine_id": "pico8",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 6,
+      "machine_id": "tic80",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 7,
+      "machine_id": "pico8",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 8,
+      "machine_id": "tic80",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 9,
+      "machine_id": "chip8",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 10,
+      "machine_id": "tic80",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 11,
+      "machine_id": "chip8",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 12,
+      "machine_id": "tic80",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 13,
+      "machine_id": "chip8",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 14,
+      "machine_id": "chip8",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 15,
+      "machine_id": "tic80",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 16,
+      "machine_id": "chip8",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 17,
+      "machine_id": "tic80",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 18,
+      "machine_id": "chip8",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 19,
+      "machine_id": "pico8",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 20,
+      "machine_id": "tic80",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 21,
+      "machine_id": "chip8",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 22,
+      "machine_id": "pico8",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 23,
+      "machine_id": "pico8",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 24,
+      "machine_id": "pico8",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 1
+    },
+    {
+      "order_index": 25,
+      "machine_id": "chip8",
+      "mode": "recorder",
+      "frame_limit": 60000,
+      "repetition": 2
+    },
+    {
+      "order_index": 26,
+      "machine_id": "pico8",
+      "mode": "normalizer_null",
+      "frame_limit": 60000,
+      "repetition": 3
+    },
+    {
+      "order_index": 27,
+      "machine_id": "pico8",
+      "mode": "disabled",
+      "frame_limit": 60000,
+      "repetition": 2
+    }
+  ],
+  "trial_policy": {
+    "warmups": 0,
+    "workers_at_a_time": 1,
+    "cpu_affinity": "inherit scheduler affinity; do not pin",
+    "background_load": "capture host load average and allowed CPUs before and after each trial; do not exclude trials by a load threshold",
+    "recorder_cleanup": "remove each per-trial temporary tree after recording its final metrics",
+    "campaign_order": "randomized jobs identified by campaign_order_index in each trial record"
+  },
+  "source": {
+    "glassvm": {
+      "revision": "2c16482732a243c81c8c5f2f684a4beb8a023b85",
+      "exact_tag": null,
+      "dirty": true,
+      "tracked_dirty": false,
+      "untracked_entry_count": 37
+    },
+    "machines": {
+      "revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413",
+      "exact_tag": null,
+      "dirty": false,
+      "tracked_dirty": false,
+      "untracked_entry_count": 0
+    },
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+    "machines_cargo_lock_sha256": "3de7165d53a6bbb6d583561edad103dc5579d3cb8011a4216f4330c98dbae814",
+    "locked_glassvm_crates": [
+      {
+        "name": "glassvm_chip8",
+        "version": "0.1.0",
+        "source": "workspace"
+      },
+      {
+        "name": "glassvm_core",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      {
+        "name": "glassvm_machine_conformance",
+        "version": "0.1.0",
+        "source": "workspace"
+      },
+      {
+        "name": "glassvm_normalizer_contract",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      {
+        "name": "glassvm_pico8",
+        "version": "0.1.0",
+        "source": "workspace"
+      },
+      {
+        "name": "glassvm_query",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      {
+        "name": "glassvm_recorder",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      {
+        "name": "glassvm_registry",
+        "version": "0.4.0",
+        "source": "registry+https://github.com/rust-lang/crates.io-index"
+      },
+      {
+        "name": "glassvm_tic80",
+        "version": "0.1.0",
+        "source": "workspace"
+      }
+    ],
+    "trial_binary_sha256": "4224306bd7e244913de33251230114044f0f39b7944823f8658c200197b8d1f4",
+    "trial_binary_origin": "cargo_compiler_artifact",
+    "host_system": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "host_machine": "x86_64",
+    "host_processor": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]"
+  },
+  "workloads": {
+    "chip8": {
+      "artifact_path": "chip8/fixtures/paper/octojam2title.ch8",
+      "artifact_sha256": "010f9ab220f55cc59645a6d05157b33a7099bac01037816ef06b74c2f8339b8a",
+      "configuration": {
+        "quirks": "chip8",
+        "cycles_per_frame": 12,
+        "machine_seed": 0
+      },
+      "input_schedule": "empty",
+      "normalized_event_kinds": [
+        "frame_completed",
+        "display_write",
+        "input_sampled"
+      ],
+      "capability": "chip8.visual_trajectory_motifs"
+    },
+    "pico8": {
+      "artifact_path": "pico8/fixtures/paper/fireintro.p8",
+      "artifact_sha256": "491888897d07e5699a5e411c9cb881181f313e6cad7b0dcfec2fd333ea0b833a",
+      "configuration": {
+        "cycles_per_frame": 1,
+        "instruction_budget": 500000,
+        "machine_seed": 0
+      },
+      "input_schedule": "empty",
+      "normalized_event_kinds": [
+        "frame_completed",
+        "input_applied",
+        "extension:glassvm.graphics_activity"
+      ],
+      "capability": "pico8.visual.motifs"
+    },
+    "tic80": {
+      "artifact_path": "tic80/fixtures/paper/game.tic",
+      "artifact_sha256": "f095a8ad534482a3aefbe0aa84c9b8bc47b74a89dd4202acbd5fc8b517995994",
+      "configuration": {
+        "cycles_per_frame": 1,
+        "runtime": "lua",
+        "machine_seed": 0
+      },
+      "input_schedule": "empty",
+      "normalized_event_kinds": [
+        "frame_completed",
+        "input_sampled",
+        "input_applied",
+        "extension:glassvm.graphics_activity",
+        "extension:tic80.trace"
+      ],
+      "capability": "tic80.visual.motifs"
+    }
+  },
+  "recorder_limits": {
+    "max_block_logical_bytes": 1048576,
+    "max_segment_records": 256,
+    "max_segment_logical_bytes": 2097152,
+    "max_buffered_bytes_per_channel": 1048576
+  },
+  "resource_limits": {
+    "max_worker_rss_bytes": 1073741824,
+    "max_trial_wall_seconds": 600,
+    "max_temporary_recorder_tree_bytes": 1073741824,
+    "monitor_interval_ms": 50,
+    "recorder_storage_measurement": "sum of regular-file sizes under the trial temporary directory",
+    "trial_concurrency": 1
+  },
+  "attempted_trials": 27,
+  "completed_trials": 27,
+  "resource_limited_trials": 0,
+  "failed_trials": 0,
+  "not_started_trials": 0,
+  "aborted_on_unexpected_trial": null,
+  "finished_utc": "2026-11-17T21:07:25.360156+00:00"
+}

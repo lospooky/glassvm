@@ -1,0 +1,4050 @@
+{
+  "groups": [
+    {
+      "arm_id": "all_events_full_frames",
+      "complete_count": 90,
+      "evidence_logical_bytes": {
+        "max": 33528329,
+        "median": 29893526.5,
+        "p95": 33299954,
+        "total": 2718642684
+      },
+      "machine_id": "chip8",
+      "outcomes": [
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        }
+      ],
+      "peak_rss_bytes": {
+        "max": 34095104,
+        "median": 33628160.0,
+        "p95": 33947648,
+        "total": 3026321408
+      },
+      "process_wall_seconds": {
+        "max": 2.435883301999638,
+        "median": 2.156983439499527,
+        "p95": 2.3513822730001266,
+        "total": 196.1515917930119
+      },
+      "recorder_directory_bytes": {
+        "max": 20705834,
+        "median": 18176837.5,
+        "p95": 20576952,
+        "total": 1656882621
+      },
+      "recorder_encoded_bytes": {
+        "max": 20573311,
+        "median": 18032145.0,
+        "p95": 20431399,
+        "total": 1641901242
+      },
+      "recorder_logical_bytes": {
+        "max": 33903889,
+        "median": 30282536.5,
+        "p95": 33686974,
+        "total": 2753285664
+      },
+      "trial_count": 90
+    },
+    {
+      "arm_id": "selected_events_hashes",
+      "complete_count": 90,
+      "evidence_logical_bytes": {
+        "max": 1725789,
+        "median": 696053.5,
+        "p95": 1553299,
+        "total": 72422763
+      },
+      "machine_id": "chip8",
+      "outcomes": [
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        }
+      ],
+      "peak_rss_bytes": {
+        "max": 33005568,
+        "median": 32661504.0,
+        "p95": 32849920,
+        "total": 2940977152
+      },
+      "process_wall_seconds": {
+        "max": 0.2700839339995582,
+        "median": 0.1445844744994247,
+        "p95": 0.22644252700047218,
+        "total": 14.229374796010234
+      },
+      "recorder_directory_bytes": {
+        "max": 1456817,
+        "median": 677243.0,
+        "p95": 1330633,
+        "total": 68085711
+      },
+      "recorder_encoded_bytes": {
+        "max": 1363566,
+        "median": 548411.0,
+        "p95": 1226621,
+        "total": 57033726
+      },
+      "recorder_logical_bytes": {
+        "max": 1783149,
+        "median": 720773.5,
+        "p95": 1605179,
+        "total": 74953743
+      },
+      "trial_count": 90
+    },
+    {
+      "arm_id": "all_events_full_frames",
+      "complete_count": 90,
+      "evidence_logical_bytes": {
+        "max": 26207003,
+        "median": 20967290.5,
+        "p95": 25255229,
+        "total": 1935440019
+      },
+      "machine_id": "pico8",
+      "outcomes": [
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        }
+      ],
+      "peak_rss_bytes": {
+        "max": 34205696,
+        "median": 33439744.0,
+        "p95": 34131968,
+        "total": 3014897664
+      },
+      "process_wall_seconds": {
+        "max": 4.233246699999654,
+        "median": 1.4687091044988847,
+        "p95": 4.045287459999599,
+        "total": 155.90802135399463
+      },
+      "recorder_directory_bytes": {
+        "max": 11411591,
+        "median": 10908708.5,
+        "p95": 11405348,
+        "total": 987978039
+      },
+      "recorder_encoded_bytes": {
+        "max": 10981147,
+        "median": 10731789.0,
+        "p95": 10978149,
+        "total": 970282305
+      },
+      "recorder_logical_bytes": {
+        "max": 26249043,
+        "median": 21009330.5,
+        "p95": 25297269,
+        "total": 1939443579
+      },
+      "trial_count": 90
+    },
+    {
+      "arm_id": "selected_events_hashes",
+      "complete_count": 90,
+      "evidence_logical_bytes": {
+        "max": 796550,
+        "median": 795007.5,
+        "p95": 796204,
+        "total": 71562087
+      },
+      "machine_id": "pico8",
+      "outcomes": [
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        }
+      ],
+      "peak_rss_bytes": {
+        "max": 33050624,
+        "median": 32428032.0,
+        "p95": 32972800,
+        "total": 2920869888
+      },
+      "process_wall_seconds": {
+        "max": 1.3191928899996128,
+        "median": 0.22197686600065936,
+        "p95": 1.103713266998966,
+        "total": 28.648561949001305
+      },
+      "recorder_directory_bytes": {
+        "max": 1307472,
+        "median": 765548.0,
+        "p95": 1199463,
+        "total": 74695215
+      },
+      "recorder_encoded_bytes": {
+        "max": 640130,
+        "median": 639093.5,
+        "p95": 640104,
+        "total": 57540822
+      },
+      "recorder_logical_bytes": {
+        "max": 826550,
+        "median": 825007.5,
+        "p95": 826204,
+        "total": 74262087
+      },
+      "trial_count": 90
+    },
+    {
+      "arm_id": "all_events_full_frames",
+      "complete_count": 90,
+      "evidence_logical_bytes": {
+        "max": 314917535,
+        "median": 266988359.5,
+        "p95": 314560155,
+        "total": 24948828126
+      },
+      "machine_id": "tic80",
+      "outcomes": [
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        }
+      ],
+      "peak_rss_bytes": {
+        "max": 39170048,
+        "median": 38428672.0,
+        "p95": 39079936,
+        "total": 3464863744
+      },
+      "process_wall_seconds": {
+        "max": 24.247948905000158,
+        "median": 10.364611077000518,
+        "p95": 17.724255289998837,
+        "total": 1032.772762680017
+      },
+      "recorder_directory_bytes": {
+        "max": 158976555,
+        "median": 158105039.5,
+        "p95": 158860626,
+        "total": 13649961456
+      },
+      "recorder_encoded_bytes": {
+        "max": 158002312,
+        "median": 157759133.0,
+        "p95": 158001221,
+        "total": 13610604054
+      },
+      "recorder_logical_bytes": {
+        "max": 314983575,
+        "median": 267048399.5,
+        "p95": 314614195,
+        "total": 24953955366
+      },
+      "trial_count": 90
+    },
+    {
+      "arm_id": "selected_events_hashes",
+      "complete_count": 90,
+      "evidence_logical_bytes": {
+        "max": 1041921,
+        "median": 1040272.5,
+        "p95": 1041780,
+        "total": 93633957
+      },
+      "machine_id": "tic80",
+      "outcomes": [
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        },
+        {
+          "evidence_fulfillment": "complete",
+          "machine_execution": "completed",
+          "publication": "published",
+          "python_sink_delivery": "not_requested",
+          "recorder_finalization": "finalized"
+        }
+      ],
+      "peak_rss_bytes": {
+        "max": 33202176,
+        "median": 32387072.0,
+        "p95": 33009664,
+        "total": 2920742912
+      },
+      "process_wall_seconds": {
+        "max": 6.385257982999974,
+        "median": 0.4710902200004057,
+        "p95": 4.845613997998953,
+        "total": 87.1382326400053
+      },
+      "recorder_directory_bytes": {
+        "max": 1848365,
+        "median": 1120741.0,
+        "p95": 1770957,
+        "total": 106555929
+      },
+      "recorder_encoded_bytes": {
+        "max": 831840,
+        "median": 830059.0,
+        "p95": 831240,
+        "total": 74716593
+      },
+      "recorder_logical_bytes": {
+        "max": 1083921,
+        "median": 1082272.5,
+        "p95": 1083780,
+        "total": 97413957
+      },
+      "trial_count": 90
+    }
+  ],
+  "schema_version": 1,
+  "trial_count": 540
+}

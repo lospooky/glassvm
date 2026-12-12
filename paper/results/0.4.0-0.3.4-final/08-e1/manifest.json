@@ -1,0 +1,20 @@
+{
+  "F7": "audit of the nine F6 allow_incomplete trials; no new launch",
+  "ordered_cases": [
+    "F1",
+    "F2",
+    "F2-D",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F8-C",
+    "F8-W",
+    "F8-F",
+    "F8-P",
+    "F9",
+    "F10"
+  ],
+  "scheduled_launches": 165,
+  "stage": "E1"
+}

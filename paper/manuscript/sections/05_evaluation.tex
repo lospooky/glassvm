@@ -1,0 +1,358 @@
+\section{Evaluation}
+\label{sec:evaluation}
+
+We evaluate the three requirements established in the \hyperref[sec:introduction]{Introduction}. Sections~\ref{sec:observation-cost} and~\ref{sec:memory} examine control over evidence production, retention, and resource costs. Section~\ref{sec:accounting-evaluation} evaluates accounting for requested and unfulfilled observations and failures. Section~\ref{sec:equivalence} examines reuse of the observation interface across machines with distinct semantics.
+
+\paragraph{Setup.}
+\label{sec:setup}
+The evaluation used GlassVM 0.4.0 and machine provider wheels 0.3.4,
+built from Git-tagged revisions \texttt{b7a95c2019e8} and
+\texttt{c10b5359a28f}, respectively. The Rust memory and timing trials
+built the machine examples from the recorded machine checkout with the
+published GlassVM 0.4.0 crates. Trials used independent processes on an
+x86-64 WSL2 host with CPython 3.12.13 and Rust 1.97.1. Timing trials ran
+serially without warmups. We report descriptive statistics for the tested
+workloads and configurations~\cite{kalibera2013}. Trial counts below refer
+to independent executions.
+
+Three program cohorts recur in the evaluation.
+Cohort A, the reference set, contains one fixed program per machine and is
+used for request-type, run-length, and sink-cost comparisons. Cohort B
+contains three programs per machine and is used for event-selection/frame-
+representation and Python-filtering comparisons. Cohort C contains 30
+programs per machine and is used to measure evidence-volume scaling.
+Programs in all cohorts were selected from the machine's publicly available corpora when their licenses permitted use in this study, they ran on the corresponding GlassVM bundle, and they required no interactive input.
+Appendix~\ref{app:programs}, \emph{Evaluation Programs}, documents each
+cohort's membership, sources, and digests.
+
+\subsection{Selective Observation and Evidence Volume}
+\label{sec:observation-cost}
+
+An \emph{observation request} is the caller's choice of what evidence to
+collect from an execution. To measure how that choice affects evidence
+volume, we compared the nine request types in Table~\ref{tab:observation-requests}.
+We ran each type on \hyperref[app:cohort-a]{Cohort A} at a 600-frame limit
+and with no scheduled input.
+\begin{table}[htbp]
+  \centering\small
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabularx}{\linewidth}{lX}
+    \toprule
+    Request type & Evidence selected \\
+    \midrule
+    Disabled & No evidence channels. \\
+    Lifecycle & Normalized run lifecycle events. \\
+    Selected events & A small set of normalized event kinds, chosen per machine. \\
+    All events & All available normalized event kinds. \\
+    Native summary & The machine's native execution summary. \\
+    Frame fingerprints & A fingerprint for each completed frame. \\
+    Full frames & The full artifact for each completed frame. \\
+    Visual summary & A derived visual capability and its event and frame-fingerprint prerequisites. \\
+    Mixed & The visual-summary selection plus the native execution summary. \\
+    \bottomrule
+  \end{tabularx}
+  \caption{Observation request types compared on the reference program for each machine.}
+  \label{tab:observation-requests}
+\end{table}
+\FloatBarrier
+
+For the \emph{selected events} request type, we chose a subset of normalized
+event kinds for each machine. All three subsets included frame completion.
+The CHIP-8 subset also included display writes and input samples; the PICO-8
+subset included input application and graphics activity; and the TIC-80
+subset included input application, input samples, graphics activity, and
+trace events.
+
+Each request type ran five times per machine, for 135 executions. All of them completed,
+fulfilled their requested evidence, finalized and published their reference recording.
+Repetitions agreed on evidence item counts and logical byte totals. Each
+frame-only request emitted 600 frame artifacts per run. In those runs, full frames
+occupied about 71, 70, and 922 times the logical volume of their respective fingerprints for
+CHIP-8, PICO-8, and TIC-80, respectively.
+
+Because Cohort A uses one reference program per machine, those results show
+request effects only for those programs. We therefore isolated event
+selection and frame representation on \hyperref[app:cohort-b]{Cohort B},
+which contains three programs per machine, to see how these choices affect
+per-run evidence volume across different programs.
+Five request types ran three times each: disabled observation, plus
+four combinations of event scope and frame representation. Selected events
+and all events are denoted S and A; frame hashes and full frames are H and F.
+The combinations are S+H, A+H, S+F, and A+F, for 135 executions total.
+Comparing S+H with A+H, median logical evidence per run rose from 0.63 to
+10.66~MiB on CHIP-8, from 0.76 to 1.12~MiB on PICO-8, and from 0.99 to
+1.35~MiB on TIC-80. Comparing S+F with A+F, it rose from 19.32 to 29.36~MiB
+on CHIP-8, from 19.44 to 19.80~MiB on PICO-8, and from 248.56 to 249.20~MiB
+on TIC-80. Full-frame evidence dominated the latter two comparisons, while
+event selection made a larger difference on CHIP-8. Figure~\ref{fig:observation-policy-volume}
+shows the median volume for all five request types.
+
+We also tested whether source-side event selection reduces the data a
+downstream consumer processes without changing its result. For each Cohort B
+program, paired runs requested frame fingerprints and computed the same
+event summary. In one run, GlassVM selected the summary's event kinds before
+delivery; in the paired run, all normalized events reached a Python consumer,
+which applied the same filter downstream. The summaries and machine results
+matched in all 27 pairs. Source-side selection reduced median logical bytes
+delivered to the Python consumer from 11.25 to 0.69~MiB on CHIP-8, 1.20 to
+0.83~MiB on PICO-8, and 1.60 to 1.20~MiB on TIC-80.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.96\linewidth]{generated/section5_observation_policy_volume.pdf}
+  \caption{Median logical evidence per run for Cohort B (nine trials per
+    machine and request type). Off disables observation; S/A select a subset
+    or all normalized event kinds; H/F request frame fingerprints or full
+    frames. Blue bars show fingerprints and hatched teal bars show full frames;
+    lighter shades select events and darker shades select all events. The vertical
+    axis is symmetric-log.}
+  \label{fig:observation-policy-volume}
+\end{figure}
+
+\hypertarget{cohort-c-volume}{}Per-run volumes do not show how evidence accumulates when a campaign covers
+many programs. We therefore measured cumulative evidence volume for the compact S+H and full-evidence A+F requests across \hyperref[app:cohort-c]{Cohort C},
+comprised of 30 programs per machine. Each run was limited to 600 frames, and
+each program ran three times under each request using the reference recorder.
+That gives 540 executions: 3 machines × 30 programs per machine × 3 repetitions × 2 request types. All completed with fulfilled evidence and published recordings.
+
+Across Cohort C, the 270 executions for each request type produced cumulative
+totals of 0.221~GiB of logical evidence for S+H and 27.57~GiB for A+F. Thus,
+A+F produced 124.6 times as much logical evidence. Table~\ref{tab:selection}
+breaks these totals down by machine.
+
+Across those same executions, encoded recorder blocks totalled 0.176~GiB
+for S+H and 15.11~GiB for A+F. The corresponding published run directories
+occupied 0.232 and 15.18~GiB in aggregate, including metadata and file
+overhead. The volume gap reflects two changes in A+F: it includes all
+normalized event kinds and stores full frame artifacts instead of fingerprints.
+
+\begin{table}[H]
+  \centering\small
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrrr}
+    \toprule
+    Machine & S+H & A+F & A+F / S+H \\
+    \midrule
+    CHIP-8 & 0.067 & 2.53 & \(37.5\times\) \\
+    PICO-8 & 0.067 & 1.80 & \(27.0\times\) \\
+    TIC-80 & 0.087 & 23.24 & \(266.5\times\) \\
+    \midrule
+    Total  & 0.221 & 27.57 & \(124.6\times\) \\
+    \bottomrule
+  \end{tabular}
+  \caption{Cumulative logical evidence in GiB across Cohort C. S+H pairs
+    selected events with fingerprints; A+F pairs all events with full frames.
+    Each request type contributes 90 trials per machine. Ratios use unrounded
+    totals; logical evidence counts payload bytes before recorder encoding.}
+  \label{tab:selection}
+\end{table}
+
+\Needspace{10\baselineskip}
+\subsection{Incremental Processing and Lifecycle Cost}
+\label{sec:memory}
+
+To measure how evidence-handling choices affect memory and storage as
+executions grow longer, we compared three setups on Cohort A at 600, 6,000, 60,000, and 600,000 frames.
+\emph{Retain} kept every emission in memory. \emph{Reduce} processed evidence
+online: a bounded visual-summary reducer counted selected event and frame
+statistics, including changes and repeats between successive frame
+fingerprints, while a null sink discarded emissions instead of retaining
+them. \emph{Record} persisted selected evidence with the reference recorder.
+
+For each machine and run length, all three setups used the same configuration,
+empty input schedule, and request for normalized events, frame hashes, and
+the visual summary. Peak RSS was measured using Linux \texttt{VmHWM}. Each
+execution was capped at 1~GiB RSS and 600 seconds; recorder executions also
+had a 1~GiB temporary-storage cap.
+
+Across a 1,000-fold increase in run length, Reduce stayed between 5.24 and
+5.64~MiB in median peak RSS across machines and lengths. Retain reached
+median peaks of 580~MiB for CHIP-8, 381~MiB for PICO-8, and 565~MiB for
+TIC-80 at 60,000 frames. At 600,000 frames, the single Retain execution for
+each machine reached the 1~GiB RSS ceiling.
+
+At 600,000 frames, the three Record executions for PICO-8 and TIC-80 had
+median peak RSS of 6.90 and 6.47~MiB, respectively. The three CHIP-8 Record
+executions had sampled peak RSS around 6.3~MiB. As
+Figure~\ref{fig:memory-recorder-volume} (left) shows, memory grew under
+Retain but remained low under Reduce and Record.
+
+The PICO-8 and TIC-80 Record executions completed, writing 647 and 840~MiB
+of encoded recorder data, respectively. All three CHIP-8 Record executions
+reached the storage ceiling. Figure~\ref{fig:memory-recorder-volume} (right)
+shows how logical evidence and encoded recorder data grew with run length.
+
+To examine memory use with Python providers and bounded framework buffering
+across more programs and observation choices, we repeated the 540 Cohort C
+configurations from the cumulative evidence-volume comparison in
+Section~\ref{sec:observation-cost} in Python worker processes. This pass reproduced the same per-run logical-
+evidence, encoded-recorder, and published-directory totals. Median peak RSS
+ranged from 30.9 to 31.1~MiB for S+H and from 31.9 to 36.6~MiB for A+F.
+These measurements include the Python interpreter and provider bindings; the
+lower RSS figures above come from Rust executables.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.93\linewidth]{generated/section5_memory_and_recorder_volume.pdf}
+  \caption{Process memory and recorder evidence across run lengths, with one
+    row per machine. Memory bars span observed minima and maxima. Points
+    through 60,000 frames summarize three trials. Crosses mark the 1~GiB RSS
+    limit reached by each machine's single Retain trial at 600,000 frames, and
+    the 1~GiB total temporary-storage limit reached by all three CHIP-8 Record
+    trials at that length.}
+  \label{fig:memory-recorder-volume}
+\end{figure}
+
+\Needspace{5\baselineskip}
+To measure the time cost of producing and delivering evidence, we ran
+two dedicated timing comparisons on Cohort A at 60,000 frames. Lifecycle time includes
+machine execution and evidence handling; for Record it also includes
+recorder finalization and publication.
+
+The Rust comparison isolates the cost of observation and recording. It compares
+disabled observation with Reduce and Record, using three executions per
+machine for each setup. Table~\ref{tab:rust-timing} shows the additional
+time associated with observation and recording for each machine.
+
+\begin{table}[htbp]
+  \centering\small
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrr}
+    \toprule
+    Machine & Reduce vs. disabled & Record vs. Reduce \\
+    \midrule
+    CHIP-8 & +6.32 & +10.24 \\
+    PICO-8 & +2.61 & +5.23 \\
+    TIC-80 & +8.60 & +7.52 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Differences between median Rust lifecycle times, in seconds, at
+    60,000 frames. Each setup ran three times per machine. Record includes
+    finalization and publication.}
+  \label{tab:rust-timing}
+\end{table}
+
+\FloatBarrier
+The second comparison focuses on the cost of delivering evidence to Python consumers and the recorder.
+To do so, we ran five modes ten times per machine
+(150 executions): observation disabled, the visual request with no external
+sink, a Python consumer, the reference Rust recorder, and both of them together.
+The observed runs used the same program, configuration, frame limit, and
+visual request. The no-external-sink mode is analogous to Reduce.
+
+Table~\ref{tab:delivery-cost} reports the disabled and observed baseline
+times, then compares each delivery mode with the observed baseline using
+differences paired by machine and repetition.
+
+\begin{table}[htbp]
+  \centering\small
+  \renewcommand{\arraystretch}{1.2}
+  \begin{tabular}{lrrrrr}
+    \toprule
+    & \multicolumn{2}{c}{Absolute (s)} & \multicolumn{3}{c}{$\Delta$ vs. no sink (s)} \\
+    \cmidrule(lr){2-3}\cmidrule(lr){4-6}
+    Machine & Disabled & No sink & Python & Recorder & Both \\
+    \midrule
+    CHIP-8 & 0.08 & 6.53 & +1.74 & +10.24 & +12.40 \\
+    PICO-8 & 13.72 & 16.01 & +0.98 & +5.49 & +6.18 \\
+    TIC-80 & 4.02 & 12.58 & +1.29 & +7.25 & +8.87 \\
+    \bottomrule
+  \end{tabular}
+  \caption{Python lifecycle times at 60,000 frames. Each mode ran ten times per
+    machine. Absolute values are medians; differences are medians paired by
+    repetition. Recorder times include finalization and publication.}
+  \label{tab:delivery-cost}
+\end{table}
+
+On CHIP-8, the visual request enables per-instruction step recording, whereas
+the disabled request uses frame-at-a-time execution. The measured median
+lifecycle time rose from 0.08 seconds without observation to 6.53 seconds with
+the visual request and no external sink; CHIP-8 also showed the largest effect
+of event selection on evidence volume in Section~\ref{sec:observation-cost}.
+
+\subsection{Fulfillment and Failure Accounting}
+\label{sec:accounting-evaluation}
+
+Missing evidence can have different explanations: it may have been unavailable,
+undelivered, or successfully delivered with no matching observations. Machine
+and recording failures introduce further outcomes to account for. We tested how
+GlassVM reports these cases across 165 fault and conformance checks spanning
+preparation, execution, delivery, and publication, shown in Table~\ref{tab:fault-cases}.
+
+Synthetic catalogs derived from
+each bundle's input declarations also exercised shared and transitive
+prerequisites.
+
+\begin{table}[H]
+\centering\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\linewidth}{l r X}
+\toprule
+Condition & Cases & Observed contractual outcome \\
+\midrule
+Unsupported required / supported request & 30 & Unsupported capability, event, or native kind rejected in preparation; supported control accepted. \\
+Optional capability / dependency closure & 18 & Unavailable optional capability reported; synthetic shared and transitive dependencies resolved. \\
+Python callback / sink rejection & 36 & Delivery failure reported for callback exceptions or rejected emissions. \\
+Budget exhaustion & 18 & Nine runs interrupted on failure; nine allowed incomplete evidence and published recordings. \\
+Recorder create / write / finalize & 27 & Recorder failure reported; publication prevented. \\
+Publication collision & 9 & Finalized recording remained unpublished. \\
+Guest fault & 9 & Machine fault reported independently of evidence fulfillment. \\
+External termination & 9 & Staging remained; no publication or returned outcome. \\
+Zero-frame request & 9 & Frame channel complete with zero items. \\
+\bottomrule
+\end{tabularx}
+\caption{Controlled preparation, delivery, execution, and persistence checks. Case counts include repetitions; the dependency-closure and sink-rejection checks use synthetic test contexts.}
+\label{tab:fault-cases}
+\end{table}
+
+\begin{samepage}
+We also checked how receipts describe missing evidence. In nine runs that
+allowed incomplete evidence after budget exhaustion, finalized recordings were
+published and every evidence receipt reported incomplete fulfillment. In a
+separate zero-frame case, a run ended before emitting a frame, and its receipt
+reported fulfilled delivery of zero frame items. The receipt distinguishes a
+fulfilled request that produced no frame items from a frame channel that was
+not requested.
+\end{samepage}
+
+\subsection{Cross-Machine Contract Reuse and Evidence Consistency}
+\label{sec:equivalence}
+
+The shared contract gives experiments the same way to request evidence and
+inspect execution results across bundles, while each bundle supplies its own
+evidence semantics. We exercised that interface on all three machines and
+checked consistency within each machine.
+
+We first examined whether changing the observation request changed the
+reported execution outcome. For each machine, we used its Cohort A reference
+program and the same configuration across nine request types. Each request ran
+three times for 600 frames, giving 81 executions.
+
+All nine preparations for a machine had the same prepared execution identity.
+The reported frame and cycle counts, termination reason, boot result, and fault
+value agreed across requests. Frame fingerprints also agreed wherever both
+requests produced them. This establishes consistency for the compared outcomes
+of these programs and requests.
+
+We then compared evidence delivered to an online Python consumer with the
+same execution's evidence read from the Rust recorder. This comparison used
+the reference variants of the \hyperref[app:controlled-programs]{Glass Relay
+input programs}, one per machine, written for the experiments. Each displayed a marker while an input
+was held and returned to its baseline display after release. A scheduled input
+sequence drove each 120-frame run.
+
+Both consumers received evidence from the same execution. We exercised ten
+observation requests, ranging from no evidence to combinations of normalized
+events, native evidence, frames, a visual capability, input values, and a final
+snapshot. Each request ran three times per machine, for 90 executions. In the
+mixed request with input values and a final snapshot, each run delivered 120
+input-value records and one snapshot per machine.
+
+All runs completed with successful delivery and publication. The Python and
+recorder results agreed on prepared-run and prepared-observation identities,
+records in each channel's order, capability outputs and receipts, evidence
+receipts, machine results, and recorder receipts. We compared logical records
+and capability results separately from recorder receipts and publication
+status, preserving each channel's order. The same comparison procedure and
+contract types applied to all three bundles, with machine-specific evidence
+interpreted within each bundle's semantics.

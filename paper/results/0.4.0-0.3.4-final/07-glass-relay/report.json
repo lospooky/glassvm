@@ -1,0 +1,425 @@
+{
+  "control_matrix_passed": true,
+  "packages": {
+    "glassvm": "0.4.0",
+    "glassvm-chip8": "0.3.4",
+    "glassvm-pico8": "0.3.4",
+    "glassvm-tic80": "0.3.4"
+  },
+  "protocol": {
+    "frame_limit": 120,
+    "machines": [
+      {
+        "configuration": {
+          "cycles_per_frame": 128,
+          "machine_seed": 0,
+          "quirks": "chip8"
+        },
+        "configuration_schema": {
+          "id": "chip8.machine_configuration",
+          "version": {
+            "major": 2,
+            "minor": 0,
+            "patch": 0
+          }
+        },
+        "input_id": "chip8.key.0",
+        "input_schema": {
+          "id": "chip8.input.key",
+          "version": {
+            "major": 1,
+            "minor": 0,
+            "patch": 0
+          }
+        },
+        "machine_id": "chip8",
+        "pressed": true,
+        "released": false
+      },
+      {
+        "configuration": {
+          "cycles_per_frame": 1,
+          "instruction_budget": 500000,
+          "machine_seed": 0
+        },
+        "configuration_schema": {
+          "id": "pico8.machine_configuration",
+          "version": {
+            "major": 1,
+            "minor": 0,
+            "patch": 0
+          }
+        },
+        "input_id": "pico8.button.0",
+        "input_schema": {
+          "id": "pico8.input.button",
+          "version": {
+            "major": 1,
+            "minor": 0,
+            "patch": 0
+          }
+        },
+        "machine_id": "pico8",
+        "pressed": true,
+        "released": false
+      },
+      {
+        "configuration": {
+          "cycles_per_frame": 1,
+          "machine_seed": 0,
+          "runtime": "lua"
+        },
+        "configuration_schema": {
+          "id": "tic80.machine_configuration",
+          "version": {
+            "major": 1,
+            "minor": 0,
+            "patch": 0
+          }
+        },
+        "input_id": "tic80.gamepad",
+        "input_schema": {
+          "id": "tic80.input.gamepad",
+          "version": {
+            "major": 1,
+            "minor": 0,
+            "patch": 0
+          }
+        },
+        "machine_id": "tic80",
+        "pressed": 1,
+        "released": 0
+      }
+    ],
+    "repetitions": 2,
+    "response_deadline_frames": 1,
+    "restoration_deadline_frames": 1,
+    "schema": "glass-relay.experiment",
+    "trials": [
+      {
+        "press": 12,
+        "release": 20
+      },
+      {
+        "press": 44,
+        "release": 57
+      },
+      {
+        "press": 80,
+        "release": 100
+      }
+    ],
+    "version": 1
+  },
+  "python": "3.12.13",
+  "runs": [
+    {
+      "artifact_sha256": "b240dc5dfddae9464d93bf79f93fcc67b4dbaa4635d5e1f366c21b5a8f74f2b3",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 15360,
+        "frames": 120,
+        "termination": "Timeout"
+      },
+      "machine_id": "chip8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "reference"
+    },
+    {
+      "artifact_sha256": "b240dc5dfddae9464d93bf79f93fcc67b4dbaa4635d5e1f366c21b5a8f74f2b3",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 15360,
+        "frames": 120,
+        "termination": "Timeout"
+      },
+      "machine_id": "chip8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "reference"
+    },
+    {
+      "artifact_sha256": "af532001609e3a57b6174a8752674bc3833db08234f40555ceff177bd578d063",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 15360,
+        "frames": 120,
+        "termination": "Timeout"
+      },
+      "machine_id": "chip8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "delayed"
+    },
+    {
+      "artifact_sha256": "af532001609e3a57b6174a8752674bc3833db08234f40555ceff177bd578d063",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 15360,
+        "frames": 120,
+        "termination": "Timeout"
+      },
+      "machine_id": "chip8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "delayed"
+    },
+    {
+      "artifact_sha256": "2e6bf5ede4792dff1522dca14d955421c2514bce6ae190033e792d7c9eea337a",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 15360,
+        "frames": 120,
+        "termination": "Timeout"
+      },
+      "machine_id": "chip8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "stuck"
+    },
+    {
+      "artifact_sha256": "2e6bf5ede4792dff1522dca14d955421c2514bce6ae190033e792d7c9eea337a",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 15360,
+        "frames": 120,
+        "termination": "Timeout"
+      },
+      "machine_id": "chip8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "stuck"
+    },
+    {
+      "artifact_sha256": "488f43ed94dbc4fb782e8bb3c28f9f29b930276239b95af48effbc361685d7f0",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "pico8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "reference"
+    },
+    {
+      "artifact_sha256": "488f43ed94dbc4fb782e8bb3c28f9f29b930276239b95af48effbc361685d7f0",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "pico8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "reference"
+    },
+    {
+      "artifact_sha256": "3fda2d23493e8a5bb0f8314ffd96c6cd91021c617efc18139ba70f920ed54eee",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "pico8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "delayed"
+    },
+    {
+      "artifact_sha256": "3fda2d23493e8a5bb0f8314ffd96c6cd91021c617efc18139ba70f920ed54eee",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "pico8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "delayed"
+    },
+    {
+      "artifact_sha256": "3c24728e2f60c539d1da52ea20a70fe1263827f04cdc10359d8ecd297e0b5b3e",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "pico8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "stuck"
+    },
+    {
+      "artifact_sha256": "3c24728e2f60c539d1da52ea20a70fe1263827f04cdc10359d8ecd297e0b5b3e",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "pico8",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "stuck"
+    },
+    {
+      "artifact_sha256": "9936afe6dfa28aceb48225d366a1e054dc4868e3ced1c7c39db33d13eece155a",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "tic80",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "reference"
+    },
+    {
+      "artifact_sha256": "9936afe6dfa28aceb48225d366a1e054dc4868e3ced1c7c39db33d13eece155a",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "tic80",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "reference"
+    },
+    {
+      "artifact_sha256": "02b19eb4e9cf5d5642e726bd1382661cb58144075b689b37103dff953f6bc01d",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "tic80",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "delayed"
+    },
+    {
+      "artifact_sha256": "02b19eb4e9cf5d5642e726bd1382661cb58144075b689b37103dff953f6bc01d",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "tic80",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "delayed"
+    },
+    {
+      "artifact_sha256": "ff97356a1a000539672870caceb8bc0479afd5e7b6c996cfe1097e70d0256f83",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "tic80",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 1,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "stuck"
+    },
+    {
+      "artifact_sha256": "ff97356a1a000539672870caceb8bc0479afd5e7b6c996cfe1097e70d0256f83",
+      "evidence_status": "complete",
+      "execution": {
+        "boot_success": true,
+        "cycles": 120,
+        "frames": 120,
+        "termination": "frame_limit"
+      },
+      "machine_id": "tic80",
+      "protocol_status": null,
+      "repeatable": null,
+      "repetition": 2,
+      "response_delays": null,
+      "restoration_delays": null,
+      "variant": "stuck"
+    }
+  ],
+  "schema": "glass-relay.report",
+  "version": 1
+}

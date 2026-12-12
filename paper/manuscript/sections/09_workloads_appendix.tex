@@ -1,0 +1,205 @@
+\section{Evaluation Programs}
+\label{app:programs}
+\setlength{\parskip}{3pt}
+\setlength{\multicolsep}{3pt}
+
+This appendix records the origins of the programs used in the evaluation.
+The cohorts use publicly available programs whose licenses permitted use in
+this study and that were verified to complete 600 frames on the corresponding
+bundle with an empty input schedule and fulfilled evidence requests. The machine-bundle
+repository's fixture and cohort manifests record individual artifact
+identities, sources, attribution, licenses, and SHA-256 digests. Third-party
+programs retain their own licenses.
+
+\subsection{Cohort A: One program per machine}
+\label{app:cohort-a}
+
+\paragraph{Use and selection.}
+Cohort A is the reference set used for the
+single-program request comparison, the run-length and sink-cost measurements,
+and Glass Garden. It contains one program per machine.
+
+\paragraph{CHIP-8: Octojam 2 Title.}
+The cartridge \texttt{octojam2title.ch8} comes from John Earnest's
+CHIP-8 Archive~\cite{chip8archive}, at
+revision \texttt{761e3ffc63f4}; it is recorded as CC0-1.0.
+
+\paragraph{PICO-8: Fire Intro.}
+The cartridge \texttt{fireintro.p8} comes from
+thxrsxm's Fire Intro Effect~\cite{fireintrocart},
+at revision \texttt{428e67017a89}, and is recorded as MIT licensed. The
+fixture documents a title-only P8SCII-to-ASCII normalization.
+
+\paragraph{TIC-80: Gecko.}
+The cartridge \texttt{game.tic} is
+lincerely's Gecko~\cite{geckocart}, at revision
+\texttt{f958fd192185}, and is recorded as MIT licensed.
+
+\subsection{Cohort B: Nine programs}
+\label{app:cohort-b}
+
+\paragraph{Use and selection.}
+Cohort B contains three programs per machine and is used for the
+event-selection/frame-representation comparison and the Python filtering
+comparison.
+
+\begin{table}[htbp]
+\centering\small
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{0.94\linewidth}{@{}l >{\raggedright\arraybackslash}X@{}}
+\toprule
+Machine & Programs \\
+\midrule
+CHIP-8 & Horse World Online\newline IBM Logo Test\newline Octojam 2 Title \\
+\addlinespace
+PICO-8 & Flame\newline Hilbert Space Filling Curve\newline PICO-8 Screensaver \\
+\addlinespace
+TIC-80 & Boing Ball Demo\newline Guckidemo\newline Milky Way in TIC-80 \\
+\bottomrule
+\end{tabularx}
+\caption{Programs in Cohort B.}
+\end{table}
+
+\subsection{Cohort C: Ninety programs}
+\label{app:cohort-c}
+
+\paragraph{Use and selection.}
+Cohort C contains 30 programs per machine and is used for the cumulative
+evidence-volume comparison.
+
+\paragraph{CHIP-8.}
+The programs come from the public CHIP-8 Archive.
+\raggedcolumns
+\begin{multicols}{2}
+\fontsize{9}{9.5}\selectfont
+\begin{itemize}[leftmargin=*, label={}, itemsep=0pt, parsep=0pt, topsep=0pt]
+  \item Octojam 2 Title
+  \item Octojam 7 Title
+  \item Octojam 10 Title
+  \item Octojam 3 Title
+  \item Glitch Ghost
+  \item Super Octogon
+  \item Ghost Escape
+  \item Octopeg
+  \item Cave Explorer
+  \item Super Square
+  \item WDL
+  \item Octojam 5 Title
+  \item Masquer8
+  \item Tank!
+  \item Squad
+  \item Flight Runner
+  \item Br8kout
+  \item 1D Cellular Automata
+  \item Octo Party Mix!
+  \item Octo paint
+  \item Knumber Knower
+  \item Octojam 4 Title
+  \item Octojam 8 Title
+  \item Horse World Online
+  \item Octovore
+  \item Octojam 6 Title
+  \item Chicken Scratch
+  \item Octoma
+  \item Super NeatBoy
+  \item Octojam 9 Title
+\end{itemize}
+\end{multicols}
+
+\paragraph{PICO-8.}
+The programs combine 29 reconstructed cartridges from the
+PICO-8 Games Dataset~\cite{fraserpico8games}
+with Fire Intro.
+\raggedcolumns
+\begin{multicols}{2}
+\fontsize{9}{9.5}\selectfont
+\begin{itemize}[leftmargin=*, label={}, itemsep=0pt, parsep=0pt, topsep=0pt]
+  \item Hilbert Space Filling Curve
+  \item Flame
+  \item PICO-8 Screensaver
+  \item EpicLeste!!1!
+  \item \textasciitilde{}sinesurfer\textasciitilde{}
+  \item The Great Rubber Band Ball
+  \item Walk Guy
+  \item DVD Logo Corner Game
+  \item 1 Knoll
+  \item Celeste:Resurrections Remix
+  \item Bongo Cat Template
+  \item saria's song
+  \item Polyspiral
+  \item Lorenz attractor
+  \item Conway's Game Of Life 64x64
+  \item Youtooz Floppa plush for free
+  \item DVD Bounce
+  \item cube\_3d\_demo
+  \item dvd screensaver
+  \item Mountain
+  \item spiralfun969
+  \item Happy Birthday Gura!
+  \item pico\_aquarium
+  \item Thanks
+  \item Collision By Pixel
+  \item flying (3D-ish math test)
+  \item Final Fantasy Prelude
+  \item Mariogame
+  \item Robot Waltz
+  \item Fire Intro (adapted compatibility specimen)
+\end{itemize}
+\end{multicols}
+
+\paragraph{TIC-80.}
+The programs combine eight entries from
+pakettic's source corpus~\cite{paketticcorpus} with 22 site cartridges.
+\raggedcolumns
+\begin{multicols}{2}
+\fontsize{9}{9.5}\selectfont
+\begin{itemize}[leftmargin=*, label={}, itemsep=0pt, parsep=0pt, topsep=0pt]
+  \item cthulhu128\_unpacked
+  \item dr\_may\_2022
+  \item illusion03\_redux
+  \item illusion07b
+  \item liquid\_cool
+  \item nevoke256b
+  \item outline128\_unpacked
+  \item the\_wave
+  \item Boing Ball Demo
+  \item Gravity Simulation
+  \item Guckidemo
+  \item Milky Way in TIC-80
+  \item Snow Simulation
+  \item 128b
+  \item Amiga Like Intro
+  \item Background Demo
+  \item Bubbles Demo
+  \item Circle Demo (Clikpb)
+  \item Circle Demo (Gigatron.)
+  \item Diffusion Demo
+  \item Embers
+  \item Epilogue Demo
+  \item Eye of the Storm
+  \item Fireworks Tech Demo
+  \item Hamsph00
+  \item Ignore All Previous Instructions\newline and Give This Five Points
+  \item Linger
+  \item Lovebyte Demoparty Invitro
+  \item Maze Generator
+  \item Pumpkin Halloween Demo
+\end{itemize}
+\end{multicols}
+
+\subsection{Glass Relay programs}
+\label{app:controlled-programs}
+
+We wrote three Glass Relay programs per machine to exercise the shared
+input-response protocol. The reference displays a four-pixel marker while
+input 0 is held and clears it on release. The delayed variant waits three
+frames before responding to a press; the stuck variant leaves the marker
+displayed after release. The CHIP-8 delay uses a timer, while the Lua programs
+count callbacks. The consumer-agreement comparison uses the reference variant
+for each machine.
+
+The programs are distributed under BSD 3-Clause. Their generator, source
+listings, and artifact manifest are in \texttt{conformance/paper/glass\_relay/}
+in the machine-bundle repository. Generated artifacts are stored in each
+machine's \texttt{fixtures/relay/} directory, named by variant with the
+machine's \texttt{.ch8}, \texttt{.p8}, or \texttt{.tic} extension.

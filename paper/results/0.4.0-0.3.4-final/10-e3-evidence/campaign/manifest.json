@@ -1,0 +1,79 @@
+{
+  "campaign": {
+    "arm": [
+      {
+        "frames": "hashes",
+        "id": "selected_events_hashes",
+        "normalized_events": "workload_kinds"
+      },
+      {
+        "frames": "full",
+        "id": "all_events_full_frames",
+        "normalized_events": "all"
+      }
+    ],
+    "campaign_id": "E3-20261114",
+    "cohort_entries_per_machine": 30,
+    "configuration_source": "docs/paper/PAPER_WORKLOADS.toml",
+    "frame_limit": 600,
+    "glassvm_distribution": "glassvm==0.4.0",
+    "glassvm_source_revision": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+    "input_schedule": "empty",
+    "machine_distribution_version": "0.3.4",
+    "machine_ids": [
+      "chip8",
+      "pico8",
+      "tic80"
+    ],
+    "machines_source_revision": "c10b5359a28fc9966e1c24469b27570da06c77fe",
+    "max_parallel_trials": 1,
+    "max_peak_rss_bytes": 268435456,
+    "max_recorder_directory_bytes": 536870912,
+    "max_trial_seconds": 600,
+    "metadata_only_artifact_policy": "Fetch TIC-80 metadata-only carts in memory; verify catalog MD5 and SHA-256; never write them into the machine repository.",
+    "purpose": "Measure selected versus comprehensive normalized-event and frame evidence volume across the CHIP-8, PICO-8, and TIC-80 cohorts.",
+    "python_version": "3.12",
+    "recorder_policy": "Finalize a Rust reference recording in both arms; preserve both receipts and compact metrics, verify regeneration, then remove the per-trial recording directory.",
+    "repetitions": 3,
+    "run_order_seed": 20261108,
+    "schema_version": 1,
+    "selected_events_source": "docs/paper/PAPER_WORKLOADS.toml",
+    "warmup_trials": 0
+  },
+  "glassvm_checkout": {
+    "dirty": true,
+    "revision": "2c16482732a243c81c8c5f2f684a4beb8a023b85"
+  },
+  "host": {
+    "architecture": "x86_64",
+    "logical_cpu_count": 24,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "python_implementation": "CPython",
+    "release": "6.18.58.1-microsoft-standard-WSL2",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "system": "Linux",
+    "uv": "uv 0.12.1 (x86_64-unknown-linux-gnu)",
+    "virtualization": "WSL2"
+  },
+  "installed_packages": {
+    "glassvm": "0.4.0",
+    "glassvm-chip8": "0.3.4",
+    "glassvm-pico8": "0.3.4",
+    "glassvm-tic80": "0.3.4"
+  },
+  "machines_checkout": {
+    "dirty": false,
+    "revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413"
+  },
+  "phase": "campaign",
+  "planned_trial_count": 540,
+  "resource_ceilings": {
+    "max_parallel_trials": 1,
+    "peak_rss_bytes": 268435456,
+    "recorder_directory_bytes": 536870912,
+    "trial_seconds": 600
+  },
+  "trial_count": 540
+}

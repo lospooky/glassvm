@@ -1,0 +1,15 @@
+{
+  "case": "F9",
+  "host": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "packages": {
+    "glassvm": "0.4.0",
+    "glassvm-chip8": "0.3.4",
+    "glassvm-pico8": "0.3.4",
+    "glassvm-tic80": "0.3.4"
+  },
+  "source": {
+    "glassvm": "19826eb1cb37ee49fc16453757b27620b0adeb45",
+    "machines": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413"
+  },
+  "trial_count": 9
+}

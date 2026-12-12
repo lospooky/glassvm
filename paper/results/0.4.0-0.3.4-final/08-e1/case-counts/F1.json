@@ -1,0 +1,12 @@
+{
+  "case": "F1",
+  "host": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+  "packages": {
+    "glassvm": "0.4.0",
+    "glassvm-chip8": "0.3.4",
+    "glassvm-pico8": "0.3.4",
+    "glassvm-tic80": "0.3.4"
+  },
+  "source": null,
+  "trial_count": 30
+}

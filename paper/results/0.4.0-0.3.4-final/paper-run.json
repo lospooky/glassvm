@@ -1,0 +1,383 @@
+{
+  "completed_trial_count": 2238,
+  "completed_utc": "2026-11-17T21:45:35.802522+00:00",
+  "expected_total_trials": 2238,
+  "experiment_environment": {
+    "installed_distributions": {
+      "glassvm": "0.4.0",
+      "glassvm-chip8": "0.3.4",
+      "glassvm-machines": "0.3.4",
+      "glassvm-pico8": "0.3.4",
+      "glassvm-tic80": "0.3.4"
+    },
+    "lockfile": "/home/spooky/workspace/glassvm/docs/paper/uv.lock",
+    "pypi_wheels": {
+      "glassvm": {
+        "filename": "glassvm-0.4.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "24edfa265a3bca9fdc74050bf229dbce7d262dce7d316c8739957438bb83926f",
+        "url": "https://files.pythonhosted.org/packages/63/17/aa876f7229540ab1c7ee081df322a9b35969d774b88bd808fb12a4389722/glassvm-0.4.0-cp312-cp312-manylinux_2_31_x86_64.whl"
+      },
+      "glassvm-chip8": {
+        "filename": "glassvm_chip8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "fb31341ffc46e743de700beb85b20a2fbe120a715999ec43216c851db1ab108a",
+        "url": "https://files.pythonhosted.org/packages/98/60/9212ced91f64aeaec2fb916f42b092e84749fb8d2ac5f3bf01a066922975/glassvm_chip8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl"
+      },
+      "glassvm-machines": {
+        "filename": "glassvm_machines-0.3.4-py3-none-any.whl",
+        "sha256": "4a095a84e1f4d64d22acc243b450bc282b1fe9e0eba369dbb486f1b88613191b",
+        "url": "https://files.pythonhosted.org/packages/c9/56/898b3f59c88f36cae7bee2a1a9b0caa463f1fdde3a4896973915a13d1574/glassvm_machines-0.3.4-py3-none-any.whl"
+      },
+      "glassvm-pico8": {
+        "filename": "glassvm_pico8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "17ce397d5ae41838a70401852998e1af58ce9978813c23c8437b68ae219534d0",
+        "url": "https://files.pythonhosted.org/packages/11/ad/0521233631aba1db3b3ad49811d4cda0deb79c20f35bd694e7a15c059c0b/glassvm_pico8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl"
+      },
+      "glassvm-tic80": {
+        "filename": "glassvm_tic80-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "df88467848fb892b5c47f460c30b2d63eeef6088f788f11eaadb62b60b8c9a81",
+        "url": "https://files.pythonhosted.org/packages/e8/62/4ac485c10d12dcc3d3d92856a4424d40e57e848d54466a1c7f043f4bb70d/glassvm_tic80-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl"
+      }
+    },
+    "uv_lock_sha256": "0276f6eb6504f94b2c1f8996e1cd5b635af0116db0a8782daa6201109d904f97"
+  },
+  "fixtures": {
+    "chip8": "010f9ab220f55cc59645a6d05157b33a7099bac01037816ef06b74c2f8339b8a",
+    "pico8": "491888897d07e5699a5e411c9cb881181f313e6cad7b0dcfec2fd333ea0b833a",
+    "tic80": "f095a8ad534482a3aefbe0aa84c9b8bc47b74a89dd4202acbd5fc8b517995994"
+  },
+  "generated_tables": "complete",
+  "host": {
+    "cargo": "cargo 1.97.1 (c980f4866 2026-06-30)",
+    "logical_cpu_count": 24,
+    "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35",
+    "processor": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "rustc": "rustc 1.97.1 (8bab26f4f 2026-07-14)",
+    "uv": "uv 0.12.1 (x86_64-unknown-linux-gnu)"
+  },
+  "invocation": [
+    "docs/paper/run_paper.py",
+    "all",
+    "--machines-root",
+    "/home/spooky/workspace/glassvm-machines",
+    "--results-root",
+    "/home/spooky/workspace/glassvm-paper-results/0.4.0-0.3.4-final"
+  ],
+  "paper_harness_sources": {
+    "glassvm_checkout": {
+      "branch": "paper-publication",
+      "revision": "f7aa5cad0f4325f2551e7a44801d4c7b409ca490",
+      "tracked_dirty": false
+    },
+    "machines_checkout": {
+      "branch": "paper-publication",
+      "revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413",
+      "tracked_dirty": false
+    }
+  },
+  "recovery_events": [
+    {
+      "action": "fixed schema check, regenerated Stage 3 summary from existing records, corrected E7 scheduling, resumed at Stage 4",
+      "cause": "summarizer expected schema 1.1.0 while Rust example emits 1.2.0",
+      "repair_commits": [
+        "3c799f0",
+        "b6986ad"
+      ],
+      "trials_rerun": 0,
+      "utc": "2026-11-17T18:51:57.107995+00:00"
+    },
+    {
+      "action": "reran only the E7 support stage; its failed attempt launched zero probes",
+      "cause": "E7 support runner omitted the required --python argument and exited before creating its output directory",
+      "repair_commit": "19826eb",
+      "trials_rerun": 0,
+      "utc": "2026-11-17T18:52:57.126320+00:00"
+    },
+    {
+      "action": "preserved 19 completed but nonconforming E2 rows under 09-e2-partial-90-cell-schedule; corrected schedule now explicitly requests 1 retaining and 3 normalizer_null/recorder repetitions at 600,000 frames",
+      "cause": "E2 runner generated a 90-cell schedule because the default 600,000-frame count of one was applied to every mode; frozen E2 requires 102",
+      "official_trials_counted": 0,
+      "original_stage_entry": {
+        "entrypoint": "run_memory_experiment.py + summarize_memory_experiment.py",
+        "error": "Command '['/home/spooky/workspace/glassvm/docs/paper/.venv/bin/python', '/home/spooky/workspace/glassvm/docs/paper/experiments/run_memory_experiment.py', '--paper-root', '/home/spooky/workspace/glassvm/docs/paper', '--machines-root', '/home/spooky/workspace/glassvm-machines', '--output-dir', '/home/spooky/workspace/glassvm-paper-results/0.4.0-0.3.4-final/09-e2', '--mode', 'retaining', '--mode', 'normalizer_null', '--mode', 'recorder', '--seed', '20261114', '--mode-frame-repetitions', 'retaining:600000=1']' died with <Signals.SIGTERM: 15>.",
+        "expected_trials": 102,
+        "finished_utc": "2026-11-17T18:54:46.934086+00:00",
+        "name": "09-e2",
+        "output_directory": "09-e2",
+        "started_utc": "2026-11-17T18:53:20.049580+00:00",
+        "status": "failed"
+      },
+      "unplanned_attempts_preserved": 19,
+      "utc": "2026-11-17T18:56:29.690567+00:00"
+    },
+    {
+      "action": "run Stage 4 now, after Stage 8 and before corrected Stage 9; all stages remain serial except the frozen semantic group",
+      "cause": "manual recovery skipped Stage 4 before the semantic group",
+      "stage_order_adjustment": [
+        "08-e1",
+        "04-python-sink-cost",
+        "09-e2"
+      ],
+      "utc": "2026-11-17T18:56:29.690577+00:00"
+    }
+  ],
+  "run_identity": {
+    "expected_release_revisions": {
+      "glassvm": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+      "glassvm-machines": "c10b5359a28fc9966e1c24469b27570da06c77fe"
+    },
+    "glassvm_version": "0.4.0",
+    "machines_version": "0.3.4",
+    "python": "3.12",
+    "release_tags": {
+      "glassvm": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+      "glassvm-machines": "c10b5359a28fc9966e1c24469b27570da06c77fe"
+    }
+  },
+  "schema": "glassvm.final_paper_run",
+  "schema_version": "1.0.0",
+  "stage_schedule": [
+    {
+      "expected_trials": 135,
+      "name": "01-observation-matrix"
+    },
+    {
+      "expected_trials": 120,
+      "name": "02-memory-scaling"
+    },
+    {
+      "expected_trials": 27,
+      "name": "03-rust-sink-cost"
+    },
+    {
+      "expected_trials": 45,
+      "name": "04-python-sink-cost"
+    },
+    {
+      "expected_trials": 3,
+      "name": "05-semantic-equivalence"
+    },
+    {
+      "expected_trials": 3,
+      "name": "06-glass-garden"
+    },
+    {
+      "expected_trials": 18,
+      "name": "07-glass-relay"
+    },
+    {
+      "expected_trials": 165,
+      "name": "08-e1"
+    },
+    {
+      "expected_trials": 102,
+      "name": "09-e2"
+    },
+    {
+      "expected_trials": 540,
+      "name": "10-e3-evidence"
+    },
+    {
+      "expected_trials": 540,
+      "name": "11-e3-rss"
+    },
+    {
+      "expected_trials": 135,
+      "name": "12-ce1-five-policy"
+    },
+    {
+      "expected_trials": 54,
+      "name": "13-ce1-p3-p4"
+    },
+    {
+      "expected_trials": 81,
+      "name": "14-e4"
+    },
+    {
+      "expected_trials": 27,
+      "name": "15-e5"
+    },
+    {
+      "expected_trials": 150,
+      "name": "16-e6"
+    },
+    {
+      "expected_trials": 3,
+      "name": "17-e7-support"
+    },
+    {
+      "expected_trials": 90,
+      "name": "18-e7-fanout"
+    }
+  ],
+  "stages": [
+    {
+      "entrypoint": "run_pilot.py + generate_observation_summary.py",
+      "expected_trials": 135,
+      "finished_utc": "2026-11-17T18:11:23.475542+00:00",
+      "name": "01-observation-matrix",
+      "output_directory": "01-observation-matrix",
+      "started_utc": "2026-11-17T18:09:34.483865+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_memory_experiment.py + summarize_memory_experiment.py",
+      "expected_trials": 120,
+      "finished_utc": "2026-11-17T18:42:15.400981+00:00",
+      "name": "02-memory-scaling",
+      "output_directory": "02-memory-scaling",
+      "started_utc": "2026-11-17T18:11:23.475987+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_memory_experiment.py + summarize_sink_cost.py",
+      "expected_trials": 27,
+      "finished_utc": "2026-11-17T18:47:59.781899+00:00",
+      "initial_summary_error": "Command '['/home/spooky/workspace/glassvm/docs/paper/.venv/bin/python3', '/home/spooky/workspace/glassvm/docs/paper/experiments/summarize_sink_cost.py', '--data-dir', '/home/spooky/workspace/glassvm-paper-results/0.4.0-0.3.4-final/03-rust-sink-cost']' returned non-zero exit status 1.",
+      "name": "03-rust-sink-cost",
+      "output_directory": "03-rust-sink-cost",
+      "started_utc": "2026-11-17T18:42:15.401473+00:00",
+      "status": "complete",
+      "summary_recovered_utc": "2026-11-17T18:51:57.107985+00:00",
+      "summary_recovery": "Validated existing 27 schema 1.2.0 trials; no trial rerun."
+    },
+    {
+      "entrypoint": "run_semantic_equivalence.py",
+      "expected_trials": 3,
+      "finished_utc": "2026-11-17T18:52:05.367557+00:00",
+      "name": "05-semantic-equivalence",
+      "output_directory": "05-semantic-equivalence",
+      "started_utc": "2026-11-17T18:51:57.108761+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "glass_garden.py",
+      "expected_trials": 3,
+      "finished_utc": "2026-11-17T18:51:58.569995+00:00",
+      "name": "06-glass-garden",
+      "output_directory": "06-glass-garden",
+      "started_utc": "2026-11-17T18:51:57.109540+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "glass_relay.py",
+      "expected_trials": 18,
+      "finished_utc": "2026-11-17T18:51:57.705233+00:00",
+      "name": "07-glass-relay",
+      "output_directory": "07-glass-relay",
+      "started_utc": "2026-11-17T18:51:57.110439+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "probe_e7_channel_support.py",
+      "expected_trials": 3,
+      "finished_utc": "2026-11-17T18:52:58.206467+00:00",
+      "name": "17-e7-support",
+      "output_directory": "17-e7-support",
+      "started_utc": "2026-11-17T18:52:57.126824+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "E1 case runners and Rust conformance examples",
+      "expected_trials": 165,
+      "finished_utc": "2026-11-17T18:53:20.049107+00:00",
+      "name": "08-e1",
+      "output_directory": "08-e1",
+      "started_utc": "2026-11-17T18:52:58.206947+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_python_sink_cost.py",
+      "expected_trials": 45,
+      "finished_utc": "2026-11-17T19:07:14.279210+00:00",
+      "name": "04-python-sink-cost",
+      "output_directory": "04-python-sink-cost",
+      "started_utc": "2026-11-17T18:56:29.691028+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_memory_experiment.py + summarize_memory_experiment.py",
+      "expected_trials": 102,
+      "finished_utc": "2026-11-17T20:01:35.456384+00:00",
+      "name": "09-e2",
+      "output_directory": "09-e2",
+      "started_utc": "2026-11-17T19:07:14.279767+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "e3/run_e3.py --phase campaign",
+      "expected_trials": 540,
+      "finished_utc": "2026-11-17T20:28:35.457010+00:00",
+      "name": "10-e3-evidence",
+      "output_directory": "10-e3-evidence",
+      "started_utc": "2026-11-17T20:02:01.529801+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "e3/run_e3.py --phase campaign",
+      "expected_trials": 540,
+      "finished_utc": "2026-11-17T20:55:05.984756+00:00",
+      "name": "11-e3-rss",
+      "output_directory": "11-e3-rss",
+      "started_utc": "2026-11-17T20:28:35.457568+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "glassvm-machines/conformance/paper/ce1/run_ce1.py",
+      "expected_trials": 135,
+      "finished_utc": "2026-11-17T21:00:28.562202+00:00",
+      "name": "12-ce1-five-policy",
+      "output_directory": "12-ce1-five-policy",
+      "started_utc": "2026-11-17T20:55:05.985287+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "ce1_p3_p4/run_matrix.py",
+      "expected_trials": 54,
+      "finished_utc": "2026-11-17T21:01:06.348208+00:00",
+      "name": "13-ce1-p3-p4",
+      "output_directory": "13-ce1-p3-p4",
+      "started_utc": "2026-11-17T21:00:28.562760+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_e4_observation_dependence.py",
+      "expected_trials": 81,
+      "finished_utc": "2026-11-17T21:01:40.654627+00:00",
+      "name": "14-e4",
+      "output_directory": "14-e4",
+      "started_utc": "2026-11-17T21:01:06.348707+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_memory_experiment.py + summarize_sink_cost.py",
+      "expected_trials": 27,
+      "finished_utc": "2026-11-17T21:07:25.400038+00:00",
+      "name": "15-e5",
+      "output_directory": "15-e5",
+      "started_utc": "2026-11-17T21:01:40.655253+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_python_sink_cost.py",
+      "expected_trials": 150,
+      "finished_utc": "2026-11-17T21:43:14.685389+00:00",
+      "name": "16-e6",
+      "output_directory": "16-e6",
+      "started_utc": "2026-11-17T21:07:25.400561+00:00",
+      "status": "complete"
+    },
+    {
+      "entrypoint": "run_e7_fanout_equivalence.py",
+      "expected_trials": 90,
+      "finished_utc": "2026-11-17T21:45:35.777335+00:00",
+      "name": "18-e7-fanout",
+      "output_directory": "18-e7-fanout",
+      "started_utc": "2026-11-17T21:43:14.685899+00:00",
+      "status": "complete"
+    }
+  ],
+  "started_utc": "2026-11-17T18:09:34.265556+00:00",
+  "status": "complete",
+  "unplanned_diagnostic_attempts": 19
+}

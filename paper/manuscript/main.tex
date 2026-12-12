@@ -1,0 +1,92 @@
+\documentclass[11pt,letterpaper,parskip=half,abstract=true]{scrartcl}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{multicol}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{needspace}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{microtype}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[normalem]{ulem}
+\usepackage{enumitem}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\setcapindent{0pt}
+\definecolor{linkblue}{RGB}{0,65,210}
+\usepackage[colorlinks=true,citecolor=linkblue,linkcolor=linkblue,urlcolor=linkblue]{hyperref}
+
+\definecolor{codekeyword}{RGB}{31,67,137}
+\definecolor{codestring}{RGB}{145,57,38}
+\definecolor{codecomment}{RGB}{58,108,67}
+\lstdefinestyle{glassvmpython}{
+  language=Python,
+  basicstyle=\small\ttfamily,
+  keywordstyle=\color{codekeyword}\bfseries,
+  stringstyle=\color{codestring},
+  commentstyle=\color{codecomment}\itshape,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+  breaklines=true,
+  breakatwhitespace=true,
+  abovecaptionskip=9pt,
+  captionpos=b
+}
+
+% Underline references and citations while retaining their PDF link targets.
+\let\plainref\ref
+\let\plaincite\cite
+\renewcommand{\ref}[1]{\textcolor{linkblue}{\uline{\mbox{\plainref{#1}}}}}
+\renewcommand{\cite}[1]{\textcolor{linkblue}{\uline{\mbox{\plaincite{#1}}}}}
+
+\input{macros.tex}
+\emergencystretch=2em
+
+\title{GlassVM: Negotiated and Bounded Experimental Evidence for Heterogeneous Virtual Machines}
+\author{Simone Cirillo\\\texttt{simone.cirillo@spook.ee}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+	\input{sections/00_abstract.tex}
+\end{abstract}
+
+\input{sections/01_introduction.tex}
+\input{sections/02_related_work.tex}
+\input{sections/03_design.tex}
+\input{sections/04_implementation.tex}
+\input{sections/05_evaluation.tex}
+\input{sections/06_downstream_consumer.tex}
+\input{sections/07_limitations.tex}
+\input{sections/08_conclusion.tex}
+
+\paragraph{Availability.} GlassVM and its machine bundles are available at
+\url{https://github.com/lospooky/glassvm} and
+\url{https://github.com/lospooky/glassvm-machines}, respectively, under the
+BSD 3-Clause license. The evaluated revisions are tagged \texttt{v0.4.0}
+and \texttt{v0.3.4}, respectively.
+Versioned software archives are preserved on Zenodo: GlassVM 0.4.0
+\href{https://doi.org/10.5281/zenodo.25104904}{(10.5281/zenodo.25104904)}
+and machine bundles 0.3.4
+\href{https://doi.org/10.5281/zenodo.25104907}{(10.5281/zenodo.25104907)}.
+Experiment scripts, requests, fixture digests, documented sources, and
+licenses are available on the \href{https://github.com/lospooky/glassvm/tree/glassvm_paper}{GlassVM}
+and \href{https://github.com/lospooky/glassvm-machines/tree/glassvm_paper}{machine-bundle}
+\texttt{glassvm\_paper} branches.
+
+\bibliographystyle{unsrturl}
+\bibliography{references}
+
+\appendix
+\input{sections/09_workloads_appendix.tex}
+
+\end{document}

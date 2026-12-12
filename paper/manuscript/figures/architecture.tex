@@ -1,0 +1,48 @@
+\makebox[\linewidth][c]{\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+  >=Stealth,
+  card/.style={draw=black!25, rounded corners=3pt, line width=0.5pt,
+    align=left, inner sep=8pt, font=\sffamily\fontsize{9}{11}\selectfont},
+  flow/.style={->, draw=black!65, line width=0.8pt},
+  note/.style={font=\sffamily\fontsize{7.5}{9}\selectfont, text=black!65, align=left},
+  heading/.style={font=\sffamily\bfseries\fontsize{9}{11}\selectfont, text=black!85}
+]
+  % One bundle supplies machine-specific execution and evidence semantics.
+  \node[card, fill=black!3, text width=3.0cm, minimum height=4.2cm]
+    (bundles) at (0,0) {};
+  \node[heading, anchor=west] at (-1.45,1.52) {Machine bundles};
+  \node[note, anchor=west, font=\sffamily\fontsize{9}{11}\selectfont] at (-1.45,0.93) {CHIP-8};
+  \node[note, anchor=west, font=\sffamily\fontsize{9}{11}\selectfont] at (-1.45,0.40) {PICO-8};
+  \node[note, anchor=west, font=\sffamily\fontsize{9}{11}\selectfont] at (-1.45,-0.13) {TIC-80};
+  \node[note, anchor=west, font=\sffamily\fontsize{9}{11}\selectfont] at (-1.45,-0.66) {Other bundles $\ldots$};
+  \draw[black!15] (-1.42,-1.02) -- (1.42,-1.02);
+  \node[note, anchor=west] at (-1.45,-1.60) {One per run\\Machine-specific\\semantics};
+
+  \node[card, fill=blue!5, text width=3.0cm] (caller) at (4.06,1.9)
+    {\textbf{Experimental caller}\\[3pt]{\fontsize{7.5}{9}\selectfont Selects machine, request,\\and consumers}};
+  \node[card, fill=blue!11, draw=blue!45!black, line width=0.8pt,
+    text width=3.0cm] (core) at (4.06,-0.75)
+    {\textbf{GlassVM core}\\[3pt]{\fontsize{7.5}{9}\selectfont Execution contracts\\Observation contracts\\Preparation and\\accounting}};
+
+  \node[card, fill=teal!7, text width=2.9cm] (online) at (9.12,0.64)
+    {\textbf{Online consumers}\\[3pt]{\fontsize{7.5}{9}\selectfont Rust / Python\\Caller-owned retention}};
+  \node[card, fill=teal!7, text width=2.9cm] (recorder) at (9.12,-1.55)
+    {\textbf{Reference recorder}\\[3pt]{\fontsize{7.5}{9}\selectfont Optional recording}};
+  \node[card, fill=teal!7, text width=3.0cm] (reader) at (13.18,-1.55)
+    {\textbf{Run reader}\\[3pt]{\fontsize{7.5}{9}\selectfont Channels and receipts}};
+  \node[card, fill=teal!11, draw=teal!45!black, text width=3.0cm]
+    (query) at (17.34,-0.45)
+    {\textbf{Query layer}\\[3pt]{\fontsize{7.5}{9}\selectfont Caller-selected\\projections}};
+
+  \draw[flow] ([yshift=-0.75cm]bundles.east) -- (core.west);
+  \draw[flow] (caller.south) -- node[note, right] {request} (core.north);
+  % A single emission stream branches into the two optional consumption paths.
+  \coordinate (branch) at (6.62,-0.75);
+  \draw[draw=black!65, line width=0.8pt] (core.east) -- node[note, above] {emissions} (branch);
+  \draw[flow] (branch) |- (online.west);
+  \draw[flow] (branch) |- (recorder.west);
+  \draw[flow] (recorder.east) -- (reader.west);
+  \draw[flow] (online.east) -- node[note, above] {caller retains and selects} (17.34,0.64) -- (query.north);
+  \draw[flow] (reader.east) -- node[note, below, align=center] {caller selects\\and decodes} (17.34,-1.55) -- (query.south);
+\end{tikzpicture}%
+}}

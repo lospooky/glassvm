@@ -1,0 +1,371 @@
+{
+  "chip8": {
+    "observation_disabled": {
+      "lifecycle_iqr_seconds": [
+        0.08072244575123477,
+        0.08258440925146715
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": -6.444349576499917,
+      "median_execute_lifecycle_seconds": 0.08133125049971568,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          -6.459795846748875,
+          -6.402292007748201
+        ],
+        "median_seconds": -6.444349576499917,
+        "n": 10,
+        "range_seconds": [
+          -6.567973425999298,
+          -6.357436714000869
+        ]
+      },
+      "peak_rss_bytes_median": 31614976.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": -98.75367409691242
+    },
+    "observed_no_external_sink": {
+      "lifecycle_iqr_seconds": [
+        6.482572306999828,
+        6.543472037249558
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 0.0,
+      "median_execute_lifecycle_seconds": 6.525680826999633,
+      "paired_delta_vs_observed_no_external_sink": null,
+      "peak_rss_bytes_median": 31774720.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": 0.0
+    },
+    "python_consumer": {
+      "lifecycle_iqr_seconds": [
+        8.180304885000623,
+        8.311066016500263
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 1.7269474839995382,
+      "median_execute_lifecycle_seconds": 8.252628310999171,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          1.6354507687510704,
+          1.7831819424986861
+        ],
+        "median_seconds": 1.7406895809999696,
+        "n": 10,
+        "range_seconds": [
+          1.5135031099998741,
+          1.9489081720003014
+        ]
+      },
+      "peak_rss_bytes_median": 32284672.0,
+      "python_delivery_medians": {
+        "batches_delivered": 9909.0,
+        "items_delivered": 316927.0,
+        "logical_bytes_delivered": 183335059.0,
+        "peak_batch_items": 32.0,
+        "peak_batch_logical_bytes": 28390.0
+      },
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": 26.463866832934755
+    },
+    "python_consumer_and_rust_recorder": {
+      "lifecycle_iqr_seconds": [
+        18.771949723500256,
+        19.024449850999645
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 12.388276411000334,
+      "median_execute_lifecycle_seconds": 18.913957237999966,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          12.295818796249932,
+          12.497388753248742
+        ],
+        "median_seconds": 12.395744876000208,
+        "n": 10,
+        "range_seconds": [
+          12.07617289799964,
+          12.6933013450016
+        ]
+      },
+      "peak_rss_bytes_median": 32618496.0,
+      "python_delivery_medians": {
+        "batches_delivered": 9909.0,
+        "items_delivered": 316927.0,
+        "logical_bytes_delivered": 183335059.0,
+        "peak_batch_items": 32.0,
+        "peak_batch_logical_bytes": 28390.0
+      },
+      "recorder_encoded_bytes_median": 138134743.0,
+      "relative_delta_percent_vs_observed_no_external_sink": 189.83883428292333
+    },
+    "rust_recorder": {
+      "lifecycle_iqr_seconds": [
+        16.61875389800116,
+        16.87828738374992
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 10.283729003500412,
+      "median_execute_lifecycle_seconds": 16.809409830500044,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          10.076070289001109,
+          10.377788600499116
+        ],
+        "median_seconds": 10.236287325000376,
+        "n": 10,
+        "range_seconds": [
+          9.784165801998824,
+          10.605457280000337
+        ]
+      },
+      "peak_rss_bytes_median": 32159744.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": 138134743.0,
+      "relative_delta_percent_vs_observed_no_external_sink": 157.5885991995206
+    }
+  },
+  "pico8": {
+    "observation_disabled": {
+      "lifecycle_iqr_seconds": [
+        13.664028284750657,
+        13.736408556250353
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": -2.2843726154997057,
+      "median_execute_lifecycle_seconds": 13.722884759000408,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          -2.715898556999946,
+          -1.9697874967500866
+        ],
+        "median_seconds": -2.2159301684996535,
+        "n": 10,
+        "range_seconds": [
+          -2.9996301350001886,
+          -1.8923862030005694
+        ]
+      },
+      "peak_rss_bytes_median": 31395840.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": -14.27085578781758
+    },
+    "observed_no_external_sink": {
+      "lifecycle_iqr_seconds": [
+        15.769436628249878,
+        16.333350064749993
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 0.0,
+      "median_execute_lifecycle_seconds": 16.007257374500114,
+      "paired_delta_vs_observed_no_external_sink": null,
+      "peak_rss_bytes_median": 31748096.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": 0.0
+    },
+    "python_consumer": {
+      "lifecycle_iqr_seconds": [
+        16.81786180674999,
+        16.99301752349902
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 0.9049624594999841,
+      "median_execute_lifecycle_seconds": 16.912219834000098,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          0.5447681792502408,
+          1.0813688157509205
+        ],
+        "median_seconds": 0.9819864660012172,
+        "n": 10,
+        "range_seconds": [
+          0.09704434999912337,
+          2.053700737998952
+        ]
+      },
+      "peak_rss_bytes_median": 32440320.0,
+      "python_delivery_medians": {
+        "batches_delivered": 5630.0,
+        "items_delivered": 180005.0,
+        "logical_bytes_delivered": 85733644.0,
+        "peak_batch_items": 32.0,
+        "peak_batch_logical_bytes": 117396.0
+      },
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": 5.653451046158649
+    },
+    "python_consumer_and_rust_recorder": {
+      "lifecycle_iqr_seconds": [
+        22.010380322250512,
+        22.42473485150049
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 6.230853335499887,
+      "median_execute_lifecycle_seconds": 22.23811071,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          5.731071165250796,
+          6.573946161749518
+        ],
+        "median_seconds": 6.182627790499282,
+        "n": 10,
+        "range_seconds": [
+          5.450032732000182,
+          7.91377103800005
+        ]
+      },
+      "peak_rss_bytes_median": 33630208.0,
+      "python_delivery_medians": {
+        "batches_delivered": 5630.0,
+        "items_delivered": 180005.0,
+        "logical_bytes_delivered": 85733644.0,
+        "peak_batch_items": 32.0,
+        "peak_batch_logical_bytes": 117396.0
+      },
+      "recorder_encoded_bytes_median": 64486351.0,
+      "relative_delta_percent_vs_observed_no_external_sink": 38.92517743499123
+    },
+    "rust_recorder": {
+      "lifecycle_iqr_seconds": [
+        21.27149810075025,
+        21.664059197250026
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 5.473588671499783,
+      "median_execute_lifecycle_seconds": 21.480846045999897,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          4.946792333499616,
+          5.747949704499661
+        ],
+        "median_seconds": 5.493225612499373,
+        "n": 10,
+        "range_seconds": [
+          4.593444022000767,
+          6.113120951000383
+        ]
+      },
+      "peak_rss_bytes_median": 33042432.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": 64486351.0,
+      "relative_delta_percent_vs_observed_no_external_sink": 34.194419090301636
+    }
+  },
+  "tic80": {
+    "observation_disabled": {
+      "lifecycle_iqr_seconds": [
+        3.9806004375000157,
+        4.040005686500081
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": -8.563338402999761,
+      "median_execute_lifecycle_seconds": 4.014570416500646,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          -8.62317287425003,
+          -8.529148527000416
+        ],
+        "median_seconds": -8.559630315500726,
+        "n": 10,
+        "range_seconds": [
+          -8.668140039999344,
+          -8.474859621001087
+        ]
+      },
+      "peak_rss_bytes_median": 31019008.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": -68.0823698588387
+    },
+    "observed_no_external_sink": {
+      "lifecycle_iqr_seconds": [
+        12.553092221749466,
+        12.650561737250882
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 0.0,
+      "median_execute_lifecycle_seconds": 12.577908819500408,
+      "paired_delta_vs_observed_no_external_sink": null,
+      "peak_rss_bytes_median": 31428608.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": 0.0
+    },
+    "python_consumer": {
+      "lifecycle_iqr_seconds": [
+        13.793848564749624,
+        13.935723402250915
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 1.3179875659998288,
+      "median_execute_lifecycle_seconds": 13.895896385500237,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          1.2347851567492398,
+          1.3466006635003396
+        ],
+        "median_seconds": 1.2875707060002242,
+        "n": 10,
+        "range_seconds": [
+          1.0515545299986115,
+          1.509473511001488
+        ]
+      },
+      "peak_rss_bytes_median": 31913984.0,
+      "python_delivery_medians": {
+        "batches_delivered": 7505.0,
+        "items_delivered": 240005.0,
+        "logical_bytes_delivered": 112182651.0,
+        "peak_batch_items": 32.0,
+        "peak_batch_logical_bytes": 78684.0
+      },
+      "recorder_encoded_bytes_median": null,
+      "relative_delta_percent_vs_observed_no_external_sink": 10.478590558364207
+    },
+    "python_consumer_and_rust_recorder": {
+      "lifecycle_iqr_seconds": [
+        21.34715447825056,
+        21.482712232500035
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 8.848125963499115,
+      "median_execute_lifecycle_seconds": 21.426034782999523,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          8.738136586500787,
+          8.887799757500034
+        ],
+        "median_seconds": 8.87084128100014,
+        "n": 10,
+        "range_seconds": [
+          8.340804982999543,
+          9.472504605999347
+        ]
+      },
+      "peak_rss_bytes_median": 32761856.0,
+      "python_delivery_medians": {
+        "batches_delivered": 7505.0,
+        "items_delivered": 240005.0,
+        "logical_bytes_delivered": 112182651.0,
+        "peak_batch_items": 32.0,
+        "peak_batch_logical_bytes": 78684.0
+      },
+      "recorder_encoded_bytes_median": 83686207.0,
+      "relative_delta_percent_vs_observed_no_external_sink": 70.34655832280521
+    },
+    "rust_recorder": {
+      "lifecycle_iqr_seconds": [
+        19.69108859300013,
+        19.93441905149939
+      ],
+      "median_delta_vs_observed_no_external_sink_seconds": 7.2525586844994905,
+      "median_execute_lifecycle_seconds": 19.8304675039999,
+      "paired_delta_vs_observed_no_external_sink": {
+        "iqr_seconds": [
+          7.102089744998921,
+          7.3398476617499
+        ],
+        "median_seconds": 7.247537705000468,
+        "n": 10,
+        "range_seconds": [
+          6.890148221000345,
+          7.458275775999937
+        ]
+      },
+      "peak_rss_bytes_median": 32178176.0,
+      "python_delivery_medians": null,
+      "recorder_encoded_bytes_median": 83686207.0,
+      "relative_delta_percent_vs_observed_no_external_sink": 57.66108491147068
+    }
+  }
+}

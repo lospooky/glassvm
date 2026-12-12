@@ -1,0 +1,22 @@
+\section{Conclusion}
+
+GlassVM makes observation an explicit part of an experiment on executable
+behavior. A caller selects evidence before execution, while machine bundles
+define the semantics of execution and the evidence they provide. Incremental
+consumers can process the resulting stream, and fulfillment accounting records
+what the run delivered.
+
+The evaluation shows what these choices made possible across CHIP-8, PICO-8,
+and TIC-80. Over 90 programs, the compact request produced 0.221~GiB of logical
+evidence, compared with 27.57~GiB for the request combining all normalized
+events and full frames. In longer runs, online reduction kept measured peak
+memory near 5--6~MiB as retained evidence and recorded data grew. Fault checks
+exercised how the contract reports unavailable and incomplete evidence alongside
+execution, recording, and publication outcomes. Python and Rust consumers
+agreed on the compared evidence in all 90 shared-execution trials.
+
+Glass Garden and Glass Relay illustrate two uses of this interface: describing
+selected evidence and applying a common input-response protocol across
+independent machines. Together, the results show how an experiment can reuse
+its questions and consumers across machines while retaining control over the
+evidence it produces and a record of what was fulfilled.

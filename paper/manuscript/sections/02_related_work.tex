@@ -1,0 +1,90 @@
+\section{Related Work}
+
+\paragraph{Executable behavior as an experimental subject.}
+In genetic programming, Galv{\'a}n and Stapleton measure behavioral differences
+between programs by comparing their outputs on specified
+inputs~\cite{galvan2020}. Tierra~\cite{ray1991tierra} and
+Avida~\cite{ofria2004avida} study evolving programs in purpose-built virtual
+machines with integrated analysis. Digital-evolution experiments likewise study the behaviors of executable
+organisms~\cite{fortuna2017}. Ag{\"u}era y Arcas et al.
+investigate the emergence of self-replicating programs across several
+computational substrates~\cite{arcas2024}. In an early fuzzing study,
+Miller et al. repeatedly ran Unix utilities with randomly generated inputs to
+investigate crashes and hangs~\cite{miller1990fuzz}. Novelty search has been applied to evolving
+programs~\cite{lehman2010}; more broadly, MAP-Elites uses behavioral
+descriptors to organize diverse high-performing solutions~\cite{mouret2015}.
+These approaches motivate repeated execution and behavioral measurement.
+
+\paragraph{Experimental interfaces.}
+The Arcade Learning Environment (ALE) standardizes agent interaction with
+Atari games, exposing actions, observations, and emulator
+state~\cite{ale2013}. Gym Retro builds environments on libretro emulators and
+uses game-specific data to interpret state and define tasks; its Sonic
+benchmark studies generalization across levels~\cite{gymretro2018}. The
+Behaviour Suite organizes comparisons around defined environments,
+interaction, and analysis~\cite{bsuite2020}. These interfaces make interaction
+reusable, including interpretations of game state.
+
+\paragraph{Selective observation and online analysis.}
+Tracer drivers let independent analyzers select event attributes at the
+source~\cite{tracer2007}; DTrace combines selective probes and predicates with
+online aggregation and recording-error reporting~\cite{dtrace2004}. BISM and
+BeepBeep separate instrumentation from event processing, allowing multiple
+analyses to use the same execution~\cite{bism2023}. Caliper's annotations,
+measurement services, and runtime
+collection policies let independently developed producers and consumers share
+context, with measurements processed online or recorded~\cite{caliper2016}.
+Selection and consumer separation are therefore established tools for making
+observation reusable and controlling its cost.
+
+\paragraph{Partial observations and provenance.}
+Selection also determines what remains available for later analysis. Dapper
+uses sampling to control tracing cost~\cite{dapper2010}, while Hindsight
+retains trace data temporarily and retrieves selected traces after a detectable
+symptom~\cite{hindsight2023}. Runtime verification addresses a different
+question: Bauer et al. use an inconclusive verdict when a partial observation
+does not yet determine a property's truth~\cite{bauer2011rv}. Provenance work
+distinguishes prospective provenance, what a computation is specified to
+do, from retrospective provenance, what an execution did. noWorkflow captures
+both for scripts, along with the deployment environment~\cite{noworkflow2015}.
+
+\paragraph{Heterogeneous execution and analysis.}
+MetaEmu synthesizes simulators from architecture descriptions and supplies
+observers across devices~\cite{metaemu2022}; Icicle reuses instrumentation
+across instruction sets through a common intermediate
+representation~\cite{icicle2023}. Avatar\textsuperscript{2} orchestrates
+different targets and transfers state between tools~\cite{avatar2018}.
+Columbo's modular-simulation design translates simulator-specific logs into
+type-specific event streams, applies configured causal rules to construct
+spans, and can process input online without persisting the input
+logs~\cite{columbo2024}. Each approach makes analysis reusable across a
+particular boundary: a shared representation, a target interface, or a
+configured translation of observations.
+
+\paragraph{Replay and retrospective analysis.}
+PANDA supports repeatable whole-system analysis through record and
+replay~\cite{panda2015}; PyPANDA exposes Python callbacks for live or
+replayed execution~\cite{pypanda2021}. ReVirt and rr likewise record execution
+material for later inspection~\cite{revirt2002,rr2017}. Replay allows analyses
+to be chosen after the initial execution without requiring every analysis
+event to have been materialized in advance. Its retained replay material
+serves a different purpose from evidence selected for a particular question
+before execution.
+
+\par\medskip
+Studies of executable behavior motivate questions about programs across
+executions, from purpose-built evolutionary environments to heterogeneous
+machines. Existing systems provide ways to select, process, retain, and replay
+evidence. Agent interfaces standardize interaction, and selective
+tracers control event production. GlassVM builds on these ideas at the
+experiment's evidence boundary: the caller requests evidence from a machine,
+and preparation resolves those requirements against bundle declarations. Following the
+prospective/retrospective distinction, a prepared observation records the
+request and negotiated capability availability, while a receipt accounts for
+fulfillment. At the contract's reported granularity, these records distinguish
+evidence that was not requested, an unavailable optional capability, and an
+incomplete or failed channel. Rather than requiring one shared execution
+representation, machine bundles retain responsibility for the meaning of
+their native evidence and declared normalized observations. The shared
+contract lets consumers ask questions across those independently implemented
+machines.

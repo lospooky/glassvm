@@ -1,0 +1,183 @@
+\section{Design}
+
+GlassVM organizes experiments around explicit contracts between a
+machine-independent core, machine bundles, and callers with their own
+consumers. Four design choices make the resulting tradeoffs explicit:
+
+\paragraph{Keep semantics with the machine.}
+Bundles define how their machines execute and what their evidence means.
+This requires each bundle to supply its own semantics and translations, in
+exchange for a shared interface that does not impose one machine's model on
+the others.
+
+\paragraph{Choose evidence before execution.}
+Callers select and negotiate evidence before a run, limiting production to what
+the experiment requests. Selection is what makes campaigns over many programs
+feasible; its cost is that callers must decide in advance what to collect.
+
+\paragraph{Account for fulfillment.}
+Preparation records the negotiated observation and a receipt reports its
+fulfillment. This adds accounting to each run and requires callers to inspect
+it, so that missing evidence need not be interpreted from records alone.
+
+\paragraph{Separate outcomes.}
+Execution, evidence fulfillment, delivery, recording, and publication are reported as
+distinct outcomes. Callers handle more results, gaining a view of which part
+of the run succeeded or failed.
+
+The following subsections describe the modular architecture, the observation
+contract, the execution lifecycle, and evidence consumption in that order.
+
+\subsection{Modular Architecture and Machine Bundles}
+
+Figure~\ref{fig:architecture} shows the ownership boundaries. The
+machine-independent \emph{core} defines contracts for execution requests, preparation,
+observation, evidence delivery, and accounting. An experimental \emph{caller} selects
+a machine and supplies an artifact, configuration, input schedule, execution
+controls, and evidence requirements. The caller also chooses \emph{consumers} and
+whether to retain their output.
+
+A machine \emph{bundle} connects to the core through those contracts. It supplies a
+machine descriptor, artifact and input declarations, an emulator backend and
+session, evidence declarations, and normalizers for its capabilities. A
+\emph{capability} is a named, requestable result that a bundle derives from
+execution evidence or machine state, such as a visual summary. The bundle
+passes its declarations to shared machinery that validates execution
+requests and negotiates observation requirements. During execution, the core
+invokes the bundle's session through the shared interfaces; the session
+implements the machine's behavior. An independently implemented machine joins
+the system by providing a bundle for these interfaces.
+
+The bundle owns the meaning of its observations, much as Gym Retro uses
+game-specific data to interpret state~\cite{gymretro2018}. Native evidence
+retains its machine-specific representation and semantics; bundle-owned
+translation can expose normalized observations where compatible meanings are
+declared.
+Consumers attach through the shared emission interface and decide how to use
+the selected evidence.
+
+\begin{figure}[H]
+	\centering
+	\input{figures/architecture.tex}
+	\caption{GlassVM's modular architecture. A caller selects a bundle and
+		evidence consumers through shared contracts. The three named bundles are
+		examples of an extensible set. Selected emissions can be consumed online
+		or recorded; the caller can supply retained or decoded evidence to the
+		query layer.}
+	\label{fig:architecture}
+\end{figure}
+
+\subsection{Negotiated Observation Contract}
+
+Before a run starts, GlassVM validates the execution request and negotiates
+the evidence the caller wants to collect. These produce two separate results:
+a prepared execution context, \texttt{PreparedRun}, and a negotiated
+observation contract, \texttt{PreparedObservation}.
+
+The caller requests evidence and capabilities; the bundle declares what it
+supports and what each capability requires. Preparation resolves those
+prerequisites, including dependencies between capabilities. If a required
+prerequisite is unavailable, preparation fails. If an optional capability's
+prerequisite is unavailable, that capability is reported as unavailable and
+the rest of the request can proceed.
+
+The observation contract records what was requested and negotiated before
+execution. It groups evidence into channels by kind, such as normalized
+events, native evidence, and frames. Afterward, an
+\texttt{EvidenceReceipt} reports which requested channels were fulfilled,
+along with capability outcomes, budget use, and evidence failures. This follows the prospective and retrospective distinction in
+provenance research~\cite{noworkflow2015}. At the reported granularity, the
+contract and receipt distinguish evidence that was not requested, unavailable
+capabilities, and incomplete fulfillment. They do not by themselves establish
+whether an individual unobserved behavior occurred.
+
+Callers can request several kinds of evidence. Normalized events describe
+shared facts where bundle schemas give them compatible meanings; native
+evidence carries facts defined by the bundle. For example, the normalized
+\texttt{FrameCompleted} event records a frame boundary, while the CHIP-8 native
+\texttt{chip8.execution\_summary} reports machine-specific counts. Other
+channels provide artifacts such as a \texttt{FrameArtifact}, which contains a
+frame or its fingerprint, as well as snapshots of machine state and selected
+input values.
+
+Bundle normalizers compute capability outputs incrementally from selected emissions, using
+bounded state; Caliper similarly supports online processing of
+measurements~\cite{caliper2016}. When finalizing, a normalizer may also inspect
+negotiated final machine state. For example, CHIP-8's visual trajectory
+capability counts changes and repetitions between successive frame
+fingerprints. Capability outputs have their own receipts.
+
+Evidence budgets limit selected emissions, while separate recorder limits bound
+its buffers.
+
+\subsection{Execution and Failure Semantics}
+\label{sec:execution-failure}
+
+Figure~\ref{fig:lifecycle} follows a request through the run. Preparation
+validates the artifact, configuration, input catalog and schedule, and execution
+controls against the selected bundle. Configuration is fixed for the session.
+An input schedule may be empty; when inputs are scheduled, they are applied in
+deterministic order under the machine's coordinate policies. The prepared \emph{execution identity} describes admitted
+execution material, including the machine, artifact, configuration, schedule,
+controls, and live-input interface. The \emph{observation identity} describes the
+negotiated evidence contract. Matching execution identities therefore need not
+imply matching observation requests.
+
+\begin{figure}[!t]
+	\centering
+	\resizebox{0.78\linewidth}{!}{\input{figures/lifecycle.tex}}
+	\caption{Execution and observation lifecycle. Preparation separates
+		admitted execution from negotiated evidence. Selected emissions reach
+		consumers during the run; distinct outcomes account for execution, evidence,
+		delivery, recording, and optional publication.}
+	\label{fig:lifecycle}
+\end{figure}
+
+A bundle session executes using the prepared execution and observation contexts.
+Selected emissions are delivered synchronously to attached consumers and, if
+requested, the reference recorder. A slow consumer can apply backpressure:
+for example, execution waits while a consumer processes an emitted event.
+The recorder preserves order within each evidence channel, but does not record
+a single order across channels.
+
+After recording is finalized, \emph{publication} makes the completed recording
+available for later inspection. Execution, evidence fulfillment, consumer
+delivery, recorder finalization, and publication have distinct outcomes. For
+example, a consumer delivery failure
+is reported as an evidence-delivery failure rather than a machine fault; an
+interruption can also prevent recorder finalization. Conversely, a recorder
+can publish a complete physical record whose evidence receipt marks fulfillment
+as incomplete. Publication requires a finalized recorder receipt and the atomic
+publication step; evidence completeness remains relative to the negotiated
+request.
+
+
+
+\subsection{Evidence Consumption and Inspection}
+
+Caller-owned Rust and Python consumers receive selected evidence incrementally
+during execution. They can aggregate, further filter, or summarize it without
+retaining a complete run; callers may also discard emissions or retain a chosen
+projection. Glass Garden and Glass Relay, described in Section~\ref{sec:downstream}, illustrate
+downstream uses of the shared interface.
+
+The optional reference recorder retains selected evidence for later inspection.
+Its finalization and \texttt{RecorderReceipt} account for persistence separately
+from the \texttt{EvidenceReceipt}'s fulfillment accounting. Recording and
+publication have their own outcomes, as described in Section~\ref{sec:execution-failure}. Retention
+remains a caller choice: bounded framework paths do not bound what a consumer
+keeps or the total data a recorder writes.
+
+A published run reader opens a recording for later inspection, giving callers
+access to its recorded channels and its evidence and recorder receipts. A
+caller can select and decode records from those channels and pass the resulting
+events to the query layer. The query layer analyzes the supplied events in
+memory; it does not read recorder storage itself, so its analyses can also use
+evidence from other sources. These include filtering and control-flow and
+state-access projections. If events were filtered out or their coverage is
+unknown, the control-flow projection does not assume that two consecutively
+observed instructions executed immediately one after the other.
+For capability results, a caller can construct a separate view from selected
+outputs and an \texttt{EvidenceReceipt}. The view keeps the results alongside
+their fulfillment statuses, so an analysis can inspect both the values and
+whether the requested capabilities were fulfilled, unavailable, or incomplete.

@@ -1,0 +1,1291 @@
+{
+  "aborted_reason": null,
+  "attempted_trials": 150,
+  "completed_trials": 150,
+  "host": {
+    "architecture": "x86_64",
+    "processor": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "system": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+  },
+  "package_build_source_revisions": {
+    "glassvm": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+    "glassvm-machines": "c10b5359a28fc9966e1c24469b27570da06c77fe"
+  },
+  "packages": {
+    "glassvm": "0.4.0",
+    "glassvm-chip8": "0.3.4",
+    "glassvm-pico8": "0.3.4",
+    "glassvm-tic80": "0.3.4"
+  },
+  "planned_trials": 150,
+  "policy": {
+    "background_load": "captured before and after each trial; no post hoc threshold",
+    "cpu_affinity": "inherit scheduler affinity; do not pin",
+    "frames": 60000,
+    "machines": [
+      "chip8",
+      "pico8",
+      "tic80"
+    ],
+    "modes": [
+      "observation_disabled",
+      "observed_no_external_sink",
+      "python_consumer",
+      "rust_recorder",
+      "python_consumer_and_rust_recorder"
+    ],
+    "order_seed": 20261108,
+    "phase": "measured",
+    "repetitions": 10,
+    "resource_limits": {
+      "poll_interval_ms": 50,
+      "recorder_tree_bytes": 1073741824,
+      "wall_seconds": 600,
+      "worker_rss_bytes": 1073741824
+    },
+    "serial": true
+  },
+  "realized_order": [
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 1,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 2,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 3,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 4,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 5,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 6,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 7,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 8,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 9,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 10,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 11,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 12,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 13,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 14,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 15,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 16,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 17,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 18,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 19,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 20,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 21,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 22,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 23,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 24,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 25,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 26,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 27,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 28,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 29,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 30,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 31,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 32,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 33,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 34,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 35,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 36,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 37,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 38,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 39,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 40,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 41,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 42,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 43,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 44,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 45,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 46,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 47,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 48,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 49,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 50,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 51,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 52,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 53,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 54,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 55,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 56,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 57,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 58,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 59,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 60,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 61,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 62,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 63,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 64,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 65,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 66,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 67,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 68,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 69,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 70,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 71,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 72,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 73,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 74,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 75,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 76,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 77,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 78,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 79,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 80,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 81,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 82,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 83,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 84,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 85,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 86,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 87,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 88,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 89,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 90,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "rust_recorder",
+      "order_index": 91,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 92,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 93,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 94,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 95,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 96,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 97,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 98,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 99,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 100,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 101,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 102,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 103,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 104,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 105,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 106,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 107,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 108,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 109,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observed_no_external_sink",
+      "order_index": 110,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 111,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 112,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 113,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 114,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 115,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 116,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 117,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 118,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 119,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 120,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 121,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 122,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 123,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 124,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 125,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 126,
+      "phase": "measured",
+      "repetition": 3
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 127,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer",
+      "order_index": 128,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 129,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 130,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "rust_recorder",
+      "order_index": 131,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observed_no_external_sink",
+      "order_index": 132,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 133,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 134,
+      "phase": "measured",
+      "repetition": 10
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 135,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 136,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 137,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 138,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 139,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 140,
+      "phase": "measured",
+      "repetition": 5
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "python_consumer",
+      "order_index": 141,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observation_disabled",
+      "order_index": 142,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 143,
+      "phase": "measured",
+      "repetition": 1
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "chip8",
+      "mode": "observation_disabled",
+      "order_index": 144,
+      "phase": "measured",
+      "repetition": 4
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 145,
+      "phase": "measured",
+      "repetition": 2
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer_and_rust_recorder",
+      "order_index": 146,
+      "phase": "measured",
+      "repetition": 9
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "python_consumer",
+      "order_index": 147,
+      "phase": "measured",
+      "repetition": 7
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "observation_disabled",
+      "order_index": 148,
+      "phase": "measured",
+      "repetition": 8
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "tic80",
+      "mode": "observed_no_external_sink",
+      "order_index": 149,
+      "phase": "measured",
+      "repetition": 6
+    },
+    {
+      "frame_limit": 60000,
+      "machine_id": "pico8",
+      "mode": "rust_recorder",
+      "order_index": 150,
+      "phase": "measured",
+      "repetition": 4
+    }
+  ],
+  "schema": "glassvm.paper_python_sink_campaign",
+  "schema_version": "1.0.0",
+  "source_checkouts": {
+    "glassvm": {
+      "branch": "paper-publication",
+      "exact_tag": null,
+      "revision": "2c16482732a243c81c8c5f2f684a4beb8a023b85",
+      "tracked_dirty": false,
+      "untracked_entry_count": 37
+    },
+    "machines": {
+      "branch": "paper-publication",
+      "exact_tag": null,
+      "revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413",
+      "tracked_dirty": false,
+      "untracked_entry_count": 0
+    }
+  },
+  "wheel_artifacts": {
+    "glassvm": {
+      "filename": "glassvm-0.4.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+      "sha256": "24edfa265a3bca9fdc74050bf229dbce7d262dce7d316c8739957438bb83926f",
+      "verification": "pinned in docs/paper/uv.lock"
+    },
+    "glassvm-chip8": {
+      "filename": "glassvm_chip8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+      "sha256": "fb31341ffc46e743de700beb85b20a2fbe120a715999ec43216c851db1ab108a",
+      "verification": "pinned in docs/paper/uv.lock"
+    },
+    "glassvm-pico8": {
+      "filename": "glassvm_pico8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+      "sha256": "17ce397d5ae41838a70401852998e1af58ce9978813c23c8437b68ae219534d0",
+      "verification": "pinned in docs/paper/uv.lock"
+    },
+    "glassvm-tic80": {
+      "filename": "glassvm_tic80-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+      "sha256": "df88467848fb892b5c47f460c30b2d63eeef6088f788f11eaadb62b60b8c9a81",
+      "verification": "pinned in docs/paper/uv.lock"
+    }
+  }
+}

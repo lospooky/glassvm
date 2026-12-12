@@ -1,0 +1,540 @@
+{
+  "completed_trials": 81,
+  "finished_utc": "2026-11-17T21:01:40.645081+00:00",
+  "frame_limit": 600,
+  "host": {
+    "architecture": "x86_64",
+    "python": "3.12.13 (main, Jul 18 2026, 17:02:19) [Clang 22.1.3 ]",
+    "system": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.35"
+  },
+  "order_seed": 20261108,
+  "planned_trials": 81,
+  "realized_job_order": [
+    {
+      "machine_id": "tic80",
+      "order_index": 1,
+      "recipe_id": "frame_hashes",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 2,
+      "recipe_id": "frame_full",
+      "repetition": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 3,
+      "recipe_id": "all_normalized",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 4,
+      "recipe_id": "selected_native",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 5,
+      "recipe_id": "all_normalized",
+      "repetition": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 6,
+      "recipe_id": "frame_hashes",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 7,
+      "recipe_id": "mixed",
+      "repetition": 3
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 8,
+      "recipe_id": "all_normalized",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 9,
+      "recipe_id": "selected_native",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 10,
+      "recipe_id": "selected_normalized",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 11,
+      "recipe_id": "selected_normalized",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 12,
+      "recipe_id": "all_normalized",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 13,
+      "recipe_id": "disabled",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 14,
+      "recipe_id": "frame_full",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 15,
+      "recipe_id": "frame_full",
+      "repetition": 3
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 16,
+      "recipe_id": "selected_native",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 17,
+      "recipe_id": "frame_full",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 18,
+      "recipe_id": "visual_capability",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 19,
+      "recipe_id": "frame_full",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 20,
+      "recipe_id": "frame_hashes",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 21,
+      "recipe_id": "selected_normalized",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 22,
+      "recipe_id": "frame_full",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 23,
+      "recipe_id": "selected_native",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 24,
+      "recipe_id": "all_normalized",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 25,
+      "recipe_id": "selected_normalized",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 26,
+      "recipe_id": "minimal",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 27,
+      "recipe_id": "frame_full",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 28,
+      "recipe_id": "selected_native",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 29,
+      "recipe_id": "mixed",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 30,
+      "recipe_id": "frame_hashes",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 31,
+      "recipe_id": "selected_normalized",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 32,
+      "recipe_id": "minimal",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 33,
+      "recipe_id": "visual_capability",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 34,
+      "recipe_id": "selected_normalized",
+      "repetition": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 35,
+      "recipe_id": "minimal",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 36,
+      "recipe_id": "minimal",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 37,
+      "recipe_id": "mixed",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 38,
+      "recipe_id": "selected_normalized",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 39,
+      "recipe_id": "minimal",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 40,
+      "recipe_id": "frame_hashes",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 41,
+      "recipe_id": "disabled",
+      "repetition": 3
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 42,
+      "recipe_id": "mixed",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 43,
+      "recipe_id": "selected_normalized",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 44,
+      "recipe_id": "visual_capability",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 45,
+      "recipe_id": "minimal",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 46,
+      "recipe_id": "selected_normalized",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 47,
+      "recipe_id": "disabled",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 48,
+      "recipe_id": "all_normalized",
+      "repetition": 3
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 49,
+      "recipe_id": "mixed",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 50,
+      "recipe_id": "minimal",
+      "repetition": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 51,
+      "recipe_id": "mixed",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 52,
+      "recipe_id": "disabled",
+      "repetition": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 53,
+      "recipe_id": "selected_native",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 54,
+      "recipe_id": "visual_capability",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 55,
+      "recipe_id": "all_normalized",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 56,
+      "recipe_id": "mixed",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 57,
+      "recipe_id": "selected_native",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 58,
+      "recipe_id": "disabled",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 59,
+      "recipe_id": "frame_hashes",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 60,
+      "recipe_id": "mixed",
+      "repetition": 2
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 61,
+      "recipe_id": "visual_capability",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 62,
+      "recipe_id": "visual_capability",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 63,
+      "recipe_id": "frame_hashes",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 64,
+      "recipe_id": "frame_hashes",
+      "repetition": 3
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 65,
+      "recipe_id": "minimal",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 66,
+      "recipe_id": "mixed",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 67,
+      "recipe_id": "visual_capability",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 68,
+      "recipe_id": "frame_full",
+      "repetition": 3
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 69,
+      "recipe_id": "disabled",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 70,
+      "recipe_id": "selected_native",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 71,
+      "recipe_id": "frame_full",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 72,
+      "recipe_id": "all_normalized",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 73,
+      "recipe_id": "disabled",
+      "repetition": 1
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 74,
+      "recipe_id": "visual_capability",
+      "repetition": 1
+    },
+    {
+      "machine_id": "chip8",
+      "order_index": 75,
+      "recipe_id": "disabled",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 76,
+      "recipe_id": "frame_hashes",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 77,
+      "recipe_id": "visual_capability",
+      "repetition": 2
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 78,
+      "recipe_id": "all_normalized",
+      "repetition": 3
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 79,
+      "recipe_id": "disabled",
+      "repetition": 2
+    },
+    {
+      "machine_id": "tic80",
+      "order_index": 80,
+      "recipe_id": "minimal",
+      "repetition": 1
+    },
+    {
+      "machine_id": "pico8",
+      "order_index": 81,
+      "recipe_id": "selected_native",
+      "repetition": 3
+    }
+  ],
+  "repetitions_per_machine_recipe": 3,
+  "schema": "glassvm.paper.e4_observation_dependence",
+  "schema_version": "1.0.0",
+  "source": {
+    "glassvm_revision": "2c16482732a243c81c8c5f2f684a4beb8a023b85",
+    "glassvm_tracked_dirty": false,
+    "machines_revision": "7a6e0afa2fb0bf362f4a50265fcb8b2dc0aa3413",
+    "machines_tracked_dirty": false,
+    "package_build_source_revisions": {
+      "glassvm": "b7a95c2019e82eee2508b83128a789b50fa097b2",
+      "glassvm-machines": "c10b5359a28fc9966e1c24469b27570da06c77fe"
+    },
+    "packages": {
+      "glassvm": "0.4.0",
+      "glassvm-chip8": "0.3.4",
+      "glassvm-pico8": "0.3.4",
+      "glassvm-tic80": "0.3.4"
+    },
+    "wheels": {
+      "glassvm": {
+        "filename": "glassvm-0.4.0-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "24edfa265a3bca9fdc74050bf229dbce7d262dce7d316c8739957438bb83926f"
+      },
+      "glassvm-chip8": {
+        "filename": "glassvm_chip8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "fb31341ffc46e743de700beb85b20a2fbe120a715999ec43216c851db1ab108a"
+      },
+      "glassvm-pico8": {
+        "filename": "glassvm_pico8-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "17ce397d5ae41838a70401852998e1af58ce9978813c23c8437b68ae219534d0"
+      },
+      "glassvm-tic80": {
+        "filename": "glassvm_tic80-0.3.4-cp312-cp312-manylinux_2_31_x86_64.whl",
+        "sha256": "df88467848fb892b5c47f460c30b2d63eeef6088f788f11eaadb62b60b8c9a81"
+      }
+    }
+  },
+  "started_utc": "2026-11-17T21:01:06.394154+00:00",
+  "status": "complete",
+  "worker_concurrency": 1
+}

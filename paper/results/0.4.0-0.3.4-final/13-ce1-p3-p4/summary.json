@@ -1,0 +1,2061 @@
+{
+  "grouped_summary": [
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 717,
+          "median": 601,
+          "min": 590
+        },
+        "bridge_logical_bytes": {
+          "max": 14456093,
+          "median": 11798124,
+          "min": 9936617
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 28259,
+          "median": 25544,
+          "min": 22666
+        },
+        "callback_seconds": {
+          "max": 0.005758497012720909,
+          "median": 0.005515597016710672,
+          "min": 0.0049987990387307946
+        },
+        "event_logical_bytes": {
+          "max": 13647889,
+          "median": 10901424,
+          "min": 9140189
+        },
+        "events_filtered": {
+          "max": 21582,
+          "median": 17251,
+          "min": 15910
+        },
+        "events_received": {
+          "max": 22189,
+          "median": 18478,
+          "min": 18133
+        },
+        "events_selected": {
+          "max": 2568,
+          "median": 882,
+          "min": 607
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 282300,
+          "median": 282211,
+          "min": 280301
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.5885433699986606,
+          "median": 0.45102259399936884,
+          "min": 0.4042927359987516
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31387648,
+          "median": 31133696,
+          "min": 31096832
+        }
+      },
+      "policy": "P3",
+      "trials": 9,
+      "workload_id": "all_workloads"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 103,
+          "median": 51,
+          "min": 42
+        },
+        "bridge_logical_bytes": {
+          "max": 1838085,
+          "median": 728188,
+          "min": 543656
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 28314,
+          "median": 25599,
+          "min": 22323
+        },
+        "callback_seconds": {
+          "max": 0.001172500014945399,
+          "median": 0.0006115990090620471,
+          "min": 0.0004881000131717883
+        },
+        "event_logical_bytes": {
+          "max": 1443988,
+          "median": 381115,
+          "min": 209035
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 2568,
+          "median": 882,
+          "min": 607
+        },
+        "events_selected": {
+          "max": 2568,
+          "median": 882,
+          "min": 607
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 281801,
+          "median": 281331,
+          "min": 279305
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.11758609500066086,
+          "median": 0.06573634000051243,
+          "min": 0.05881794699962484
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31195136,
+          "median": 30945280,
+          "min": 30912512
+        }
+      },
+      "policy": "P4",
+      "trials": 9,
+      "workload_id": "all_workloads"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 717,
+          "median": 717,
+          "min": 717
+        },
+        "bridge_logical_bytes": {
+          "max": 11798124,
+          "median": 11798124,
+          "min": 11798124
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22666,
+          "median": 22666,
+          "min": 22666
+        },
+        "callback_seconds": {
+          "max": 0.005758497012720909,
+          "median": 0.0057483929940644884,
+          "min": 0.00573029898259847
+        },
+        "event_logical_bytes": {
+          "max": 10901424,
+          "median": 10901424,
+          "min": 10901424
+        },
+        "events_filtered": {
+          "max": 21582,
+          "median": 21582,
+          "min": 21582
+        },
+        "events_received": {
+          "max": 22189,
+          "median": 22189,
+          "min": 22189
+        },
+        "events_selected": {
+          "max": 607,
+          "median": 607,
+          "min": 607
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 280301,
+          "median": 280301,
+          "min": 280301
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.46063468500142335,
+          "median": 0.45102259399936884,
+          "min": 0.4485890960004326
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31174656,
+          "median": 31133696,
+          "min": 31109120
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 42,
+          "median": 42,
+          "min": 42
+        },
+        "bridge_logical_bytes": {
+          "max": 543656,
+          "median": 543656,
+          "min": 543656
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22323,
+          "median": 22323,
+          "min": 22323
+        },
+        "callback_seconds": {
+          "max": 0.0005169999931240454,
+          "median": 0.0004928999951516744,
+          "min": 0.0004881000131717883
+        },
+        "event_logical_bytes": {
+          "max": 209035,
+          "median": 209035,
+          "min": 209035
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 607,
+          "median": 607,
+          "min": 607
+        },
+        "events_selected": {
+          "max": 607,
+          "median": 607,
+          "min": 607
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279305,
+          "median": 279305,
+          "min": 279305
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.05982594600027369,
+          "median": 0.059502846999748726,
+          "min": 0.05881794699962484
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30986240,
+          "median": 30945280,
+          "min": 30937088
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 601,
+          "median": 601,
+          "min": 601
+        },
+        "bridge_logical_bytes": {
+          "max": 14456093,
+          "median": 14456093,
+          "min": 14456093
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 28259,
+          "median": 28259,
+          "min": 28259
+        },
+        "callback_seconds": {
+          "max": 0.005536493976251222,
+          "median": 0.005515597016710672,
+          "min": 0.0054595930050709285
+        },
+        "event_logical_bytes": {
+          "max": 13647889,
+          "median": 13647889,
+          "min": 13647889
+        },
+        "events_filtered": {
+          "max": 15910,
+          "median": 15910,
+          "min": 15910
+        },
+        "events_received": {
+          "max": 18478,
+          "median": 18478,
+          "min": 18478
+        },
+        "events_selected": {
+          "max": 2568,
+          "median": 2568,
+          "min": 2568
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 282300,
+          "median": 282300,
+          "min": 282300
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.5885433699986606,
+          "median": 0.5826701759997377,
+          "min": 0.5796319789988047
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31387648,
+          "median": 31375360,
+          "min": 31285248
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 103,
+          "median": 103,
+          "min": 103
+        },
+        "bridge_logical_bytes": {
+          "max": 1838085,
+          "median": 1838085,
+          "min": 1838085
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 28314,
+          "median": 28314,
+          "min": 28314
+        },
+        "callback_seconds": {
+          "max": 0.001172500014945399,
+          "median": 0.0011272990032011876,
+          "min": 0.0011147980021632975
+        },
+        "event_logical_bytes": {
+          "max": 1443988,
+          "median": 1443988,
+          "min": 1443988
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 2568,
+          "median": 2568,
+          "min": 2568
+        },
+        "events_selected": {
+          "max": 2568,
+          "median": 2568,
+          "min": 2568
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 281801,
+          "median": 281801,
+          "min": 281801
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.11758609500066086,
+          "median": 0.11716839499968046,
+          "min": 0.11429359700014174
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31154176,
+          "median": 31121408,
+          "min": 30912512
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 590,
+          "median": 590,
+          "min": 590
+        },
+        "bridge_logical_bytes": {
+          "max": 9936617,
+          "median": 9936617,
+          "min": 9936617
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 25544,
+          "median": 25544,
+          "min": 25544
+        },
+        "callback_seconds": {
+          "max": 0.005221695995714981,
+          "median": 0.005038793997300672,
+          "min": 0.0049987990387307946
+        },
+        "event_logical_bytes": {
+          "max": 9140189,
+          "median": 9140189,
+          "min": 9140189
+        },
+        "events_filtered": {
+          "max": 17251,
+          "median": 17251,
+          "min": 17251
+        },
+        "events_received": {
+          "max": 18133,
+          "median": 18133,
+          "min": 18133
+        },
+        "events_selected": {
+          "max": 882,
+          "median": 882,
+          "min": 882
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 282211,
+          "median": 282211,
+          "min": 282211
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.4118485300004977,
+          "median": 0.40897293200032436,
+          "min": 0.4042927359987516
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31129600,
+          "median": 31105024,
+          "min": 31096832
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "machine_id": "chip8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 51,
+          "median": 51,
+          "min": 51
+        },
+        "bridge_logical_bytes": {
+          "max": 728188,
+          "median": 728188,
+          "min": 728188
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 25599,
+          "median": 25599,
+          "min": 25599
+        },
+        "callback_seconds": {
+          "max": 0.0006195990026753861,
+          "median": 0.0006115990090620471,
+          "min": 0.0006089999969844939
+        },
+        "event_logical_bytes": {
+          "max": 381115,
+          "median": 381115,
+          "min": 381115
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 882,
+          "median": 882,
+          "min": 882
+        },
+        "events_selected": {
+          "max": 882,
+          "median": 882,
+          "min": 882
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 281331,
+          "median": 281331,
+          "min": 281331
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.06625284099936835,
+          "median": 0.06573634000051243,
+          "min": 0.06506674100091914
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31195136,
+          "median": 30941184,
+          "min": 30937088
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 98,
+          "median": 80,
+          "min": 80
+        },
+        "bridge_logical_bytes": {
+          "max": 1583860,
+          "median": 1258556,
+          "min": 1255541
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22519,
+          "median": 22177,
+          "min": 16636
+        },
+        "callback_seconds": {
+          "max": 0.0017219969977304572,
+          "median": 0.0012050999939674512,
+          "min": 0.0011457000000518747
+        },
+        "event_logical_bytes": {
+          "max": 1192451,
+          "median": 886979,
+          "min": 882439
+        },
+        "events_filtered": {
+          "max": 1202,
+          "median": 613,
+          "min": 602
+        },
+        "events_received": {
+          "max": 2402,
+          "median": 1813,
+          "min": 1802
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289563,
+          "median": 289530,
+          "min": 289367
+        },
+        "worker_lifecycle_seconds": {
+          "max": 2.9078419800007396,
+          "median": 0.09724481200100854,
+          "min": 0.07213293499989959
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31129600,
+          "median": 30883840,
+          "min": 30769152
+        }
+      },
+      "policy": "P3",
+      "trials": 9,
+      "workload_id": "all_workloads"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 61,
+          "median": 61,
+          "min": 61
+        },
+        "bridge_logical_bytes": {
+          "max": 866878,
+          "median": 866437,
+          "min": 857609
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22601,
+          "median": 22259,
+          "min": 15108
+        },
+        "callback_seconds": {
+          "max": 0.000992197990854038,
+          "median": 0.0009004999992612284,
+          "min": 0.0008603999958722852
+        },
+        "event_logical_bytes": {
+          "max": 506791,
+          "median": 505985,
+          "min": 504999
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289436,
+          "median": 289413,
+          "min": 289272
+        },
+        "worker_lifecycle_seconds": {
+          "max": 1.0349419680005667,
+          "median": 0.07688003099974594,
+          "min": 0.061069543999110465
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30941184,
+          "median": 30765056,
+          "min": 30613504
+        }
+      },
+      "policy": "P4",
+      "trials": 9,
+      "workload_id": "all_workloads"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 98,
+          "median": 98,
+          "min": 98
+        },
+        "bridge_logical_bytes": {
+          "max": 1583860,
+          "median": 1583860,
+          "min": 1583860
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22177,
+          "median": 22177,
+          "min": 22177
+        },
+        "callback_seconds": {
+          "max": 0.0017219969977304572,
+          "median": 0.0016962000008788891,
+          "min": 0.0016846000089572044
+        },
+        "event_logical_bytes": {
+          "max": 1192451,
+          "median": 1192451,
+          "min": 1192451
+        },
+        "events_filtered": {
+          "max": 1202,
+          "median": 1202,
+          "min": 1202
+        },
+        "events_received": {
+          "max": 2402,
+          "median": 2402,
+          "min": 2402
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289563,
+          "median": 289563,
+          "min": 289563
+        },
+        "worker_lifecycle_seconds": {
+          "max": 2.9078419800007396,
+          "median": 2.887168201001259,
+          "min": 2.880242207000265
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31129600,
+          "median": 31076352,
+          "min": 31068160
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "flame"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 61,
+          "median": 61,
+          "min": 61
+        },
+        "bridge_logical_bytes": {
+          "max": 866878,
+          "median": 866878,
+          "min": 866878
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22259,
+          "median": 22259,
+          "min": 22259
+        },
+        "callback_seconds": {
+          "max": 0.000992197990854038,
+          "median": 0.0009867999870039057,
+          "min": 0.000980699998763157
+        },
+        "event_logical_bytes": {
+          "max": 506791,
+          "median": 506791,
+          "min": 506791
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289413,
+          "median": 289413,
+          "min": 289413
+        },
+        "worker_lifecycle_seconds": {
+          "max": 1.0349419680005667,
+          "median": 1.032046469999841,
+          "min": 1.0136872879993462
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30941184,
+          "median": 30937088,
+          "min": 30916608
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "flame"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 80,
+          "median": 80,
+          "min": 80
+        },
+        "bridge_logical_bytes": {
+          "max": 1258556,
+          "median": 1258556,
+          "min": 1258556
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22519,
+          "median": 22519,
+          "min": 22519
+        },
+        "callback_seconds": {
+          "max": 0.00122869899860234,
+          "median": 0.0011982979904132662,
+          "min": 0.001172000000224216
+        },
+        "event_logical_bytes": {
+          "max": 882439,
+          "median": 882439,
+          "min": 882439
+        },
+        "events_filtered": {
+          "max": 602,
+          "median": 602,
+          "min": 602
+        },
+        "events_received": {
+          "max": 1802,
+          "median": 1802,
+          "min": 1802
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289530,
+          "median": 289530,
+          "min": 289530
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.09805251199941267,
+          "median": 0.09724481200100854,
+          "min": 0.09719541199956439
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30887936,
+          "median": 30883840,
+          "min": 30867456
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 61,
+          "median": 61,
+          "min": 61
+        },
+        "bridge_logical_bytes": {
+          "max": 866437,
+          "median": 866437,
+          "min": 866437
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 22601,
+          "median": 22601,
+          "min": 22601
+        },
+        "callback_seconds": {
+          "max": 0.0009284979987569386,
+          "median": 0.0009004999992612284,
+          "min": 0.0008794980039965594
+        },
+        "event_logical_bytes": {
+          "max": 505985,
+          "median": 505985,
+          "min": 505985
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289436,
+          "median": 289436,
+          "min": 289436
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.07728523100013263,
+          "median": 0.07688003099974594,
+          "min": 0.07574183200085827
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30765056,
+          "median": 30765056,
+          "min": 30740480
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 80,
+          "median": 80,
+          "min": 80
+        },
+        "bridge_logical_bytes": {
+          "max": 1255541,
+          "median": 1255541,
+          "min": 1255541
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 16636,
+          "median": 16636,
+          "min": 16636
+        },
+        "callback_seconds": {
+          "max": 0.0012050999939674512,
+          "median": 0.0011999990019830875,
+          "min": 0.0011457000000518747
+        },
+        "event_logical_bytes": {
+          "max": 886979,
+          "median": 886979,
+          "min": 886979
+        },
+        "events_filtered": {
+          "max": 613,
+          "median": 613,
+          "min": 613
+        },
+        "events_received": {
+          "max": 1813,
+          "median": 1813,
+          "min": 1813
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289367,
+          "median": 289367,
+          "min": 289367
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.07369663299868989,
+          "median": 0.07301773400104139,
+          "min": 0.07213293499989959
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30793728,
+          "median": 30769152,
+          "min": 30769152
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "machine_id": "pico8",
+      "metrics": {
+        "bridge_batches": {
+          "max": 61,
+          "median": 61,
+          "min": 61
+        },
+        "bridge_logical_bytes": {
+          "max": 857609,
+          "median": 857609,
+          "min": 857609
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 15108,
+          "median": 15108,
+          "min": 15108
+        },
+        "callback_seconds": {
+          "max": 0.0008982000035757665,
+          "median": 0.0008711990030860761,
+          "min": 0.0008603999958722852
+        },
+        "event_logical_bytes": {
+          "max": 504999,
+          "median": 504999,
+          "min": 504999
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "events_selected": {
+          "max": 1200,
+          "median": 1200,
+          "min": 1200
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 289272,
+          "median": 289272,
+          "min": 289272
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.06608023999979196,
+          "median": 0.06367774300088058,
+          "min": 0.061069543999110465
+        },
+        "worker_peak_rss_bytes": {
+          "max": 30625792,
+          "median": 30617600,
+          "min": 30613504
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 117,
+          "median": 99,
+          "min": 98
+        },
+        "bridge_logical_bytes": {
+          "max": 1891725,
+          "median": 1679837,
+          "min": 1649221
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 179818,
+          "median": 157244,
+          "min": 83200
+        },
+        "callback_seconds": {
+          "max": 0.002025599002081435,
+          "median": 0.0015917980017547961,
+          "min": 0.0015301960047509056
+        },
+        "event_logical_bytes": {
+          "max": 1433887,
+          "median": 1140793,
+          "min": 1133053
+        },
+        "events_filtered": {
+          "max": 1202,
+          "median": 614,
+          "min": 602
+        },
+        "events_received": {
+          "max": 3002,
+          "median": 2414,
+          "min": 2402
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279369,
+          "median": 279255,
+          "min": 279245
+        },
+        "worker_lifecycle_seconds": {
+          "max": 2.67950888499945,
+          "median": 0.17851153900119243,
+          "min": 0.1682011490011064
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31973376,
+          "median": 31305728,
+          "min": 30949376
+        }
+      },
+      "policy": "P3",
+      "trials": 9,
+      "workload_id": "all_workloads"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 79,
+          "median": 79,
+          "min": 79
+        },
+        "bridge_logical_bytes": {
+          "max": 1284525,
+          "median": 1261362,
+          "min": 1188596
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 179946,
+          "median": 157372,
+          "min": 83328
+        },
+        "callback_seconds": {
+          "max": 0.0012602989918377716,
+          "median": 0.0012315970088820904,
+          "min": 0.0011863990002893843
+        },
+        "event_logical_bytes": {
+          "max": 761977,
+          "median": 761377,
+          "min": 760777
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279275,
+          "median": 279197,
+          "min": 279186
+        },
+        "worker_lifecycle_seconds": {
+          "max": 1.0065164930001629,
+          "median": 0.1540769610001007,
+          "min": 0.1491216649992566
+        },
+        "worker_peak_rss_bytes": {
+          "max": 32022528,
+          "median": 31191040,
+          "min": 30945280
+        }
+      },
+      "policy": "P4",
+      "trials": 9,
+      "workload_id": "all_workloads"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 98,
+          "median": 98,
+          "min": 98
+        },
+        "bridge_logical_bytes": {
+          "max": 1649221,
+          "median": 1649221,
+          "min": 1649221
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 157244,
+          "median": 157244,
+          "min": 157244
+        },
+        "callback_seconds": {
+          "max": 0.0015709980016254121,
+          "median": 0.0015499980127060553,
+          "min": 0.0015301960047509056
+        },
+        "event_logical_bytes": {
+          "max": 1133053,
+          "median": 1133053,
+          "min": 1133053
+        },
+        "events_filtered": {
+          "max": 602,
+          "median": 602,
+          "min": 602
+        },
+        "events_received": {
+          "max": 2402,
+          "median": 2402,
+          "min": 2402
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279255,
+          "median": 279255,
+          "min": 279255
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.1705280460009817,
+          "median": 0.16946894700049597,
+          "min": 0.1682011490011064
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31346688,
+          "median": 31305728,
+          "min": 31223808
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 79,
+          "median": 79,
+          "min": 79
+        },
+        "bridge_logical_bytes": {
+          "max": 1261362,
+          "median": 1261362,
+          "min": 1261362
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 157372,
+          "median": 157372,
+          "min": 157372
+        },
+        "callback_seconds": {
+          "max": 0.0012078990021109348,
+          "median": 0.0011994999968010234,
+          "min": 0.0011863990002893843
+        },
+        "event_logical_bytes": {
+          "max": 760777,
+          "median": 760777,
+          "min": 760777
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279197,
+          "median": 279197,
+          "min": 279197
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.1540769610001007,
+          "median": 0.1534195619988168,
+          "min": 0.15195446300094773
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31338496,
+          "median": 31191040,
+          "min": 31186944
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 99,
+          "median": 99,
+          "min": 99
+        },
+        "bridge_logical_bytes": {
+          "max": 1679837,
+          "median": 1679837,
+          "min": 1679837
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 179818,
+          "median": 179818,
+          "min": 179818
+        },
+        "callback_seconds": {
+          "max": 0.0017555969934619498,
+          "median": 0.0015917980017547961,
+          "min": 0.0015768990015203599
+        },
+        "event_logical_bytes": {
+          "max": 1140793,
+          "median": 1140793,
+          "min": 1140793
+        },
+        "events_filtered": {
+          "max": 614,
+          "median": 614,
+          "min": 614
+        },
+        "events_received": {
+          "max": 2414,
+          "median": 2414,
+          "min": 2414
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279245,
+          "median": 279245,
+          "min": 279245
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.179665137999109,
+          "median": 0.17851153900119243,
+          "min": 0.17533804200138547
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31973376,
+          "median": 31973376,
+          "min": 31944704
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "guckidemo"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 79,
+          "median": 79,
+          "min": 79
+        },
+        "bridge_logical_bytes": {
+          "max": 1284525,
+          "median": 1284525,
+          "min": 1284525
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 179946,
+          "median": 179946,
+          "min": 179946
+        },
+        "callback_seconds": {
+          "max": 0.0012505990052886773,
+          "median": 0.0012315970088820904,
+          "min": 0.0012117999995098216
+        },
+        "event_logical_bytes": {
+          "max": 761377,
+          "median": 761377,
+          "min": 761377
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279186,
+          "median": 279186,
+          "min": 279186
+        },
+        "worker_lifecycle_seconds": {
+          "max": 0.15557755999907386,
+          "median": 0.15246196299995063,
+          "min": 0.1491216649992566
+        },
+        "worker_peak_rss_bytes": {
+          "max": 32022528,
+          "median": 31973376,
+          "min": 31936512
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "guckidemo"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 117,
+          "median": 117,
+          "min": 117
+        },
+        "bridge_logical_bytes": {
+          "max": 1891725,
+          "median": 1891725,
+          "min": 1891725
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 83200,
+          "median": 83200,
+          "min": 83200
+        },
+        "callback_seconds": {
+          "max": 0.002025599002081435,
+          "median": 0.002007498993407353,
+          "min": 0.0019684980070451275
+        },
+        "event_logical_bytes": {
+          "max": 1433887,
+          "median": 1433887,
+          "min": 1433887
+        },
+        "events_filtered": {
+          "max": 1202,
+          "median": 1202,
+          "min": 1202
+        },
+        "events_received": {
+          "max": 3002,
+          "median": 3002,
+          "min": 3002
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279369,
+          "median": 279369,
+          "min": 279369
+        },
+        "worker_lifecycle_seconds": {
+          "max": 2.67950888499945,
+          "median": 2.6772741900003894,
+          "min": 2.6404488219995983
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31002624,
+          "median": 30998528,
+          "min": 30949376
+        }
+      },
+      "policy": "P3",
+      "trials": 3,
+      "workload_id": "milky-way-in-tic-80"
+    },
+    {
+      "machine_id": "tic80",
+      "metrics": {
+        "bridge_batches": {
+          "max": 79,
+          "median": 79,
+          "min": 79
+        },
+        "bridge_logical_bytes": {
+          "max": 1188596,
+          "median": 1188596,
+          "min": 1188596
+        },
+        "bridge_peak_batch_items": {
+          "max": 32,
+          "median": 32,
+          "min": 32
+        },
+        "bridge_peak_batch_logical_bytes": {
+          "max": 83328,
+          "median": 83328,
+          "min": 83328
+        },
+        "callback_seconds": {
+          "max": 0.0012602989918377716,
+          "median": 0.0012425980021362193,
+          "min": 0.0012414989887474803
+        },
+        "event_logical_bytes": {
+          "max": 761977,
+          "median": 761977,
+          "min": 761977
+        },
+        "events_filtered": {
+          "max": 0,
+          "median": 0,
+          "min": 0
+        },
+        "events_received": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "events_selected": {
+          "max": 1800,
+          "median": 1800,
+          "min": 1800
+        },
+        "frame_items": {
+          "max": 600,
+          "median": 600,
+          "min": 600
+        },
+        "frame_logical_bytes": {
+          "max": 279275,
+          "median": 279275,
+          "min": 279275
+        },
+        "worker_lifecycle_seconds": {
+          "max": 1.0065164930001629,
+          "median": 1.0031952959998307,
+          "min": 0.9986458010007482
+        },
+        "worker_peak_rss_bytes": {
+          "max": 31010816,
+          "median": 30957568,
+          "min": 30945280
+        }
+      },
+      "policy": "P4",
+      "trials": 3,
+      "workload_id": "milky-way-in-tic-80"
+    }
+  ],
+  "interpretation": "This is the approved CE1 P3/P4 paired comparison. It compares source selection with downstream online filtering on the three frozen workloads per machine; it does not measure multi-run campaign scaling.",
+  "pair_checks": [
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 1,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 2,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 3,
+      "workload_id": "chip8_00072a250d2f"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 1,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 2,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 3,
+      "workload_id": "chip8_dede54142a61"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 1,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 2,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "chip8",
+      "repetition": 3,
+      "workload_id": "chip8_010f9ab220f5"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 1,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 2,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 3,
+      "workload_id": "hilbert-space-filling-curve"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 1,
+      "workload_id": "flame"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 2,
+      "workload_id": "flame"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 3,
+      "workload_id": "flame"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 1,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 2,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "pico8",
+      "repetition": 3,
+      "workload_id": "pico-8-screensaver"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 1,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 2,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 3,
+      "workload_id": "boing-ball-demo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 1,
+      "workload_id": "guckidemo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 2,
+      "workload_id": "guckidemo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 3,
+      "workload_id": "guckidemo"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 1,
+      "workload_id": "milky-way-in-tic-80"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 2,
+      "workload_id": "milky-way-in-tic-80"
+    },
+    {
+      "checks": {
+        "machine_execution_result_equal": true,
+        "prepared_observation_identity_differs": true,
+        "prepared_run_identity_equal": true,
+        "selected_summary_equal": true
+      },
+      "machine_id": "tic80",
+      "repetition": 3,
+      "workload_id": "milky-way-in-tic-80"
+    }
+  ],
+  "pair_count": 27,
+  "schema": "glassvm.paper.ce1_p3_p4_matrix",
+  "schema_version": "1.0.0",
+  "status": "complete",
+  "trial_count": 54
+}
