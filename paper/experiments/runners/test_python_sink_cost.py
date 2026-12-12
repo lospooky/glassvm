@@ -45,6 +45,8 @@ class PythonSinkCostTests(unittest.TestCase):
                             "repetition": repetition,
                         },
                         "timing": {"execute_lifecycle_seconds": value},
+                        "memory": {"peak_rss_bytes": None},
+                        "python_sink_delivery": {"status": "not_requested"},
                         "request": {"observation": "selected"},
                         "execution": {
                             "status": "completed",
@@ -69,6 +71,8 @@ class PythonSinkCostTests(unittest.TestCase):
                         "repetition": repetition,
                     },
                     "timing": {"execute_lifecycle_seconds": 0.5},
+                    "memory": {"peak_rss_bytes": None},
+                    "python_sink_delivery": {"status": "not_requested"},
                     "request": {"observation": "disabled"},
                     "execution": {
                         "status": "completed",
@@ -90,6 +94,10 @@ class PythonSinkCostTests(unittest.TestCase):
             summary["python_consumer"][
                 "median_delta_vs_observed_no_external_sink_seconds"
             ],
+            1.0,
+        )
+        self.assertEqual(
+            summary["python_consumer"]["paired_delta_vs_observed_no_external_sink"]["median_seconds"],
             1.0,
         )
 
@@ -147,6 +155,7 @@ class PythonSinkCostTests(unittest.TestCase):
                 "mode": "observed_no_external_sink",
                 "repetition": 1,
                 "frame_limit": 60_000,
+                "phase": "measurement",
             }
         }
         with tempfile.TemporaryDirectory() as temporary:
@@ -160,6 +169,7 @@ class PythonSinkCostTests(unittest.TestCase):
                 ["observed_no_external_sink"],
                 60_000,
                 1,
+                "measurement",
             )
             self.assertEqual(loaded, [trial])
             with self.assertRaisesRegex(ValueError, "matrix is incomplete"):
@@ -169,6 +179,16 @@ class PythonSinkCostTests(unittest.TestCase):
                     ["observed_no_external_sink"],
                     60_000,
                     1,
+                    "measurement",
+                )
+            with self.assertRaisesRegex(ValueError, "different phase"):
+                HARNESS.load_existing_trials(
+                    output_dir,
+                    ["chip8"],
+                    ["observed_no_external_sink"],
+                    60_000,
+                    1,
+                    "warmup",
                 )
 
 
