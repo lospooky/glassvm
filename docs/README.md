@@ -29,6 +29,8 @@ specific behavior and artifact requirements belong with each bundle in the
 - [Interface reference](reference.md) — public fields, statuses, and Rust entry points.
 - [Contributing](../CONTRIBUTING.md) — development setup and contribution workflow.
 - [Release guide](maintainers/releasing.md) — package ownership and release steps.
+- [Runnable examples](examples/README.md) — a small Python consumer that
+  processes selected evidence online and can optionally record the run.
 
 ## Where to look in the source
 

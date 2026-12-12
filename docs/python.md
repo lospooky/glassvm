@@ -88,6 +88,9 @@ synchronous and applies backpressure during callbacks. A callback exception
 is reported in `python_sink_delivery`; it is not merged into machine-execution
 or recorder status.
 
+For a complete runnable consumer that also inspects the run outcomes, see the
+[online Python example](examples/README.md).
+
 ## File recording and result fields
 
 The facade accepts a `FileRecorder` request value and leaves the file format
