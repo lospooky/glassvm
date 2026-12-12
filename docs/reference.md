@@ -23,7 +23,7 @@ for provider-specific values.
 
 ## Observation request
 
-The [runnable example](../examples/chip8_observation.py) shows an explicit
+The [Getting started guide](getting-started.md) shows a complete explicit
 versioned request. Its principal fields select a guarantee, normalized events
 and access detail, capabilities, native evidence, frames, snapshots,
 input-value evidence, budgets, and an overflow policy. A bundle declares its

@@ -25,50 +25,13 @@ GlassVM does not include a built-in machine implementation. The generic Python
 facade can be installed without any providers; install a compatible bundle
 provider separately to execute a machine.
 
-## Python quickstart
+## Getting started
 
-For installation and a runnable program with no external ROM, start with the
-[getting-started guide](docs/getting-started.md).
-
-Install the GlassVM facade and a provider package for the machine you want to
-run. Provider packages and their machine-specific artifact requirements are
-documented in the
+For installation and a complete runnable CHIP-8 example that selects evidence
+and can optionally record a run, see the
+[getting-started guide](docs/getting-started.md). Provider packages and their
+machine-specific artifact requirements are documented in the
 [`glassvm-machines` repository](https://github.com/lospooky/glassvm-machines).
-
-```python
-import json
-from pathlib import Path
-
-import glassvm
-
-runtime = glassvm.Runtime.discover()
-providers = json.loads(runtime.bundles())
-print([provider["machine_id"] for provider in providers])
-
-# Choose an installed provider and a valid artifact for that machine.
-machine_id = "chip8"
-artifact = Path("program.rom").read_bytes()
-
-prepared = runtime.prepare(machine_id, artifact)
-result = prepared.execute()
-print(result["machine_execution"]["status"])
-```
-
-`Runtime.prepare` also accepts JSON-compatible `configuration`,
-`input_schedule`, `execution_controls`, and `observation` values. The selected
-machine provider validates those values against its contract. A prepared run is
-an in-process handle; prepare it again when you need a new process or run.
-
-To persist a run, prepare an execution and pass a destination path to
-`execute`:
-
-```python
-recorded = runtime.prepare(machine_id, artifact).execute(
-    file_recorder=glassvm.FileRecorder("runs/example"),
-)
-if recorded["published_run"] is not None:
-    print(recorded["published_run"]["path"])
-```
 
 ## Build and development
 
@@ -94,4 +57,5 @@ separate step.
 ## Documentation
 
 Start at the [documentation index](docs/README.md). For development and
-contributions, see [CONTRIBUTING.md](CONTRIBUTING.md).
+contributions, see [CONTRIBUTING.md](CONTRIBUTING.md). Release history is in
+[CHANGELOG.md](CHANGELOG.md).

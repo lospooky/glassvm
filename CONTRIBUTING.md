@@ -37,6 +37,7 @@ preparation, execution, and the affected outcome domains; update examples and
 guides when observable behavior changes. For a new machine, start with
 [Bundle authoring](docs/bundle-authoring.md) and the existing companion bundles.
 
-Run the getting-started example against an installed compatible provider when
-changing the facade or Python delivery. The recording variant also checks
-finalization and publication. Use a fresh destination for each recorded run.
+Follow the self-contained [Getting started](docs/getting-started.md) example
+against an installed compatible provider when changing the facade or Python
+delivery. Its recording option exercises finalization and publication; use a
+fresh destination for each recorded run.

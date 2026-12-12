@@ -7,24 +7,28 @@ specific behavior and artifact requirements belong with each bundle in the
 ## Start here
 
 - [Getting started](getting-started.md) — install a provider and run a complete example.
-- [Core concepts](concepts.md) — bundles, requests, capabilities, evidence, and outcomes.
+- [Architecture](architecture.md) — crate responsibilities, bundle boundaries,
+  and the execution lifecycle.
 
-## Guides
+## Use GlassVM
 
-- [Architecture](architecture.md) — crate responsibilities, bundle boundary,
-  and one run's lifecycle.
-- [Observations and inputs](observations.md) — typed inputs, observation
-  selection, evidence channels, and receipts.
-- [Recording](recording.md) — reference files, segment limits, and publication.
-- [Reading and querying evidence](reading-and-querying.md) — open a run and analyze a caller-selected event collection.
-- [Python](python.md) — provider discovery, preparation, sinks, and execution.
-- [Bundle authoring](bundle-authoring.md) — implementing the Rust interfaces
-  for a machine bundle.
+- [Python](python.md) — provider discovery, preparation, consumers, and execution.
+- [Observations and inputs](observations.md) — typed inputs, requests, channels,
+  capabilities, receipts, and budgets.
+- [Recording](recording.md) — retained evidence, publication, and reading runs.
+- [Reading and querying evidence](reading-and-querying.md) — analyze a selected
+  collection of execution events.
 
-## Reference and development
+## Extend GlassVM
 
-- [Interface reference](reference.md) — facade operations, request fields, and outcome domains.
-- [Contributing](../CONTRIBUTING.md) — build, test, and change shared contracts.
+- [Bundle authoring](bundle-authoring.md) — implement the Rust interfaces for
+  a machine bundle.
+
+## Reference and maintenance
+
+- [Interface reference](reference.md) — public fields, statuses, and Rust entry points.
+- [Contributing](../CONTRIBUTING.md) — development setup and contribution workflow.
+- [Release guide](maintainers/releasing.md) — package ownership and release steps.
 
 ## Where to look in the source
 
