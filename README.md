@@ -27,6 +27,9 @@ provider separately to execute a machine.
 
 ## Python quickstart
 
+For installation and a runnable program with no external ROM, start with the
+[getting-started guide](docs/getting-started.md).
+
 Install the GlassVM facade and a provider package for the machine you want to
 run. Provider packages and their machine-specific artifact requirements are
 documented in the
@@ -90,4 +93,5 @@ separate step.
 
 ## Documentation
 
-Start at the [documentation index](docs/README.md).
+Start at the [documentation index](docs/README.md). For development and
+contributions, see [CONTRIBUTING.md](CONTRIBUTING.md).

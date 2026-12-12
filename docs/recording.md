@@ -58,8 +58,9 @@ validates segment files, writes the recorder receipt, and then atomically
 renames the staging directory to the published path. The destination must not
 already exist.
 
-Callers should treat a run as published only when the returned publication
-outcome is `published` and the result contains a published-run reference. If
+A published-run reference is returned when publication succeeds, including
+`published_with_warning`. Inspect the publication status and any warning as
+well as the published-run reference. If
 execution or recording is interrupted, staging data may remain for inspection
 and cleanup. The current file recorder does not resume a partial run.
 
@@ -74,3 +75,6 @@ correctly, not that every requested channel was complete.
 counts. Use its channel-specific segment paths and `FileSegmentReader` to
 stream records. A consumer should read only the channels needed for its task
 instead of building a whole-run object by default.
+
+For a runnable projection example and the relationship to the query layer, see
+[Reading and querying evidence](reading-and-querying.md).

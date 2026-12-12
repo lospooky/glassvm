@@ -4,6 +4,8 @@ The `glassvm` Python package is a small facade over separately installed
 machine providers. It contains no emulator implementation and does not
 hard-code machine IDs.
 
+For a self-contained runnable example, see [Getting started](getting-started.md).
+
 ## Install and discover providers
 
 Install the generic `glassvm` distribution and a provider for each machine you
