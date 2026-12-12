@@ -111,13 +111,13 @@ STAGE_ENTRYPOINTS = {
     "04-python-sink-cost": "run_python_sink_cost.py",
     "05-semantic-equivalence": "run_semantic_equivalence.py",
     "06-glass-garden": "glass_garden.py",
-    "07-glass-relay": "glass_relay.py",
+    "07-glass-relay": "consumers/glass_relay/consumer.py",
     "08-e1": "E1 case runners and Rust conformance examples",
     "09-e2": "run_memory_experiment.py + summarize_memory_experiment.py",
-    "10-e3-evidence": "e3/run_e3.py --phase campaign",
-    "11-e3-rss": "e3/run_e3.py --phase campaign",
+    "10-e3-evidence": "runners/cohorts/e3/run_e3.py --phase campaign",
+    "11-e3-rss": "runners/cohorts/e3/run_e3.py --phase campaign",
     "12-ce1-five-policy": "glassvm-machines/conformance/paper/ce1/run_ce1.py",
-    "13-ce1-p3-p4": "ce1_p3_p4/run_matrix.py",
+    "13-ce1-p3-p4": "runners/cohorts/ce1/run_matrix.py",
     "14-e4": "run_e4_observation_dependence.py",
     "15-e5": "run_memory_experiment.py + summarize_sink_cost.py",
     "16-e6": "run_python_sink_cost.py",
@@ -191,7 +191,7 @@ def require_pinned_environment() -> dict[str, str]:
 
 
 def verify_local_workload_digests(machines_root: Path) -> dict[str, str]:
-    workloads = tomllib.loads((PAPER_ROOT / "PAPER_WORKLOADS.toml").read_text())["workload"]
+    workloads = tomllib.loads((PAPER_ROOT / "config/workloads.toml").read_text())["workload"]
     digests = {}
     for workload in workloads:
         path = machines_root / workload["artifact_path"]
@@ -219,7 +219,7 @@ def require_fresh_stage(path: Path) -> None:
 def run_observation_matrix(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "run_observation_matrix.py",
+        EXPERIMENTS / "observation/run_observation_matrix.py",
         "--machines-root", str(args.machines_root),
         "--output-dir", str(output),
         "--repetitions", "5",
@@ -227,7 +227,7 @@ def run_observation_matrix(args: argparse.Namespace, output: Path) -> None:
         "--manifest-name", "measurement_manifest.json",
     )
     python_script(
-        EXPERIMENTS / "generate_observation_summary.py",
+        EXPERIMENTS / "observation/generate_observation_summary.py",
         "--measurement-dir", str(output),
     )
 
@@ -243,7 +243,7 @@ def run_memory_matrix(
 ) -> None:
     require_fresh_stage(output)
     argv = [
-        sys.executable, str(EXPERIMENTS / "run_memory_experiment.py"),
+        sys.executable, str(EXPERIMENTS / "resources/run_memory_experiment.py"),
         "--paper-root", str(PAPER_ROOT),
         "--machines-root", str(args.machines_root),
         "--output-dir", str(output),
@@ -265,7 +265,7 @@ def run_memory_matrix(
         argv.extend(("--seed", str(seed)))
     shell_command("Rust memory/lifecycle campaign", argv, GLASSVM_ROOT)
     summarizer = "summarize_sink_cost.py" if sink_cost_only else "summarize_memory_experiment.py"
-    python_script(EXPERIMENTS / summarizer, "--data-dir", str(output))
+    python_script(EXPERIMENTS / "resources" / summarizer, "--data-dir", str(output))
 
 
 def run_python_sink_matrix(
@@ -277,7 +277,7 @@ def run_python_sink_matrix(
 ) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "run_python_sink_cost.py",
+        EXPERIMENTS / "resources/run_python_sink_cost.py",
         "--paper-root", str(PAPER_ROOT),
         "--machines-root", str(args.machines_root),
         "--glassvm-root", str(args.glassvm_root),
@@ -295,7 +295,7 @@ def run_python_sink_matrix(
 def run_semantic_equivalence(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "run_semantic_equivalence.py",
+        EXPERIMENTS / "comparisons/run_semantic_equivalence.py",
         "--glassvm-root", str(args.glassvm_root),
         "--machines-root", str(args.machines_root),
         "--output", str(output),
@@ -306,7 +306,7 @@ def run_semantic_equivalence(args: argparse.Namespace, output: Path) -> None:
 def run_garden(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "glass_garden.py",
+        PAPER_ROOT / "consumers/glass_garden.py",
         "--machines-root", str(args.machines_root),
         "--output-dir", str(output),
     )
@@ -315,7 +315,7 @@ def run_garden(args: argparse.Namespace, output: Path) -> None:
 def run_relay(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "glass_relay.py",
+        PAPER_ROOT / "consumers/glass_relay/consumer.py",
         "--machines-root", str(args.machines_root),
         "--output-dir", str(output),
     )
@@ -324,7 +324,7 @@ def run_relay(args: argparse.Namespace, output: Path) -> None:
 def run_python_case(name: str, script_name: str, case_root: Path, expected: int) -> None:
     output = case_root / name
     require_fresh_stage(output)
-    python_script(EXPERIMENTS / script_name, "--output-dir", str(output))
+    python_script(EXPERIMENTS / "failures" / script_name, "--output-dir", str(output))
     rows = [p for p in output.glob("*.json") if p.name not in {"manifest.json", "partial.json"}]
     if len(rows) != expected:
         raise RuntimeError(f"{name}: expected {expected} trial rows, found {len(rows)}")
@@ -419,7 +419,7 @@ def run_e1(args: argparse.Namespace, output: Path) -> None:
     run_python_case("F5", "run_e1_f5.py", output, 9)
     run_python_case("F6", "run_e1_f6.py", output, 18)
     python_script(
-        EXPERIMENTS / "check_e1_f7.py",
+        EXPERIMENTS / "failures/check_e1_f7.py",
         "--source-dir", str(output / "F6"),
         "--output", str(output / "F7-audit.json"),
     )
@@ -443,10 +443,10 @@ def run_e1(args: argparse.Namespace, output: Path) -> None:
 def run_e3(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "e3/run_e3.py",
+        EXPERIMENTS / "cohorts/e3/run_e3.py",
         "--machine-root", str(args.machines_root),
-        "--campaign", str(EXPERIMENTS / "e3/experiment.toml"),
-        "--workloads", str(PAPER_ROOT / "PAPER_WORKLOADS.toml"),
+        "--campaign", str(EXPERIMENTS / "cohorts/e3/experiment.toml"),
+        "--workloads", str(PAPER_ROOT / "config/workloads.toml"),
         "--output-dir", str(output),
         "--phase", "campaign",
     )
@@ -461,7 +461,7 @@ def run_ce1(args: argparse.Namespace, output: Path) -> None:
 def run_ce1_p3_p4(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "ce1_p3_p4/run_matrix.py",
+        EXPERIMENTS / "cohorts/ce1/run_matrix.py",
         "--output-dir", str(output),
         "--machines-root", str(args.machines_root),
     )
@@ -470,7 +470,7 @@ def run_ce1_p3_p4(args: argparse.Namespace, output: Path) -> None:
 def run_e4(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "run_e4_observation_dependence.py",
+        EXPERIMENTS / "comparisons/run_e4_observation_dependence.py",
         "--machines-root", str(args.machines_root),
         "--python", sys.executable,
         "--output-dir", str(output),
@@ -480,7 +480,7 @@ def run_e4(args: argparse.Namespace, output: Path) -> None:
 def run_e7_support(args: argparse.Namespace, output: Path) -> None:
     require_fresh_stage(output)
     python_script(
-        EXPERIMENTS / "probe_e7_channel_support.py",
+        EXPERIMENTS / "comparisons/probe_e7_channel_support.py",
         "--machines-root", str(args.machines_root),
         "--python", sys.executable,
         "--output-dir", str(output),
@@ -498,7 +498,7 @@ def run_e7_fanout(args: argparse.Namespace, output: Path) -> None:
     if not projector.is_file():
         raise RuntimeError(f"Rust projection reader was not built: {projector}")
     python_script(
-        EXPERIMENTS / "run_e7_fanout_equivalence.py",
+        EXPERIMENTS / "comparisons/run_e7_fanout_equivalence.py",
         "--python", sys.executable,
         "--machines-root", str(args.machines_root),
         "--projector", str(projector),

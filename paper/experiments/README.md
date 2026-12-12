@@ -27,3 +27,17 @@ The runner and its stage-specific scripts define the evaluated settings and
 outcome handling. The checked-in final records are the values used by the
 current manuscript; earlier pilots and intermediate runs are not part of this
 result set.
+
+## Layout
+
+- `config/` contains workload, observation, and result definitions.
+- `runners/` groups observation, resource, failure, comparison, and cohort stages.
+- `consumers/` contains Glass Garden and Glass Relay.
+- `tests/` checks the experiment harness and consumers.
+
+Run the experiment checks in the locked Python environment:
+
+```sh
+uv run --locked --project paper/experiments python -m unittest discover \
+  -s paper/experiments/tests -p 'test_*.py'
+```
